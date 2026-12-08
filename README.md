@@ -15,6 +15,54 @@ The current implementation targets **GPT-5.2** and **Gemini 3.1 Pro**. Free-mode
 
 Downloaded question text, textbook passages, the index, review worksheets containing passages, provider request/response logs, and credentials are kept local. The setup script reconstructs the dataset and worksheets from pinned sources. The question-ID manifest preserves the exact frozen samples without embedding question text.
 
+## File structure
+
+```text
+specialized-retrieval/
+|-- medqa_eval/                  # Evaluation pipeline (Python standard library)
+|   |-- __main__.py              # Command-line entry point
+|   |-- data.py                  # Pinned downloads and reproducible question splits
+|   |-- retrieval.py             # BM25 index construction and top-three retrieval
+|   |-- evidence.py              # Candidate worksheets and approved evidence import
+|   |-- providers.py             # OpenAI/Gemini requests, prompts, and response parsing
+|   |-- runner.py                # Evaluation plans, execution, and resumable logs
+|   |-- report.py                # Accuracy, paired harm/correction rates, and intervals
+|   `-- common.py                # JSON, hashing, and file utilities
+|-- tests/
+|   `-- test_pipeline.py         # Offline pipeline checks with mocked API responses
+|-- scripts/
+|   |-- bootstrap.py             # Reconstruct local data, index, and review worksheets
+|   `-- build_progress_report.py # Regenerate the historical PDF report
+|-- data/
+|   `-- manifests/               # Versioned source revisions, hashes, and frozen question IDs
+|-- docs/
+|   |-- project-proposal.pdf     # Original research proposal
+|   |-- evidence_protocol.md     # Evidence definitions and clinical review procedure
+|   |-- porting.md               # Migration scope and local-data storage policy
+|   `-- archive/                 # Historical implementation notes and verification log
+|-- reports/
+|   `-- progress-2026-11-24/     # Progress report, graphs, captions, text, and audit data
+|-- .github/workflows/tests.yml  # Automated offline checks
+|-- .env.example                # Blank API-key configuration template
+|-- .gitignore                  # Excludes credentials and generated research data
+|-- .gitattributes              # Text/binary file handling
+|-- STATUS.json                 # Historical project status snapshot
+`-- README.md                   # Project overview and usage
+```
+
+Local setup and evaluation also create the following **Git-ignored** paths:
+
+```text
+data/raw/           # Downloaded MedQA questions and textbook corpus
+data/splits/        # Evaluation, development, and pilot question files
+data/bm25.sqlite    # Searchable reference index
+data/retrieval/     # Frozen top-three passages for each question
+data/reviews/       # Human review CSVs containing candidate passages
+data/evidence/      # Imported, approved curated evidence bundles
+runs/<run-name>/    # Request plan, response logs, and evaluation summaries
+.env                # Real API keys, stored locally
+```
+
 ## Setup
 
 Use Python 3.10 or newer with SQLite FTS5. The evaluation pipeline uses only the Python standard library.
