@@ -1,0 +1,27 @@
+PROJECT PROGRESS REPORT
+Bilal Ali and Abhinav Chede
+November 24, 2026
+
+1. What are the results so far, and were the initial milestones completed?
+
+We have established a reproducible data and evaluation pipeline for studying when medical retrieval changes correct answers into incorrect answers. We downloaded the English four-option MedQA data (10,178 training questions and 1,273 test questions) and selected 200 held-out evaluation questions. We also reserved 490 development questions and a separate 10-question pilot set from training data. The three selected sets have no overlapping normalized exact question stems. Source revisions, file hashes, and the sampling seed are recorded.
+
+We selected the MedRAG textbook corpus and built a BM25 index covering 125,847 passages from 18 textbooks. All 200 evaluation questions, 490 development questions, and 10 pilot questions have three stored retrieval results. Both models will receive identical evidence for each condition. We implemented API adapters for GPT-5.2 and Gemini 3.1 Pro, standardized prompts and answer parsing, resumable response logs, and code for accuracy, retrieval harm, correction rates, and confidence intervals. Fourteen automated offline tests pass, including mocked API responses; these tests do not establish live model performance.
+
+Relative to the roadmap, week 1 setup is largely complete: the data splits, reference corpus, and evidence definitions are documented, although manual question screening and clinical review remain. Week 2 is partially complete: API and retrieval implementation are finished, but baseline-versus-RAG measurements are pending. Week 3 is at the preparation stage: candidate evidence worksheets and approval rules exist, but no curated bundles have been approved and no five-condition pilot has run. We therefore have implementation results and retrieval diagnostics, not evidence supporting or rejecting the research hypotheses.
+
+2. What problems or challenges affected progress?
+
+The immediate blocker is paid API access. Both configured keys could access model metadata, but generation requests returned HTTP 429. OpenAI reported an exhausted credit balance; Gemini reported a zero free-tier quota for Gemini 3.1 Pro. Consequently, the live pilot produced no valid predictions. These failures are logged as API errors rather than incorrect medical answers.
+
+A separate challenge is evidence validity. BM25 retrieves lexical matches but cannot determine whether a passage supports the correct answer, is unrelated, or is clinically inapplicable. The corpus and questions also require checks for outdated guidance, ambiguous answers, image dependence, and near-duplicates. Our automatic screening and exact-stem checks do not fully resolve these issues. These dependencies mean that the original week 2 measurement and week 3 validation milestones cannot yet be reported as complete.
+
+3. What changes are being made to the research plan?
+
+We will retain the original research question, two models, 200-question evaluation set, and five evidence conditions. The main change is to sequence the remaining work around funding and clinical review. Before purchasing credits personally, we propose requesting school-funded API access or reimbursement approval. While funding is pending, we can manually screen the pilot questions and review the 30 pilot evidence bundles: ten questions under each of the three curated conditions.
+
+Once billing is available, we will first run the prepared two-question, eight-response pilot covering both models under baseline and standard RAG. This will validate live response formats, token usage, and cost. We will then pilot all five conditions on the separate pilot set after evidence approval, freeze the protocol, and proceed to the 200-question evaluation. The development set will remain separate for the later low-label filtering extension.
+
+The retrieval audit gives us a concrete review priority. Pharmacology and internal medicine together account for 313 of 600 evaluation retrieval slots (52.2%). Pharmacology contributes 27.5% of retrieved slots despite representing only 5.8% of indexed passages. We will inspect a prespecified pilot sample for clinical applicability and option-driven lexical matches; this concentration alone does not show retrieval failure. We will preserve the frozen evaluation sample and avoid tuning against evaluation outcomes. The evaluation answer keys are also uneven (A=51, B=59, C=53, D=37), so a fixed-letter baseline and the sampling limitation should be reported.
+
+Overall, the implementation foundation is in place, but the experimental schedule is at risk until billing and evidence validation are resolved. Funding confirmation, completion of pilot review, and a successful live pilot are the next decision points. If these dependencies extend into the main experiment window, we will revise the timeline with the instructor rather than describe incomplete experiments as completed milestones.

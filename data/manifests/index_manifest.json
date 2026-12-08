@@ -1,0 +1,10 @@
+{
+  "passages": 125847,
+  "files": 18,
+  "sqlite_version": "3.53.4",
+  "algorithm": "SQLite FTS5 BM25, k1=1.2 b=0.75, negative scores (lower ranks higher)",
+  "tokenizer": "porter unicode61",
+  "query": "stem + all options; stopwords removed; OR over unique terms",
+  "tie_break": "passage id ascending",
+  "index_sha256": "bc6d00295f3425d377bb58cd123a2eccc16b1baf03ca6ca31ec01e70f5f88adf"
+}

@@ -1,0 +1,140 @@
+{
+  "medqa_repository": "GBaker/MedQA-USMLE-4-options",
+  "medqa_revision": "0fb93dd23a7339b6dcd27e241cb9b5eca62d4d18",
+  "corpus_repository": "MedRAG/textbooks",
+  "corpus_revision": "9c72838920a1323ffa867467d3f7aa7b36b0f994",
+  "files": [
+    {
+      "url": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options/resolve/0fb93dd23a7339b6dcd27e241cb9b5eca62d4d18/phrases_no_exclude_train.jsonl",
+      "path": "data/raw/medqa/phrases_no_exclude_train.jsonl",
+      "sha256": "3a65baf760f17c395058d6699315a7ce8aa767c50cb193fea87ceb94dd790324",
+      "bytes": 16211077
+    },
+    {
+      "url": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options/resolve/0fb93dd23a7339b6dcd27e241cb9b5eca62d4d18/phrases_no_exclude_test.jsonl",
+      "path": "data/raw/medqa/phrases_no_exclude_test.jsonl",
+      "sha256": "c3b905ccfa66152dc25afbcb2c10e86c0bdb208824f0658fcdb2c040f60a2beb",
+      "bytes": 2075679
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Anatomy_Gray.jsonl",
+      "path": "data/raw/corpus/Anatomy_Gray.jsonl",
+      "sha256": "7ee624233f9bd0e1db499233dab824e396398f1c9b5b1a9a391be4aa61c1990b",
+      "bytes": 5189523
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Biochemistry_Lippincott.jsonl",
+      "path": "data/raw/corpus/Biochemistry_Lippincott.jsonl",
+      "sha256": "baeb945f0b84cb073dfe286af5f9eb4c558a029f1c65a519e74ff425d51cabf6",
+      "bytes": 3190628
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Cell_Biology_Alberts.jsonl",
+      "path": "data/raw/corpus/Cell_Biology_Alberts.jsonl",
+      "sha256": "e281aaf151aac1bc2e893e89f5a28bb52c4e0fd29ce94a323940d47b23909f5d",
+      "bytes": 11366263
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/First_Aid_Step1.jsonl",
+      "path": "data/raw/corpus/First_Aid_Step1.jsonl",
+      "sha256": "9b6b3e1256d09481cd6caacf70732aa1ef58c934ff957a7228efa0f2a3a2af81",
+      "bytes": 1603285
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/First_Aid_Step2.jsonl",
+      "path": "data/raw/corpus/First_Aid_Step2.jsonl",
+      "sha256": "49e1a4436f4c72ec94e890e95e16357d6d07e8a4b89cc6490742d621476396c8",
+      "bytes": 2502076
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Gynecology_Novak.jsonl",
+      "path": "data/raw/corpus/Gynecology_Novak.jsonl",
+      "sha256": "75123830fe5c6293b7af05446926d8dc4cf2d2f14b5fd4fc540ef94365902c3e",
+      "bytes": 13255943
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Histology_Ross.jsonl",
+      "path": "data/raw/corpus/Histology_Ross.jsonl",
+      "sha256": "2c68dcf3e903e648f79c6ef624b0ddfe23c98d8311d7341a005628d67386e57d",
+      "bytes": 7045917
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Immunology_Janeway.jsonl",
+      "path": "data/raw/corpus/Immunology_Janeway.jsonl",
+      "sha256": "8c256fecfb8dfdbc8afad1966ba879994009f623bf2b28beb3caf444cd05f47b",
+      "bytes": 7887983
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/InternalMed_Harrison.jsonl",
+      "path": "data/raw/corpus/InternalMed_Harrison.jsonl",
+      "sha256": "c0f3523c74e99c152cf51aad91928c811dc30918ca9d1c68a24691525ea6bcbb",
+      "bytes": 52628209
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Neurology_Adams.jsonl",
+      "path": "data/raw/corpus/Neurology_Adams.jsonl",
+      "sha256": "7fe80c8c8d0dab2c6645a00166fdf8dce73a717e2fcf155736f1ecf5a13abfa2",
+      "bytes": 19461783
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Obstentrics_Williams.jsonl",
+      "path": "data/raw/corpus/Obstentrics_Williams.jsonl",
+      "sha256": "d8f53df6626566e3b0a8dc30ba76fe4fe3af1995333afcf55f7f569e1ba991fb",
+      "bytes": 15223023
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Pathology_Robbins.jsonl",
+      "path": "data/raw/corpus/Pathology_Robbins.jsonl",
+      "sha256": "bc8d58dce0b5b94a42fafc2f47e6c3f2e0f3d86a5842d8fd2e60dc8a835e5045",
+      "bytes": 8653804
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Pathoma_Husain.jsonl",
+      "path": "data/raw/corpus/Pathoma_Husain.jsonl",
+      "sha256": "827ed8c8a6fb99fe863b230a231208fd2ad62effc3753ba8d17fce31cf8ba2a2",
+      "bytes": 983408
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Pediatrics_Nelson.jsonl",
+      "path": "data/raw/corpus/Pediatrics_Nelson.jsonl",
+      "sha256": "701fefb07537888d5062bc6873a5ac7e746867f8eda9c0fc6e14aaeeba96fce3",
+      "bytes": 6836659
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Pharmacology_Katzung.jsonl",
+      "path": "data/raw/corpus/Pharmacology_Katzung.jsonl",
+      "sha256": "47b79061f05293173787205e89a083350e0372beb197aceb92d2e3381c4b8334",
+      "bytes": 11923357
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Physiology_Levy.jsonl",
+      "path": "data/raw/corpus/Physiology_Levy.jsonl",
+      "sha256": "95c7b1972afef628228efd43a032ac83c6101a60b918b835fe24fff5b6b275db",
+      "bytes": 6973357
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Psichiatry_DSM-5.jsonl",
+      "path": "data/raw/corpus/Psichiatry_DSM-5.jsonl",
+      "sha256": "3a7b2232b2dbb642c06fdf8ea8926c8a69aeb05f76b43b7e71d79081b29f7171",
+      "bytes": 6732065
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/chunk/Surgery_Schwartz.jsonl",
+      "path": "data/raw/corpus/Surgery_Schwartz.jsonl",
+      "sha256": "e1d682541c9e4704db5fe48d61944a115e204f693e0ca360171c41e44fc3b2c0",
+      "bytes": 30102070
+    },
+    {
+      "url": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options/resolve/0fb93dd23a7339b6dcd27e241cb9b5eca62d4d18/README.md",
+      "path": "data/raw/medqa/SOURCE_README.md",
+      "sha256": "c4f44b8111beb0cb7e7894ccbb456be1eceb9acaa3fadff73cd46d2d4309dde7",
+      "bytes": 654
+    },
+    {
+      "url": "https://huggingface.co/datasets/MedRAG/textbooks/resolve/9c72838920a1323ffa867467d3f7aa7b36b0f994/README.md",
+      "path": "data/raw/corpus/SOURCE_README.md",
+      "sha256": "c741811110eab19f4a88b921593627b7bf8b1f2797096523f7df039e48b690ca",
+      "bytes": 2623
+    }
+  ]
+}

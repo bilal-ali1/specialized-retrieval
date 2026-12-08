@@ -1,0 +1,27 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated/downloaded research data; only non-content manifests are versioned
+data/*
+!data/manifests/
+data/manifests/*
+!data/manifests/*.json
+runs/
+work/
+
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+*.part
+*.tmp

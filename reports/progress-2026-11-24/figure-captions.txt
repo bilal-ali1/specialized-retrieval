@@ -1,0 +1,3 @@
+Figure A. Gold answer-key distribution in the frozen 200-question evaluation sample. Counts: A=51, B=59, C=53, D=37. The fixed-B accuracy of 29.5% is computed from labels only and is not an LLM result.
+
+Figure B. Textbook representation in the full index versus the evaluation retrieval outputs. Corpus denominator: 125,847 passages. Retrieval denominator: 600 passage slots (200 questions x top 3); repeated passages count each time. Pharmacology and internal medicine supply 313/600 slots (52.2%). This composition audit does not assess clinical relevance or answer correctness.

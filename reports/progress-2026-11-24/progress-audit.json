@@ -1,0 +1,93 @@
+{
+  "snapshot_date": "2026-11-24",
+  "split_counts": {
+    "evaluation": 200,
+    "development": 490,
+    "pilot": 10
+  },
+  "exact_normalized_stem_overlaps": {
+    "evaluation/development": 0,
+    "evaluation/pilot": 0,
+    "development/pilot": 0
+  },
+  "retrieval_top3_coverage": {
+    "evaluation": {
+      "complete": 200,
+      "total": 200
+    },
+    "development": {
+      "complete": 490,
+      "total": 490
+    },
+    "pilot": {
+      "complete": 10,
+      "total": 10
+    }
+  },
+  "evaluation_answer_counts": {
+    "A": 51,
+    "B": 59,
+    "C": 53,
+    "D": 37
+  },
+  "corpus_passages": 125847,
+  "corpus_sources": {
+    "Anatomy_Gray": 3017,
+    "Biochemistry_Lippinco": 1973,
+    "Cell_Biology_Alberts": 7070,
+    "First_Aid_Step1": 850,
+    "First_Aid_Step2": 1369,
+    "Gynecology_Novak": 7947,
+    "Histology_Ross": 4411,
+    "Immunology_Janeway": 4852,
+    "InternalMed_Harrison": 32628,
+    "Neurology_Adams": 12370,
+    "Obstentrics_Williams": 9166,
+    "Pathology_Robbins": 5297,
+    "Pathoma_Husain": 505,
+    "Pediatrics_Nelson": 4260,
+    "Pharmacology_Katzung": 7356,
+    "Physiology_Levy": 4370,
+    "Psichiatry_DSM-5": 4057,
+    "Surgery_Schwartz": 14349
+  },
+  "evaluation_retrieved_passage_slots": 600,
+  "evaluation_retrieved_sources": {
+    "Surgery_Schwartz": 33,
+    "Pathoma_Husain": 8,
+    "Obstentrics_Williams": 29,
+    "InternalMed_Harrison": 148,
+    "Cell_Biology_Alberts": 2,
+    "Biochemistry_Lippinco": 21,
+    "First_Aid_Step2": 43,
+    "Gynecology_Novak": 28,
+    "Pharmacology_Katzung": 165,
+    "Neurology_Adams": 14,
+    "Anatomy_Gray": 6,
+    "Pediatrics_Nelson": 44,
+    "First_Aid_Step1": 19,
+    "Physiology_Levy": 5,
+    "Pathology_Robbins": 6,
+    "Psichiatry_DSM-5": 19,
+    "Histology_Ross": 5,
+    "Immunology_Janeway": 5
+  },
+  "evaluation_unique_retrieved_passages": 455,
+  "evaluation_single_textbook_bundles": 31,
+  "evidence_bundle_approvals": {
+    "evaluation": {
+      "approved": 0,
+      "total": 600
+    },
+    "development": {
+      "approved": 0,
+      "total": 1470
+    },
+    "pilot": {
+      "approved": 0,
+      "total": 30
+    }
+  },
+  "live_valid_predictions": 0,
+  "note": "Infrastructure and retrieval diagnostics only; no model-performance or clinical-relevance results."
+}

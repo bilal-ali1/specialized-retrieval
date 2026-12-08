@@ -1,0 +1,4208 @@
+{
+  "evaluation": [
+    {
+      "id": "medqa-us-test-00254",
+      "source_split": "test",
+      "source_row": 254,
+      "stem_hash": "6f46095e2c1d3d730bc62e9fc87bd3575e14502e2e4a1e8d75a10facb150f1b9"
+    },
+    {
+      "id": "medqa-us-test-00124",
+      "source_split": "test",
+      "source_row": 124,
+      "stem_hash": "68918964e40541767ae7926468e784e38bb7ea8bf804648ed1a8fd039e3d9369"
+    },
+    {
+      "id": "medqa-us-test-00181",
+      "source_split": "test",
+      "source_row": 181,
+      "stem_hash": "41e69974b99de348b9cec8ec9385258dc2f7c86a2492dd2212081114d11fed73"
+    },
+    {
+      "id": "medqa-us-test-00901",
+      "source_split": "test",
+      "source_row": 901,
+      "stem_hash": "0604f208dfba654adf0965cd9da8c2523b822429264e3b6550d40f7c1600ee41"
+    },
+    {
+      "id": "medqa-us-test-00746",
+      "source_split": "test",
+      "source_row": 746,
+      "stem_hash": "bbc96066af987ff0f9c429eb551fd6844f6ff9fa590bfc7a627e7207958b7017"
+    },
+    {
+      "id": "medqa-us-test-00982",
+      "source_split": "test",
+      "source_row": 982,
+      "stem_hash": "f5e5c5c42baa2ff4140e2e0d54d5e0cbf04ce2bae83538b1209cb6348519d6e5"
+    },
+    {
+      "id": "medqa-us-test-00192",
+      "source_split": "test",
+      "source_row": 192,
+      "stem_hash": "e3d78894fc1ea9c29d22a05a03cf33f9f7ba80b2c4a7ad9d8abf65fe4ed27f79"
+    },
+    {
+      "id": "medqa-us-test-01075",
+      "source_split": "test",
+      "source_row": 1075,
+      "stem_hash": "f9bcd2a678d15e83a86278aa49798ba4a384d4bf50913a6fa563a4c0e783aaaf"
+    },
+    {
+      "id": "medqa-us-test-00628",
+      "source_split": "test",
+      "source_row": 628,
+      "stem_hash": "65e187cccd7f60d4989eee01de971c7e386b2cbc6a4cb4985aa447793d707cd5"
+    },
+    {
+      "id": "medqa-us-test-00490",
+      "source_split": "test",
+      "source_row": 490,
+      "stem_hash": "73a0ea86e4d3a41193f61de5b134e3765cbcf27ba4056405928d0a0822460ca0"
+    },
+    {
+      "id": "medqa-us-test-01150",
+      "source_split": "test",
+      "source_row": 1150,
+      "stem_hash": "4cf216e78712e6b72900068176a99e7b8d3b103ba5fed1737fa6ad15e9f28135"
+    },
+    {
+      "id": "medqa-us-test-01264",
+      "source_split": "test",
+      "source_row": 1264,
+      "stem_hash": "ca1c0061860e4b7864a14ee590ec4ca9ec56fd199e0babfff9f15e982ca9db96"
+    },
+    {
+      "id": "medqa-us-test-00724",
+      "source_split": "test",
+      "source_row": 724,
+      "stem_hash": "22fc11fb962bc293c9f9ae4fd6cc773a47f09edb5cc087b4620bbe7eba8164a3"
+    },
+    {
+      "id": "medqa-us-test-01003",
+      "source_split": "test",
+      "source_row": 1003,
+      "stem_hash": "fe19c8d8dc8ee97c214d877dd1e6b846f4c519a6ad59e8ae7666c36e46ddbc6c"
+    },
+    {
+      "id": "medqa-us-test-01131",
+      "source_split": "test",
+      "source_row": 1131,
+      "stem_hash": "90b01bbe3b7b4656f8a5e978adba9b53ffc0aac892d39bd8b492738c0943dcd4"
+    },
+    {
+      "id": "medqa-us-test-01147",
+      "source_split": "test",
+      "source_row": 1147,
+      "stem_hash": "3c52010d9de3dec614166b47e81c0769c69f28cc8edd33e985bab9293b32cfa2"
+    },
+    {
+      "id": "medqa-us-test-01134",
+      "source_split": "test",
+      "source_row": 1134,
+      "stem_hash": "b36aa52a4b002e85293be06785ff0f17759f3b853f816ab06cb8eac1d47fcd46"
+    },
+    {
+      "id": "medqa-us-test-01200",
+      "source_split": "test",
+      "source_row": 1200,
+      "stem_hash": "2d6afdcc61491f256386f1065e02cba36fbeb5db51c83c0ea388dc05b7872148"
+    },
+    {
+      "id": "medqa-us-test-01021",
+      "source_split": "test",
+      "source_row": 1021,
+      "stem_hash": "5dce71a37d9f664765f85f07320c58baf905861cf3045cf64f7af8dacc427b63"
+    },
+    {
+      "id": "medqa-us-test-00582",
+      "source_split": "test",
+      "source_row": 582,
+      "stem_hash": "b117da1ede707835c4a0a980985e3e879cec934c2347778590da73fdd4948c73"
+    },
+    {
+      "id": "medqa-us-test-01143",
+      "source_split": "test",
+      "source_row": 1143,
+      "stem_hash": "a5cfc51147c022b79a26d0eddb44186644396f913c4a4ccca2aa0128e879febb"
+    },
+    {
+      "id": "medqa-us-test-00237",
+      "source_split": "test",
+      "source_row": 237,
+      "stem_hash": "8724373987924e93dbc946ef5b7304e25b23722ea13bf0a46be4a04fe8df1c7e"
+    },
+    {
+      "id": "medqa-us-test-00327",
+      "source_split": "test",
+      "source_row": 327,
+      "stem_hash": "3d31066588b3788758a32e7d40dfaed264576c347db9fc3a772798602a6ebe8e"
+    },
+    {
+      "id": "medqa-us-test-00389",
+      "source_split": "test",
+      "source_row": 389,
+      "stem_hash": "e3bf1131f5fc17cc16853a19ce9c2390b79e03c36761d5f3f3cc81b5f4e1748d"
+    },
+    {
+      "id": "medqa-us-test-00542",
+      "source_split": "test",
+      "source_row": 542,
+      "stem_hash": "2c0558c95d9b3f9ba190bb0dead5c3714339d95a267c3ff91e947971524c56e8"
+    },
+    {
+      "id": "medqa-us-test-01110",
+      "source_split": "test",
+      "source_row": 1110,
+      "stem_hash": "4d13abe1f65e85ec90a26e8b20fda2cc3e2cc1eff0f36fbeec742ddfa30cf71f"
+    },
+    {
+      "id": "medqa-us-test-01067",
+      "source_split": "test",
+      "source_row": 1067,
+      "stem_hash": "d2ec6ef417f557d46801e24050acf0e93ad17438a756fe751177fc89d7cee26a"
+    },
+    {
+      "id": "medqa-us-test-00110",
+      "source_split": "test",
+      "source_row": 110,
+      "stem_hash": "9f221831a81251e9b774a25c908063b51db70fa6b7f03167e61304f24eaab02d"
+    },
+    {
+      "id": "medqa-us-test-00466",
+      "source_split": "test",
+      "source_row": 466,
+      "stem_hash": "d867e557e099d355311d98a38c40fda94580f10456b9964320c64b694c32e863"
+    },
+    {
+      "id": "medqa-us-test-01193",
+      "source_split": "test",
+      "source_row": 1193,
+      "stem_hash": "edefa682cca900d5896cd975b9d44261e3705915646ab109d20d3f770230bf87"
+    },
+    {
+      "id": "medqa-us-test-00893",
+      "source_split": "test",
+      "source_row": 893,
+      "stem_hash": "3cf2dd5bb938d1aae06afd5f455d429ce33cf4b59321311f051ef3d1f2f6e661"
+    },
+    {
+      "id": "medqa-us-test-00489",
+      "source_split": "test",
+      "source_row": 489,
+      "stem_hash": "b75aa629eae5aeb43b9abaeb27efb1663e135d5aa8bbdc03176d952bb3152203"
+    },
+    {
+      "id": "medqa-us-test-00397",
+      "source_split": "test",
+      "source_row": 397,
+      "stem_hash": "60cf50b7f713862e18fefabcbebdec3cfc621f64d2e2a454d24aa2c03a090090"
+    },
+    {
+      "id": "medqa-us-test-01236",
+      "source_split": "test",
+      "source_row": 1236,
+      "stem_hash": "2fcee58b245fff340d270f0123609429ad04a76aab86b4d8a90d1e165a654295"
+    },
+    {
+      "id": "medqa-us-test-01082",
+      "source_split": "test",
+      "source_row": 1082,
+      "stem_hash": "ba15481dfa17aedb1f0b1691810d5bc211f19fb67dead7127aa0e2be1ee4f9de"
+    },
+    {
+      "id": "medqa-us-test-00319",
+      "source_split": "test",
+      "source_row": 319,
+      "stem_hash": "4d4050a1313463461076ab4b6a140cf7e98bd0fd8a5b857f9e2ea61a7eba8fed"
+    },
+    {
+      "id": "medqa-us-test-00290",
+      "source_split": "test",
+      "source_row": 290,
+      "stem_hash": "9dc183f46ca0d15cde4efda8dd9931e765000703fb2da5dde0b8663170ed5548"
+    },
+    {
+      "id": "medqa-us-test-00832",
+      "source_split": "test",
+      "source_row": 832,
+      "stem_hash": "eaacc09096533d91488da487de0b31739797925e07b5e41cfaa4768506a7a6ea"
+    },
+    {
+      "id": "medqa-us-test-01223",
+      "source_split": "test",
+      "source_row": 1223,
+      "stem_hash": "fba4ddecbbdf37590ee27e949bd4a84b228e6b3383232c701bf31ba4e3f8def8"
+    },
+    {
+      "id": "medqa-us-test-00502",
+      "source_split": "test",
+      "source_row": 502,
+      "stem_hash": "37fae947f1bd5aa83dffa4161c89cf1b198465ffbeac6b50c883736d9b9250f7"
+    },
+    {
+      "id": "medqa-us-test-00333",
+      "source_split": "test",
+      "source_row": 333,
+      "stem_hash": "4eecdb4820132776ed3631e69486c24d7979bf26138ba810361493d50af4fd5c"
+    },
+    {
+      "id": "medqa-us-test-00323",
+      "source_split": "test",
+      "source_row": 323,
+      "stem_hash": "697156276851ac3423f394fe0c4868047f84b301272d4fc5cb7807901877fe85"
+    },
+    {
+      "id": "medqa-us-test-00154",
+      "source_split": "test",
+      "source_row": 154,
+      "stem_hash": "7dd11502a9fc3e9aad3035e1646e9e292f1bb976256d0083b8b9d17b8b1a913e"
+    },
+    {
+      "id": "medqa-us-test-00488",
+      "source_split": "test",
+      "source_row": 488,
+      "stem_hash": "3b1615e3a3f146ef80640e140450221ad60b1da53903b573ce3b6c380f27b8a2"
+    },
+    {
+      "id": "medqa-us-test-00427",
+      "source_split": "test",
+      "source_row": 427,
+      "stem_hash": "3fa198396683adf0c515116023a728396efdb0c7eb8f06c1e6dade7499fcc117"
+    },
+    {
+      "id": "medqa-us-test-00139",
+      "source_split": "test",
+      "source_row": 139,
+      "stem_hash": "089c294bbb5c390133ab41a63d459b79cccb6167e631dca28cd98f157e59ca23"
+    },
+    {
+      "id": "medqa-us-test-00652",
+      "source_split": "test",
+      "source_row": 652,
+      "stem_hash": "7e03169d86424dee352cc42edfa0f9b8ec005fc44af2bfe5042001e2bc39939b"
+    },
+    {
+      "id": "medqa-us-test-00763",
+      "source_split": "test",
+      "source_row": 763,
+      "stem_hash": "158845d7c2884a79ca606e5f59dbdba43e646e3db7cbe4e3114aba7359821e19"
+    },
+    {
+      "id": "medqa-us-test-00674",
+      "source_split": "test",
+      "source_row": 674,
+      "stem_hash": "9f503b29d65b360c2564da9a42e971557bc0290f4788e93dff10a2b37b972d52"
+    },
+    {
+      "id": "medqa-us-test-00962",
+      "source_split": "test",
+      "source_row": 962,
+      "stem_hash": "9c1ebab4f27fe0d7889124ee0aa33d2fc39da1ce78717c2a073e152fbaac06bd"
+    },
+    {
+      "id": "medqa-us-test-00430",
+      "source_split": "test",
+      "source_row": 430,
+      "stem_hash": "84d34d01486617e4cf3998bc3295d63e94abcc7bf60facc5f31bb6731916a00b"
+    },
+    {
+      "id": "medqa-us-test-00924",
+      "source_split": "test",
+      "source_row": 924,
+      "stem_hash": "7456f9b6d6720db9a9ae5867261d35ef5a4e094fa6eb2c2a05daa8a4f062a1ed"
+    },
+    {
+      "id": "medqa-us-test-00510",
+      "source_split": "test",
+      "source_row": 510,
+      "stem_hash": "33236a45644bfb37785ceeeb3e1f7c48a606543c79dc79598f312c13f40764eb"
+    },
+    {
+      "id": "medqa-us-test-01246",
+      "source_split": "test",
+      "source_row": 1246,
+      "stem_hash": "e35829b28b0776dfeb73472e218af42bda734c7d38a5388e758c94cec4b209c7"
+    },
+    {
+      "id": "medqa-us-test-00625",
+      "source_split": "test",
+      "source_row": 625,
+      "stem_hash": "d70dab9baf21e72425c9bce0b92aa6a1aaf6a130370e11e48cd3861cfac0ebee"
+    },
+    {
+      "id": "medqa-us-test-01192",
+      "source_split": "test",
+      "source_row": 1192,
+      "stem_hash": "89a83edc3d6d4e994ad69426473bd81e104f55c5ebfc8516fad9fbfa89d4ba1b"
+    },
+    {
+      "id": "medqa-us-test-01019",
+      "source_split": "test",
+      "source_row": 1019,
+      "stem_hash": "736e559f76ee21c5464e42fd383634c184c4c41cd0d311e36729d05de335162c"
+    },
+    {
+      "id": "medqa-us-test-00743",
+      "source_split": "test",
+      "source_row": 743,
+      "stem_hash": "9a0514d9b923a43a3885bff14db78aa6703f44a1d61778f085740e41c2f822f0"
+    },
+    {
+      "id": "medqa-us-test-00151",
+      "source_split": "test",
+      "source_row": 151,
+      "stem_hash": "ad5e0d9edd05a569ebdd109576f0477ca06a3be7d7e48662e72c06c2081fb9c2"
+    },
+    {
+      "id": "medqa-us-test-00044",
+      "source_split": "test",
+      "source_row": 44,
+      "stem_hash": "610a4c98528efb3e91558141fc84c7ad4903de6532ba4e70c7ec80e21690cd92"
+    },
+    {
+      "id": "medqa-us-test-00638",
+      "source_split": "test",
+      "source_row": 638,
+      "stem_hash": "47648749dd127b5484aef5f2456397d50f4b3d3573042fdc9c14fcb973396a88"
+    },
+    {
+      "id": "medqa-us-test-00358",
+      "source_split": "test",
+      "source_row": 358,
+      "stem_hash": "4b9808ff1734fa9c3d81f975c43d0c8125aa04a5e354430524cc8f69ce2e4647"
+    },
+    {
+      "id": "medqa-us-test-00733",
+      "source_split": "test",
+      "source_row": 733,
+      "stem_hash": "f7b1f805d8fc9bb309d93b3e47745f8f6841b52feae5d28e63f124112e383994"
+    },
+    {
+      "id": "medqa-us-test-00086",
+      "source_split": "test",
+      "source_row": 86,
+      "stem_hash": "7d834c0f464194a6012ed10e4d92f17651114b1865ac5335687187ffbf98ddd9"
+    },
+    {
+      "id": "medqa-us-test-00604",
+      "source_split": "test",
+      "source_row": 604,
+      "stem_hash": "e316566ff15a5ba03d3604d0ec1974606fdb58aea64352fb1edbe54f49db1c2b"
+    },
+    {
+      "id": "medqa-us-test-01222",
+      "source_split": "test",
+      "source_row": 1222,
+      "stem_hash": "46a4738c9a773f716d0342b131a3b1e251ad4f2aa1e4d737b239771824fb2f82"
+    },
+    {
+      "id": "medqa-us-test-00964",
+      "source_split": "test",
+      "source_row": 964,
+      "stem_hash": "53c22000bde75bd9dd27d75e72fb78b55f5734ac8e0cbc6f1f0c9876a59f682d"
+    },
+    {
+      "id": "medqa-us-test-00461",
+      "source_split": "test",
+      "source_row": 461,
+      "stem_hash": "22258acc798ea71b70039675745dcf956d38ac26478026c69ab0817903c61fe7"
+    },
+    {
+      "id": "medqa-us-test-00129",
+      "source_split": "test",
+      "source_row": 129,
+      "stem_hash": "269063cb758bc59b5bfebaea86a717eadfcf8e5973893d003197e93c0a4d042b"
+    },
+    {
+      "id": "medqa-us-test-00834",
+      "source_split": "test",
+      "source_row": 834,
+      "stem_hash": "6ab93fe68426e79e3862120c3ada1048db14def383afdef6d6173498f1c495e4"
+    },
+    {
+      "id": "medqa-us-test-00340",
+      "source_split": "test",
+      "source_row": 340,
+      "stem_hash": "3a35df745066b81eb4d61b778a51e92b01f245a7d198d120caf4732d2e567e8a"
+    },
+    {
+      "id": "medqa-us-test-00912",
+      "source_split": "test",
+      "source_row": 912,
+      "stem_hash": "893e4462b08f6b188bbce4e19372a89881a23ddfd46f3ca1667ba3a85f9377a4"
+    },
+    {
+      "id": "medqa-us-test-00662",
+      "source_split": "test",
+      "source_row": 662,
+      "stem_hash": "9ff43af2f8139dfa3892afb7141997626a716ab16d1c0d7b2f39aead0036e4f9"
+    },
+    {
+      "id": "medqa-us-test-00835",
+      "source_split": "test",
+      "source_row": 835,
+      "stem_hash": "7773135812e71ab592874948aa780055cde2f0a019538ea7f838b15cf3f1cde0"
+    },
+    {
+      "id": "medqa-us-test-00954",
+      "source_split": "test",
+      "source_row": 954,
+      "stem_hash": "201ae6af4397c2658b798c4bcc08ddf21e0f4edd97b4fcbbb3b1cdd3168c2a70"
+    },
+    {
+      "id": "medqa-us-test-00698",
+      "source_split": "test",
+      "source_row": 698,
+      "stem_hash": "ec52b6bdb2684808bbde6d24386af162dba3fc874120f5b1d9d9c2231d7e96da"
+    },
+    {
+      "id": "medqa-us-test-01094",
+      "source_split": "test",
+      "source_row": 1094,
+      "stem_hash": "18655b3962b3b059d0a13c41508978e2c89984a15802c4f4a26ac2467aacf1bd"
+    },
+    {
+      "id": "medqa-us-test-00768",
+      "source_split": "test",
+      "source_row": 768,
+      "stem_hash": "0ca7a698abc0351ebab3e449ff0f6b93d7ee59166f4a64dce9f376042e3d4ce9"
+    },
+    {
+      "id": "medqa-us-test-00090",
+      "source_split": "test",
+      "source_row": 90,
+      "stem_hash": "5dc77cd88a50ddd685760e06d85c227f1f35f037ca8ec5958c14ba6336d30d7c"
+    },
+    {
+      "id": "medqa-us-test-01257",
+      "source_split": "test",
+      "source_row": 1257,
+      "stem_hash": "84b905f4d5eff75516c0bc3a3dd9e4ba7b1a1a9edc467b5dbda03a6c30205c42"
+    },
+    {
+      "id": "medqa-us-test-00299",
+      "source_split": "test",
+      "source_row": 299,
+      "stem_hash": "385aa78ca23542d189d507808aefdceb452d7cc2adde0e77421738d73c6f380c"
+    },
+    {
+      "id": "medqa-us-test-00736",
+      "source_split": "test",
+      "source_row": 736,
+      "stem_hash": "2778a33b4b21939854b364b179213b78502ceec33636d62d4b213e1c93f87188"
+    },
+    {
+      "id": "medqa-us-test-00843",
+      "source_split": "test",
+      "source_row": 843,
+      "stem_hash": "d14dab7fbab329eb5af3490f391adec1d7d95c7204a53a5cefe72ff2efccb8d4"
+    },
+    {
+      "id": "medqa-us-test-00345",
+      "source_split": "test",
+      "source_row": 345,
+      "stem_hash": "fdf346d6f325649177558f02dfb4189fdf5b4904ea1d7ad339b862bbbe6fc626"
+    },
+    {
+      "id": "medqa-us-test-00008",
+      "source_split": "test",
+      "source_row": 8,
+      "stem_hash": "912845ce0319b80b841bc03f7d5e22bf0cfadd1cda4d6d213ea6d14a05995fb2"
+    },
+    {
+      "id": "medqa-us-test-00410",
+      "source_split": "test",
+      "source_row": 410,
+      "stem_hash": "30e84600d23c14268a88fc090a4809c1e273ba644a553ff7bb9f568a22225641"
+    },
+    {
+      "id": "medqa-us-test-00854",
+      "source_split": "test",
+      "source_row": 854,
+      "stem_hash": "f805494eb7d1593855c541a1b5dc8c31602e422a7472296f4fa2f7537e5a4476"
+    },
+    {
+      "id": "medqa-us-test-01112",
+      "source_split": "test",
+      "source_row": 1112,
+      "stem_hash": "9b30efcf35183fc539bf5ce0e94fd7fd38934e5e716e515e4c3f220c67c0b3b0"
+    },
+    {
+      "id": "medqa-us-test-00684",
+      "source_split": "test",
+      "source_row": 684,
+      "stem_hash": "7b199af9a8d41b4140f6edd1b01653992edd004b1d389c7213c4887027a9b964"
+    },
+    {
+      "id": "medqa-us-test-01106",
+      "source_split": "test",
+      "source_row": 1106,
+      "stem_hash": "eda92366459d03e64776c08307440fa707a6cbdce10eae0ef5fe02b649e73630"
+    },
+    {
+      "id": "medqa-us-test-00696",
+      "source_split": "test",
+      "source_row": 696,
+      "stem_hash": "2317154ffd24bcd55cc7e26e4eadbc1b442c21aa7b4046332c0fea94667a7ae0"
+    },
+    {
+      "id": "medqa-us-test-00334",
+      "source_split": "test",
+      "source_row": 334,
+      "stem_hash": "ecf7bbbf7a0706422cf951783cfbbb1cb4f0b9d5f3dc70cff21dfc292b7b3999"
+    },
+    {
+      "id": "medqa-us-test-00691",
+      "source_split": "test",
+      "source_row": 691,
+      "stem_hash": "6695e384b1e2fffa17129b0a9ca6c6e532652db7ff9828c6c4b2d7aaf33cd1ab"
+    },
+    {
+      "id": "medqa-us-test-01260",
+      "source_split": "test",
+      "source_row": 1260,
+      "stem_hash": "08c54daa16b2716cd1aaa343fd0bab4cee725b0a0a2e93944323327876f68a9a"
+    },
+    {
+      "id": "medqa-us-test-01204",
+      "source_split": "test",
+      "source_row": 1204,
+      "stem_hash": "e6f2bd7320b44943f2460e155ad776df7bd8ff53b9803ec03dd308dc93f44f5a"
+    },
+    {
+      "id": "medqa-us-test-00261",
+      "source_split": "test",
+      "source_row": 261,
+      "stem_hash": "893441095c418c1c0c72c1342b18b6d160c7bb371247cf411a0e8475be57b576"
+    },
+    {
+      "id": "medqa-us-test-00902",
+      "source_split": "test",
+      "source_row": 902,
+      "stem_hash": "92d75c32efd4070623bb3988f5b619407213577d248a7755fadcd553a0f2c1c4"
+    },
+    {
+      "id": "medqa-us-test-00295",
+      "source_split": "test",
+      "source_row": 295,
+      "stem_hash": "8ea0c1baed3d715deadee450e5e9517a9b40fd3663ebe36774b9fe3dec495ab9"
+    },
+    {
+      "id": "medqa-us-test-01218",
+      "source_split": "test",
+      "source_row": 1218,
+      "stem_hash": "99ee62cef00d54f08874d6e90852dee2477045e13b678c6c325cb7f06dfa4fb8"
+    },
+    {
+      "id": "medqa-us-test-00803",
+      "source_split": "test",
+      "source_row": 803,
+      "stem_hash": "2eaeba373924c59fab8f48e94a7fd21825fc1c0e2c2332f306b25192bcaa9af4"
+    },
+    {
+      "id": "medqa-us-test-00417",
+      "source_split": "test",
+      "source_row": 417,
+      "stem_hash": "b98cd80c19e3d85bd58077b5c368211ca4b4d3d1cbe4f7eb5d41721cf04f07fe"
+    },
+    {
+      "id": "medqa-us-test-00794",
+      "source_split": "test",
+      "source_row": 794,
+      "stem_hash": "e94e7f9ed5803055255c836c5ee84cbc9d1799086c16671d6a089f857004853f"
+    },
+    {
+      "id": "medqa-us-test-00786",
+      "source_split": "test",
+      "source_row": 786,
+      "stem_hash": "dbfa9490c19b0a4512b8ad76cef3c2a0c3b1fa76448da9520c2ef584f9dac8d0"
+    },
+    {
+      "id": "medqa-us-test-00567",
+      "source_split": "test",
+      "source_row": 567,
+      "stem_hash": "2c450bd4dc310ae86f15b7bed90aa357797cec8f10ed8c9c241e5fa3c3af4f76"
+    },
+    {
+      "id": "medqa-us-test-00956",
+      "source_split": "test",
+      "source_row": 956,
+      "stem_hash": "446b2973bc6765ad402ff485a4437056375204b06c25ae0f9ea17220d68ddc3f"
+    },
+    {
+      "id": "medqa-us-test-00057",
+      "source_split": "test",
+      "source_row": 57,
+      "stem_hash": "568c7d717e7aa989d9b69b0371c16cd8a78792418f9bbb27bd5090e98b4b20a4"
+    },
+    {
+      "id": "medqa-us-test-00052",
+      "source_split": "test",
+      "source_row": 52,
+      "stem_hash": "9e103268f3effbc918e04c033ea6706309ca8955ca45155ab9c6cd8fa78b4a94"
+    },
+    {
+      "id": "medqa-us-test-01138",
+      "source_split": "test",
+      "source_row": 1138,
+      "stem_hash": "e3fff5aa40966bf908df6c60599a0f51dfbbf6bbb65ef6bc35220f2f0787a26c"
+    },
+    {
+      "id": "medqa-us-test-01226",
+      "source_split": "test",
+      "source_row": 1226,
+      "stem_hash": "75a76d8729eb9bdede63b698a5b81105a027e599cb985a012c9aafc69c1d7d1b"
+    },
+    {
+      "id": "medqa-us-test-00585",
+      "source_split": "test",
+      "source_row": 585,
+      "stem_hash": "e37e08fcac25b1cb3f36dec02d02cd02170c137c2c2d5908f343808a1c35dc2b"
+    },
+    {
+      "id": "medqa-us-test-00558",
+      "source_split": "test",
+      "source_row": 558,
+      "stem_hash": "bb0046a753d05d646b06a0694d2577be30e9009f6f9a9e248dc4bf61b3a3a440"
+    },
+    {
+      "id": "medqa-us-test-00141",
+      "source_split": "test",
+      "source_row": 141,
+      "stem_hash": "8e289235f0605386454dadc6a6f48263f265bf26b49ef6c414fa1e6b5f4ae01f"
+    },
+    {
+      "id": "medqa-us-test-00073",
+      "source_split": "test",
+      "source_row": 73,
+      "stem_hash": "aa7a3fd1c1a894525a58079a2d374db2f2feb32b4da73f1b7afe9978f288a78f"
+    },
+    {
+      "id": "medqa-us-test-00804",
+      "source_split": "test",
+      "source_row": 804,
+      "stem_hash": "e494fcd9cc02da860270d7f60dcd1ac92e93ce5e1e8ce1a1140ce12ec96f1eae"
+    },
+    {
+      "id": "medqa-us-test-00156",
+      "source_split": "test",
+      "source_row": 156,
+      "stem_hash": "dc0a4e77e80c573171b7c72ce2c9a03e07b7cded24f5e2a44a47a47a525ea9e9"
+    },
+    {
+      "id": "medqa-us-test-00984",
+      "source_split": "test",
+      "source_row": 984,
+      "stem_hash": "a862d6fd402a6376718145e9cc55a4e30c856135b8dd0406467ac2819860dfb6"
+    },
+    {
+      "id": "medqa-us-test-00594",
+      "source_split": "test",
+      "source_row": 594,
+      "stem_hash": "d3e61bd31cacbab75e29856861b1a87a4af816e02389f996b2aae7047d4a8ddd"
+    },
+    {
+      "id": "medqa-us-test-01212",
+      "source_split": "test",
+      "source_row": 1212,
+      "stem_hash": "22f72a8590cd7f593c13fb52bb5599a86354e01ebc29e310592420c90e2f113b"
+    },
+    {
+      "id": "medqa-us-test-00392",
+      "source_split": "test",
+      "source_row": 392,
+      "stem_hash": "1bfe8e734d77f2e59b58c647c70fe07b07acf0b3698a19f891822e7e8861a920"
+    },
+    {
+      "id": "medqa-us-test-00972",
+      "source_split": "test",
+      "source_row": 972,
+      "stem_hash": "5e04e3125ec3f897669fff3e468ffd3481171251785b0d45410eebd84ad48d42"
+    },
+    {
+      "id": "medqa-us-test-00315",
+      "source_split": "test",
+      "source_row": 315,
+      "stem_hash": "16b361f352f7ba49de0c4e4c77127809cd87bb81c82ed6770d3e59eef636eaca"
+    },
+    {
+      "id": "medqa-us-test-00798",
+      "source_split": "test",
+      "source_row": 798,
+      "stem_hash": "945f3cffd93124c6c6ad99b15931786b1a420db4589d8fd9f4d1a9099a9842a5"
+    },
+    {
+      "id": "medqa-us-test-00749",
+      "source_split": "test",
+      "source_row": 749,
+      "stem_hash": "291f9c0222314ba40f803c18ba3bd794448583121a6ed8cc24ac208de3a2debd"
+    },
+    {
+      "id": "medqa-us-test-00002",
+      "source_split": "test",
+      "source_row": 2,
+      "stem_hash": "f958e90f15c5df8c274ce68a725fe9c5bf69fbd7185f61cf1730340f6af36400"
+    },
+    {
+      "id": "medqa-us-test-00561",
+      "source_split": "test",
+      "source_row": 561,
+      "stem_hash": "97e2a86284153ba039ebf46584d8ca85a20f4b26474d2880c74219c92837ff53"
+    },
+    {
+      "id": "medqa-us-test-00130",
+      "source_split": "test",
+      "source_row": 130,
+      "stem_hash": "4008053d5c6d18f3eca9d4b50eb28f4b22e9e35c0a376de49a1511cfd3e121af"
+    },
+    {
+      "id": "medqa-us-test-00013",
+      "source_split": "test",
+      "source_row": 13,
+      "stem_hash": "a3d5d0aae59c5cd75b938305c79ce1ccf7d0d5d4e6eebebc04126c51810c086d"
+    },
+    {
+      "id": "medqa-us-test-00149",
+      "source_split": "test",
+      "source_row": 149,
+      "stem_hash": "7ea85d336eba0fb8875269335ed9ac001dcd8a54cf2dee10a53bc75ada49b89b"
+    },
+    {
+      "id": "medqa-us-test-00321",
+      "source_split": "test",
+      "source_row": 321,
+      "stem_hash": "f54da17dfeaf4839e20cb85cf0e164b3964924a3dffe25c3c9ce702ae6da3f7e"
+    },
+    {
+      "id": "medqa-us-test-00788",
+      "source_split": "test",
+      "source_row": 788,
+      "stem_hash": "cce751748f1fac47cd46c8b6823609ad6a310e037f535767f9835eca58c14244"
+    },
+    {
+      "id": "medqa-us-test-01099",
+      "source_split": "test",
+      "source_row": 1099,
+      "stem_hash": "f27535f345e316b37c4ef622b1b487be48bc79d5e481b8d62f2e066cc73a9a76"
+    },
+    {
+      "id": "medqa-us-test-01039",
+      "source_split": "test",
+      "source_row": 1039,
+      "stem_hash": "adaa5e40396ca64cdc009c42f11e0f86b50d7ab2ceb05ec8896f6532bcf55a1a"
+    },
+    {
+      "id": "medqa-us-test-00572",
+      "source_split": "test",
+      "source_row": 572,
+      "stem_hash": "2778ab587294fac35881d2bf2a75089b73e82895bff9465e639078efb9ddec51"
+    },
+    {
+      "id": "medqa-us-test-00503",
+      "source_split": "test",
+      "source_row": 503,
+      "stem_hash": "3daa7dd000a3ba1809d7db74396740a504ba791adfc81ce74aa4b06e199617da"
+    },
+    {
+      "id": "medqa-us-test-00784",
+      "source_split": "test",
+      "source_row": 784,
+      "stem_hash": "4c88fb4c4ddd0406c473f932d03085cca939ea2e8f69108aed680a6e73d244e6"
+    },
+    {
+      "id": "medqa-us-test-00030",
+      "source_split": "test",
+      "source_row": 30,
+      "stem_hash": "965047461fc4efa174d73bf9978e3998fc365dfdd6042c8522363ff05a60a780"
+    },
+    {
+      "id": "medqa-us-test-00375",
+      "source_split": "test",
+      "source_row": 375,
+      "stem_hash": "2ac615e568e7ef2471a0a91856ed3daaae9b5de65848a11711d72c69f16478e1"
+    },
+    {
+      "id": "medqa-us-test-00664",
+      "source_split": "test",
+      "source_row": 664,
+      "stem_hash": "6f8497b75af699aa928f8bb151833a0219983e331f176c1f437a6aaa5a4a7177"
+    },
+    {
+      "id": "medqa-us-test-00922",
+      "source_split": "test",
+      "source_row": 922,
+      "stem_hash": "bd9861f5d467f8513e4a10117de6ac885583afde64138b431b00d83b6119cd60"
+    },
+    {
+      "id": "medqa-us-test-01168",
+      "source_split": "test",
+      "source_row": 1168,
+      "stem_hash": "20fd3538c901bf5acbbcfba28dfcbfb38dfe51e65ae0fd8275496d37cfbda4d8"
+    },
+    {
+      "id": "medqa-us-test-00172",
+      "source_split": "test",
+      "source_row": 172,
+      "stem_hash": "fb996acb4fdd9207843ad40eb51516ee3a28d844085ac2b7629fcb3ba07f86aa"
+    },
+    {
+      "id": "medqa-us-test-01185",
+      "source_split": "test",
+      "source_row": 1185,
+      "stem_hash": "d742bc2ea5d1d5553f36867a482178286385710c73df456f289b3a53afd70fe2"
+    },
+    {
+      "id": "medqa-us-test-01224",
+      "source_split": "test",
+      "source_row": 1224,
+      "stem_hash": "15cc5970270e8497853091b79038d02a7357835f72f65c6b30cd737f8b8d35c2"
+    },
+    {
+      "id": "medqa-us-test-00505",
+      "source_split": "test",
+      "source_row": 505,
+      "stem_hash": "b08fc8deea0270d57ebf5dbf35d7124fbc701293d3dc50343d9097ce04885264"
+    },
+    {
+      "id": "medqa-us-test-00262",
+      "source_split": "test",
+      "source_row": 262,
+      "stem_hash": "c2d8aa0aa66be0c475580c9ca36326c287c1152fc2619ae984d9e327eecd835c"
+    },
+    {
+      "id": "medqa-us-test-00917",
+      "source_split": "test",
+      "source_row": 917,
+      "stem_hash": "c9515871bd061beb30709e398c155e6311bac441849c37da9ed721528c6ebda5"
+    },
+    {
+      "id": "medqa-us-test-00459",
+      "source_split": "test",
+      "source_row": 459,
+      "stem_hash": "3fddcd206c78e0cbe8d047033aa42696dfad385ca71277860c6e4c1a497893e7"
+    },
+    {
+      "id": "medqa-us-test-00425",
+      "source_split": "test",
+      "source_row": 425,
+      "stem_hash": "7d71441dbb86f1cde12a2d7b969610d166a1f3edd1408f9ca03026c5d38e3f94"
+    },
+    {
+      "id": "medqa-us-test-00685",
+      "source_split": "test",
+      "source_row": 685,
+      "stem_hash": "fc0e2f3764b6445b80a48d852ef630a75505c9dd25f3aebbcf215b0b5af21d45"
+    },
+    {
+      "id": "medqa-us-test-00464",
+      "source_split": "test",
+      "source_row": 464,
+      "stem_hash": "b65a227aee093c7fce9827745e6c44aa6d35c9ac4ef01e1c691669faaf62b6d1"
+    },
+    {
+      "id": "medqa-us-test-00824",
+      "source_split": "test",
+      "source_row": 824,
+      "stem_hash": "ee16bf7024d22dd112ce4ae10ab470be72f9d55bf6ddb6887ad66dc366279425"
+    },
+    {
+      "id": "medqa-us-test-00423",
+      "source_split": "test",
+      "source_row": 423,
+      "stem_hash": "5b29ec35d125e8ef33e25a92d51ff9cb2def025c82bc7813f10b36c2a444c325"
+    },
+    {
+      "id": "medqa-us-test-00921",
+      "source_split": "test",
+      "source_row": 921,
+      "stem_hash": "bd6be9e6ff9e8f7af9d66f0cc4acf1456e4c41074fc71f9fb515824e09ed89e1"
+    },
+    {
+      "id": "medqa-us-test-00033",
+      "source_split": "test",
+      "source_row": 33,
+      "stem_hash": "cf3ca339d081f9ccdebe0ebc0b81e2d2e5cebbcdedb3078e382a9f656ef67810"
+    },
+    {
+      "id": "medqa-us-test-00152",
+      "source_split": "test",
+      "source_row": 152,
+      "stem_hash": "48094e4e64883ffaf05e27dc80f1234d0290e0145d717fc05abf7bf84b487405"
+    },
+    {
+      "id": "medqa-us-test-01214",
+      "source_split": "test",
+      "source_row": 1214,
+      "stem_hash": "110a7582c2554550f219b8c434a8375684e3cfab1ad5ba0cfe50cf8f30f94dcc"
+    },
+    {
+      "id": "medqa-us-test-00206",
+      "source_split": "test",
+      "source_row": 206,
+      "stem_hash": "a363e703dcd85bc98df2a044aa5ba6487bd41fe3e7c74ba2bbfbfc8d176ba317"
+    },
+    {
+      "id": "medqa-us-test-00499",
+      "source_split": "test",
+      "source_row": 499,
+      "stem_hash": "e4838be4dde9138707edc328b914252c2469149d30923fc56db1ddd4ea1f4f8f"
+    },
+    {
+      "id": "medqa-us-test-00482",
+      "source_split": "test",
+      "source_row": 482,
+      "stem_hash": "0228fa25f64a38dc250d65f4044a11724acc99eb5105b6e75f41aaa0a4000d0a"
+    },
+    {
+      "id": "medqa-us-test-00007",
+      "source_split": "test",
+      "source_row": 7,
+      "stem_hash": "1fcf37f8aaca527cf7a7c75d2eeefb41f710e96709c3895dc91d52ac8727e23c"
+    },
+    {
+      "id": "medqa-us-test-00814",
+      "source_split": "test",
+      "source_row": 814,
+      "stem_hash": "1aa3a0e91bedfc91a68b0f1c9663128c1691be4f649983552bf211dd98d998b5"
+    },
+    {
+      "id": "medqa-us-test-00862",
+      "source_split": "test",
+      "source_row": 862,
+      "stem_hash": "7396c2699460c6fa254fdb1aa5d7c081af3413add710e118535aee86fd13f55b"
+    },
+    {
+      "id": "medqa-us-test-00578",
+      "source_split": "test",
+      "source_row": 578,
+      "stem_hash": "d9e424a22c63c6511c5111793ee131260613a6ffc81edec13670f511366cf904"
+    },
+    {
+      "id": "medqa-us-test-00608",
+      "source_split": "test",
+      "source_row": 608,
+      "stem_hash": "b85fa9be4fe8e4a3027bdf61dc09593e52feb1fc4edd6c63f3c625b911a5d056"
+    },
+    {
+      "id": "medqa-us-test-00844",
+      "source_split": "test",
+      "source_row": 844,
+      "stem_hash": "1b52647c6bde8a8c8c6610cbfdbfb5179e80e7e5a1354a4513ed9c1a6be8b876"
+    },
+    {
+      "id": "medqa-us-test-00479",
+      "source_split": "test",
+      "source_row": 479,
+      "stem_hash": "96d0ed4e97c9447fbe40fef29d61b361b9ee4f1c7418ed66b29115e73a04a840"
+    },
+    {
+      "id": "medqa-us-test-00142",
+      "source_split": "test",
+      "source_row": 142,
+      "stem_hash": "15b5ecb34a7a2876e5582daee0387f3e4a3d81cf1008829fd29c4c3dda8fab95"
+    },
+    {
+      "id": "medqa-us-test-01006",
+      "source_split": "test",
+      "source_row": 1006,
+      "stem_hash": "4bf505316d7f744f01bac06720e44fc76a9ee4586ea3a93bf5e6664559d3406b"
+    },
+    {
+      "id": "medqa-us-test-01056",
+      "source_split": "test",
+      "source_row": 1056,
+      "stem_hash": "4ea8f13fb12de690f9be97f33d212292d363cf427d653558dba99a6e89691357"
+    },
+    {
+      "id": "medqa-us-test-00950",
+      "source_split": "test",
+      "source_row": 950,
+      "stem_hash": "7f78e20e32681896478995335dd0aef9522f551a47bedf969edc4601001d9be8"
+    },
+    {
+      "id": "medqa-us-test-00679",
+      "source_split": "test",
+      "source_row": 679,
+      "stem_hash": "db4623e384563806a402ca491bffa4ffbec542522cd74b00782ab555f73dc3d8"
+    },
+    {
+      "id": "medqa-us-test-00577",
+      "source_split": "test",
+      "source_row": 577,
+      "stem_hash": "3a8298ec176f261104a18b11365175264215c17a5d0ad25671e667ca22d075be"
+    },
+    {
+      "id": "medqa-us-test-00312",
+      "source_split": "test",
+      "source_row": 312,
+      "stem_hash": "ac1c151b3e49db16af5c1e839c45168c69ee758d12b0dc72cc1d0183a4fa2488"
+    },
+    {
+      "id": "medqa-us-test-01044",
+      "source_split": "test",
+      "source_row": 1044,
+      "stem_hash": "b3fc0428358a97611345fa205b2fba420be2ada7ed44dd092213b625a2667199"
+    },
+    {
+      "id": "medqa-us-test-01216",
+      "source_split": "test",
+      "source_row": 1216,
+      "stem_hash": "d22d970460bfb8769706fd6d3b2b01dad09020ee45ed9ac983d5a3451b013e18"
+    },
+    {
+      "id": "medqa-us-test-00041",
+      "source_split": "test",
+      "source_row": 41,
+      "stem_hash": "5d8a962ae3d2cebcf93d6de0612b0d7c4aaf3792b3da3fa1fe37bee45774aafb"
+    },
+    {
+      "id": "medqa-us-test-00678",
+      "source_split": "test",
+      "source_row": 678,
+      "stem_hash": "682a23972a03e703340ec1d97de5738e7f185c3a666ffa4de58dd644b3af44c7"
+    },
+    {
+      "id": "medqa-us-test-01178",
+      "source_split": "test",
+      "source_row": 1178,
+      "stem_hash": "30d91f8a6353f6f396c9dc2ad6c574df3afaa61034a2e4cf9504c1d91acd39dd"
+    },
+    {
+      "id": "medqa-us-test-00564",
+      "source_split": "test",
+      "source_row": 564,
+      "stem_hash": "57a0a847db8e06af0d766eb0a1bc926f8104f45fa8b52f2b67969dceac3a5af6"
+    },
+    {
+      "id": "medqa-us-test-01107",
+      "source_split": "test",
+      "source_row": 1107,
+      "stem_hash": "00e0cb8c48cad8075365a3c64057d95865059d4e1249d2bd1435f5083688edc5"
+    },
+    {
+      "id": "medqa-us-test-01170",
+      "source_split": "test",
+      "source_row": 1170,
+      "stem_hash": "de69607e04caa37b2c888acd7c7f9e11eadd05c9d69121e517577f7867982505"
+    },
+    {
+      "id": "medqa-us-test-00182",
+      "source_split": "test",
+      "source_row": 182,
+      "stem_hash": "46964ac111c6ef858b7fe244c8e40a550abf029c547eacd3c403a8ff9261665d"
+    },
+    {
+      "id": "medqa-us-test-00627",
+      "source_split": "test",
+      "source_row": 627,
+      "stem_hash": "0f224ed2044f82711778e983bfe3ee2d0c9b557c1f43db9a7eaa472293399055"
+    },
+    {
+      "id": "medqa-us-test-00673",
+      "source_split": "test",
+      "source_row": 673,
+      "stem_hash": "c74618e97575681d582df366d19235ecdc140e69573df294119485b6a65f9550"
+    },
+    {
+      "id": "medqa-us-test-00969",
+      "source_split": "test",
+      "source_row": 969,
+      "stem_hash": "be9f18c0e2b44ac7caa681ee384a67e74ae01c2db918988b04f55d4d2f909e0a"
+    },
+    {
+      "id": "medqa-us-test-00446",
+      "source_split": "test",
+      "source_row": 446,
+      "stem_hash": "d33de141cfbb992254e35a620794b1e7086019aaf888dce9778c25fdef06746c"
+    },
+    {
+      "id": "medqa-us-test-00244",
+      "source_split": "test",
+      "source_row": 244,
+      "stem_hash": "dfc1074ca78e0dbb5015a5c2f80c6286b1c57aaadcb47ed4f2f587faf9abf63c"
+    },
+    {
+      "id": "medqa-us-test-01179",
+      "source_split": "test",
+      "source_row": 1179,
+      "stem_hash": "68adcb6bd19c7d3bdb1f1ccca0cc7ebd9defcc7f4789604f49bc67a7ba81d77f"
+    },
+    {
+      "id": "medqa-us-test-01027",
+      "source_split": "test",
+      "source_row": 1027,
+      "stem_hash": "b86820818a11d5171ab8cc7cf7c0d007bf5188fe5c9e1a3118533131d2518472"
+    },
+    {
+      "id": "medqa-us-test-00162",
+      "source_split": "test",
+      "source_row": 162,
+      "stem_hash": "6fbb1b8f10a81b48ba6febbb9cdc45318baf8b33f8cc9515b7c90ad88183ef10"
+    },
+    {
+      "id": "medqa-us-test-00907",
+      "source_split": "test",
+      "source_row": 907,
+      "stem_hash": "0c8e202a4189e82620d167669afb2ee97de34f34a0c31c9776ee5d34910ff077"
+    },
+    {
+      "id": "medqa-us-test-00245",
+      "source_split": "test",
+      "source_row": 245,
+      "stem_hash": "7c395c0a4f40da211f567e3d02c5e6e262402fc5f7b0d662ed8be7ebbff87039"
+    },
+    {
+      "id": "medqa-us-test-00092",
+      "source_split": "test",
+      "source_row": 92,
+      "stem_hash": "69ace56d9dbd7a8f455c5a460fdba953869e4cd1fce9ad7c6c01c0f8332d601d"
+    },
+    {
+      "id": "medqa-us-test-00126",
+      "source_split": "test",
+      "source_row": 126,
+      "stem_hash": "bbfcb47a3c7f6b1790211378b761b6ba3797361f0f8930f882f09ed38fc6e779"
+    },
+    {
+      "id": "medqa-us-test-00809",
+      "source_split": "test",
+      "source_row": 809,
+      "stem_hash": "ce7641ceb7ae65ba62736773a63464f50a2c4667a852d5922b85c43ba71eaf32"
+    },
+    {
+      "id": "medqa-us-test-00072",
+      "source_split": "test",
+      "source_row": 72,
+      "stem_hash": "e771f2773e4c957cc0b10c147ac9d238b62e2fbae55480b002762bafc78ca5f5"
+    },
+    {
+      "id": "medqa-us-test-00908",
+      "source_split": "test",
+      "source_row": 908,
+      "stem_hash": "e000033104f64ae524b17123cafd81fb3bc058eef1867f21a0575518fe26a2bf"
+    },
+    {
+      "id": "medqa-us-test-00932",
+      "source_split": "test",
+      "source_row": 932,
+      "stem_hash": "f7c54e5d42c0a486779c204cab81d057123824560c22c6bb1d21c7f0ea5dee43"
+    },
+    {
+      "id": "medqa-us-test-00278",
+      "source_split": "test",
+      "source_row": 278,
+      "stem_hash": "4c861f268adf681aff67715b8138494abf5a1a1464284eb599fd8d81a4ce2f9c"
+    },
+    {
+      "id": "medqa-us-test-00731",
+      "source_split": "test",
+      "source_row": 731,
+      "stem_hash": "0f2ac47adcb4b6dcd9112093e30de067df0cdae0c455c9a9ae85521ef59227e0"
+    }
+  ],
+  "development": [
+    {
+      "id": "medqa-us-train-06330",
+      "source_split": "train",
+      "source_row": 6330,
+      "stem_hash": "32eaab8762c6edd872c455905a931a6493d190cdb21f933649ad0133ab49c12a"
+    },
+    {
+      "id": "medqa-us-train-05119",
+      "source_split": "train",
+      "source_row": 5119,
+      "stem_hash": "0457488c63a75db965a213ce6fc0c4b67805e2621f1120361b111ca61df6ea0f"
+    },
+    {
+      "id": "medqa-us-train-05627",
+      "source_split": "train",
+      "source_row": 5627,
+      "stem_hash": "6451b64e2ed92f09c207e8120ac0332fbc13f904f95a7221b3a0e67ed5ebcaff"
+    },
+    {
+      "id": "medqa-us-train-09877",
+      "source_split": "train",
+      "source_row": 9877,
+      "stem_hash": "abbe971324fe82c01c6878ec604850f29855a17f7f1b52bc40c5e5ee0119e5c7"
+    },
+    {
+      "id": "medqa-us-train-00112",
+      "source_split": "train",
+      "source_row": 112,
+      "stem_hash": "d30fc63a85fe149d8d56202d5f585832852b492138fd40ebdc37b12d2bf071c4"
+    },
+    {
+      "id": "medqa-us-train-09057",
+      "source_split": "train",
+      "source_row": 9057,
+      "stem_hash": "49ad5e2c4862bf996b21232569d89d161a06d43a83564a52c9818470f8645f7f"
+    },
+    {
+      "id": "medqa-us-train-01310",
+      "source_split": "train",
+      "source_row": 1310,
+      "stem_hash": "8db329645234c941848626fcbc494fdefe74fb7c595639c2ce95d809dd73599f"
+    },
+    {
+      "id": "medqa-us-train-03360",
+      "source_split": "train",
+      "source_row": 3360,
+      "stem_hash": "113aa6fb8da83a5893bff43547576e7c49f352fff1308473fb2854b53d1cca58"
+    },
+    {
+      "id": "medqa-us-train-04120",
+      "source_split": "train",
+      "source_row": 4120,
+      "stem_hash": "faeb059192f5f87fe5d2106ebc6c68e8b46bc640bc408271318bdf901a144846"
+    },
+    {
+      "id": "medqa-us-train-09193",
+      "source_split": "train",
+      "source_row": 9193,
+      "stem_hash": "a411d0b78d9c59ff3af2f682453486051a1b1c83c9f95a90e88b2d742b5df1aa"
+    },
+    {
+      "id": "medqa-us-train-00937",
+      "source_split": "train",
+      "source_row": 937,
+      "stem_hash": "b868746877f9e370e2b594d70e79a639d9d7c5fb34737f9e14cfd94bc2b1b93b"
+    },
+    {
+      "id": "medqa-us-train-08737",
+      "source_split": "train",
+      "source_row": 8737,
+      "stem_hash": "0c618e348070f0dd6d7c29a3d89bafaa39ae01c20c71ac36a3f263f758e2d655"
+    },
+    {
+      "id": "medqa-us-train-10079",
+      "source_split": "train",
+      "source_row": 10079,
+      "stem_hash": "92de26860562657998fb3f8e6fbd1afdf71b83c0c9c4f6534ca2141a8d65bd4f"
+    },
+    {
+      "id": "medqa-us-train-03427",
+      "source_split": "train",
+      "source_row": 3427,
+      "stem_hash": "642100b1daccddc29a94d1cda2f394262a9d6183c913fed6543df645abac57f9"
+    },
+    {
+      "id": "medqa-us-train-06288",
+      "source_split": "train",
+      "source_row": 6288,
+      "stem_hash": "b50d7f1ad8a658f3532c3c0f71d9facce6dcceb0e11b0283f8250486cf1d8337"
+    },
+    {
+      "id": "medqa-us-train-01161",
+      "source_split": "train",
+      "source_row": 1161,
+      "stem_hash": "75047286f4196f8f91d72bc84f2cd7ca03149aa896899da69c3fc227df237a07"
+    },
+    {
+      "id": "medqa-us-train-01608",
+      "source_split": "train",
+      "source_row": 1608,
+      "stem_hash": "d2e1948fa2dbdc810039e3274794f09954630d7f1dc7ff6f63e43c4cd64e0cbe"
+    },
+    {
+      "id": "medqa-us-train-08181",
+      "source_split": "train",
+      "source_row": 8181,
+      "stem_hash": "1473b72f6e0a81992a8987bef571f60878970037d53a0e4fee538703ca38b208"
+    },
+    {
+      "id": "medqa-us-train-08081",
+      "source_split": "train",
+      "source_row": 8081,
+      "stem_hash": "e3242b98c5fc2ddea2927797816cb3039552ba0893238dc1ca5c4e080f0b7898"
+    },
+    {
+      "id": "medqa-us-train-03083",
+      "source_split": "train",
+      "source_row": 3083,
+      "stem_hash": "3d4a7ae6f3fcc7a3a11ab31030a76b701082386730a4b20e293823bf5c99fc4a"
+    },
+    {
+      "id": "medqa-us-train-01747",
+      "source_split": "train",
+      "source_row": 1747,
+      "stem_hash": "838843dbf3d4885a02276c1760f9b4d0bf8ce8155952df1f78a943132cc5fbdd"
+    },
+    {
+      "id": "medqa-us-train-03765",
+      "source_split": "train",
+      "source_row": 3765,
+      "stem_hash": "d7b281d9ea8f9fdb2d4b55a36ccb807a329ef79e678b4c942dcbdf360480e8e3"
+    },
+    {
+      "id": "medqa-us-train-09074",
+      "source_split": "train",
+      "source_row": 9074,
+      "stem_hash": "5a0bc2a8997f557802a0deac654bd64b5d5d9bccc0f17efcd64e82cebf82773a"
+    },
+    {
+      "id": "medqa-us-train-08390",
+      "source_split": "train",
+      "source_row": 8390,
+      "stem_hash": "b636d20a0b952a445d15d4b00de2efbf73519121071a66c240d9c2e5d37f0ba2"
+    },
+    {
+      "id": "medqa-us-train-07441",
+      "source_split": "train",
+      "source_row": 7441,
+      "stem_hash": "438baae93843cce2db6e1cdd78c723bb0c0ed456de5ec4ddc984a756d5caf34d"
+    },
+    {
+      "id": "medqa-us-train-01777",
+      "source_split": "train",
+      "source_row": 1777,
+      "stem_hash": "62cc481c533551dfadaef51b29a061651f82632f833c61f46b8ca59f9e6bab0e"
+    },
+    {
+      "id": "medqa-us-train-09825",
+      "source_split": "train",
+      "source_row": 9825,
+      "stem_hash": "71b1347c059fb03b0b3d5af8b6aeb18c04e409099bc3a625561722ab780c45a0"
+    },
+    {
+      "id": "medqa-us-train-03043",
+      "source_split": "train",
+      "source_row": 3043,
+      "stem_hash": "e83493eb2a56d9d0e84bf85d1c7aaa43c809cd7698c0f08c7f33355fa4b7b5cd"
+    },
+    {
+      "id": "medqa-us-train-05223",
+      "source_split": "train",
+      "source_row": 5223,
+      "stem_hash": "bed32b3e0cb08007da30d9033df2f5e9d90f5b2ef7af6a248b0d520c7ed026d8"
+    },
+    {
+      "id": "medqa-us-train-01408",
+      "source_split": "train",
+      "source_row": 1408,
+      "stem_hash": "8ac121fa1ba57c99961bd7f9d7f040c5d7b8437254134f89a50a3fd76a8a773a"
+    },
+    {
+      "id": "medqa-us-train-09762",
+      "source_split": "train",
+      "source_row": 9762,
+      "stem_hash": "f3dbdce4d7c2b6cf60d02f78637cdd40ea130458445338178b95c5c44648b813"
+    },
+    {
+      "id": "medqa-us-train-06098",
+      "source_split": "train",
+      "source_row": 6098,
+      "stem_hash": "2bdba4feaa55dfabf8fef2e701c1c42274110cc182eed6a9c6db9153db21282a"
+    },
+    {
+      "id": "medqa-us-train-08367",
+      "source_split": "train",
+      "source_row": 8367,
+      "stem_hash": "5b59b68e8511ae9b70ee8d68bedb5e2d2acb8ceb8226f556874f0725b978cccc"
+    },
+    {
+      "id": "medqa-us-train-08345",
+      "source_split": "train",
+      "source_row": 8345,
+      "stem_hash": "32f39a49e21a1a550f17427827805d27a53e7247a3f073491986d3f2ad2db013"
+    },
+    {
+      "id": "medqa-us-train-06868",
+      "source_split": "train",
+      "source_row": 6868,
+      "stem_hash": "254c970f3826bad4725d27a1161e8bba7b03aea306d34229797eb4962c718f73"
+    },
+    {
+      "id": "medqa-us-train-06813",
+      "source_split": "train",
+      "source_row": 6813,
+      "stem_hash": "7f0b055243c908054cb98367609c8fe07b41b47ae3766a7d39a80e25a71094f2"
+    },
+    {
+      "id": "medqa-us-train-07035",
+      "source_split": "train",
+      "source_row": 7035,
+      "stem_hash": "cfd61dc4b8dc28c99175e5cf80f9717548b19224a450bab1a00b3d90dcc9407c"
+    },
+    {
+      "id": "medqa-us-train-04250",
+      "source_split": "train",
+      "source_row": 4250,
+      "stem_hash": "fb8bb47d462146b5e0a235c6f62f7e30d3965274641b5a16b40348bd7f3ceaa9"
+    },
+    {
+      "id": "medqa-us-train-02122",
+      "source_split": "train",
+      "source_row": 2122,
+      "stem_hash": "c530fcbaf5c46200ddf43af6299c3add4fcf9afbad8dce1ba8cc791f39d21d93"
+    },
+    {
+      "id": "medqa-us-train-04432",
+      "source_split": "train",
+      "source_row": 4432,
+      "stem_hash": "f736e79a79a9ae8c411ba469ef0f726cf911ca46f7caccc3a1fcad0bf9dec237"
+    },
+    {
+      "id": "medqa-us-train-06584",
+      "source_split": "train",
+      "source_row": 6584,
+      "stem_hash": "895fd1f5b4023f6929f98d025c520e387d23dbb48e964f75e6943621dea4c010"
+    },
+    {
+      "id": "medqa-us-train-00031",
+      "source_split": "train",
+      "source_row": 31,
+      "stem_hash": "7371a314b031bc37f60ee1e62efd9976fe4b7478d7d822074cdfd5ec7b9705fa"
+    },
+    {
+      "id": "medqa-us-train-07323",
+      "source_split": "train",
+      "source_row": 7323,
+      "stem_hash": "ec90f6189506477dcb66cf18757e2c440612a334a809721adb0282320dbf186f"
+    },
+    {
+      "id": "medqa-us-train-00960",
+      "source_split": "train",
+      "source_row": 960,
+      "stem_hash": "ff1b3dcbb713be92c020802d59d1500cbd0beb2d980b61dd55b1f3d34e4c5083"
+    },
+    {
+      "id": "medqa-us-train-02958",
+      "source_split": "train",
+      "source_row": 2958,
+      "stem_hash": "2bf628ea9802bd00ac7d0b2d0a50def33318361b45f4f041f79a7bbd336eec16"
+    },
+    {
+      "id": "medqa-us-train-01856",
+      "source_split": "train",
+      "source_row": 1856,
+      "stem_hash": "d989f207219299a4a5d830ae5346244422b4e7b23ec62542357d155db6fe0dee"
+    },
+    {
+      "id": "medqa-us-train-07559",
+      "source_split": "train",
+      "source_row": 7559,
+      "stem_hash": "6a27e46e24cb432d089198db8e19c20cde57d87d7f46d9b11260b9e2c55afbad"
+    },
+    {
+      "id": "medqa-us-train-06277",
+      "source_split": "train",
+      "source_row": 6277,
+      "stem_hash": "4cfea3a09c5d641b609f7975ed918dd6d1149119da9feee2e40e6c1e04a049e5"
+    },
+    {
+      "id": "medqa-us-train-00766",
+      "source_split": "train",
+      "source_row": 766,
+      "stem_hash": "3df456a47ea5267c15c9fa63a0074b1660b159d4adb16ceeab3a517af9cba593"
+    },
+    {
+      "id": "medqa-us-train-06622",
+      "source_split": "train",
+      "source_row": 6622,
+      "stem_hash": "e8a3e8c011c29bef2343797323f8bdb078874ad040b0116e8ba39f07bf324b81"
+    },
+    {
+      "id": "medqa-us-train-06353",
+      "source_split": "train",
+      "source_row": 6353,
+      "stem_hash": "e79e36be35e458499ca9e58ad6ce49d9c5d01a95e25804b46ff6c98cd3b46d81"
+    },
+    {
+      "id": "medqa-us-train-01970",
+      "source_split": "train",
+      "source_row": 1970,
+      "stem_hash": "9c2ddf64a0f55a2934068aa1c1d75c79497bc46990b1032fd26f69e87214e0d0"
+    },
+    {
+      "id": "medqa-us-train-01035",
+      "source_split": "train",
+      "source_row": 1035,
+      "stem_hash": "b7f25ce6509156a165708ab48c53a34e94c4bd9e772883695a9e1e6638d6a3f0"
+    },
+    {
+      "id": "medqa-us-train-01591",
+      "source_split": "train",
+      "source_row": 1591,
+      "stem_hash": "bbaef74e9cf4f5668e811b373611eb498f1752a3e4eaacffa8bff8482d03a8c5"
+    },
+    {
+      "id": "medqa-us-train-07462",
+      "source_split": "train",
+      "source_row": 7462,
+      "stem_hash": "831e37fb8aa3f3fc5eeaa1f294f9acf89139a5007b41e740f3c4fcc720e9d8bd"
+    },
+    {
+      "id": "medqa-us-train-08978",
+      "source_split": "train",
+      "source_row": 8978,
+      "stem_hash": "7bba64992ad7081d260963b20cb431cd35ba362f6b329aeae6c3d3ed1e32ea56"
+    },
+    {
+      "id": "medqa-us-train-00133",
+      "source_split": "train",
+      "source_row": 133,
+      "stem_hash": "51ab5b3ea0f86bf591a2681e5f580ac0b43c58d451c73d92fc0c411d716d9f3d"
+    },
+    {
+      "id": "medqa-us-train-05780",
+      "source_split": "train",
+      "source_row": 5780,
+      "stem_hash": "5978d28c9a979461ca3db6272bddd7a2df5b64e082852aa80ae6ad80391bdbaa"
+    },
+    {
+      "id": "medqa-us-train-03679",
+      "source_split": "train",
+      "source_row": 3679,
+      "stem_hash": "571b2034e634bf7cb8686305a4f1326174d8f26e978be23063aa1a9df2675e04"
+    },
+    {
+      "id": "medqa-us-train-06008",
+      "source_split": "train",
+      "source_row": 6008,
+      "stem_hash": "0c055b227fd8fd7b373f1b22cc4c2ec8130394c0d6c80859ab8438dbf810ac3c"
+    },
+    {
+      "id": "medqa-us-train-02456",
+      "source_split": "train",
+      "source_row": 2456,
+      "stem_hash": "2d774b90c68c338af9637cec0f581508838f3459b62d509529a24b90118ed4b5"
+    },
+    {
+      "id": "medqa-us-train-00689",
+      "source_split": "train",
+      "source_row": 689,
+      "stem_hash": "c9137e48b516aa2d3de0172bbb7423bdd8d8219f41c71da3b0accd7dd2e865a7"
+    },
+    {
+      "id": "medqa-us-train-00833",
+      "source_split": "train",
+      "source_row": 833,
+      "stem_hash": "28366a8dace94ff31e40941330ed39b75c03a25f5db2ec0311fcfb73ff2581fb"
+    },
+    {
+      "id": "medqa-us-train-00076",
+      "source_split": "train",
+      "source_row": 76,
+      "stem_hash": "aba3a072167388df07f711e80555ce7387f7e5d0b855c1656587ee0d0b644ad6"
+    },
+    {
+      "id": "medqa-us-train-01016",
+      "source_split": "train",
+      "source_row": 1016,
+      "stem_hash": "1ad70b0b82e4ebc942e11255eeec55cbad3e9c52b95c8efe2d3b7cb3a2288423"
+    },
+    {
+      "id": "medqa-us-train-05147",
+      "source_split": "train",
+      "source_row": 5147,
+      "stem_hash": "6b8288e48d066c8f1921041baef04dbf7c017ec82a48d3174a7e49d8eb7d921f"
+    },
+    {
+      "id": "medqa-us-train-08096",
+      "source_split": "train",
+      "source_row": 8096,
+      "stem_hash": "8054492b48b06660532bbaf1206673d1a7628d454f360a9f1cf85b73dfd66d7c"
+    },
+    {
+      "id": "medqa-us-train-08820",
+      "source_split": "train",
+      "source_row": 8820,
+      "stem_hash": "5db8385c5f03cfbc3b8035a0a968d0c04892d2f4b4d4b5feb5734f937b57922f"
+    },
+    {
+      "id": "medqa-us-train-00021",
+      "source_split": "train",
+      "source_row": 21,
+      "stem_hash": "2b05a23306d62c229511f4ea8d8338444efe46380d3f01c755b1e56d3ce7868d"
+    },
+    {
+      "id": "medqa-us-train-02382",
+      "source_split": "train",
+      "source_row": 2382,
+      "stem_hash": "41ee745b2b5c37bb6ed8c7481484b7e918e9589885d03012f08a0d480ad38f60"
+    },
+    {
+      "id": "medqa-us-train-08383",
+      "source_split": "train",
+      "source_row": 8383,
+      "stem_hash": "7dc1f40f16b8b9bd941e89ac858d40307fc8ee6d53be1a4da5d91a42c469f757"
+    },
+    {
+      "id": "medqa-us-train-00051",
+      "source_split": "train",
+      "source_row": 51,
+      "stem_hash": "ff813e9dde958642fbb10a484d8f466749074e1b5238cb4051d708607c822cff"
+    },
+    {
+      "id": "medqa-us-train-04969",
+      "source_split": "train",
+      "source_row": 4969,
+      "stem_hash": "07b9934c4f7e7abaf5862849c2ec24c1cecb87f4ec831fa5747f231b060624bb"
+    },
+    {
+      "id": "medqa-us-train-04544",
+      "source_split": "train",
+      "source_row": 4544,
+      "stem_hash": "64e17e3dbc5b7fe3ce029ebc5605c5608c7577fc2737da7e2dba787002fde1b9"
+    },
+    {
+      "id": "medqa-us-train-00204",
+      "source_split": "train",
+      "source_row": 204,
+      "stem_hash": "4caca53f2dde6e03b512f94ba3a576e6b400ade95ce0f5fe9870c5ce8fe30839"
+    },
+    {
+      "id": "medqa-us-train-03397",
+      "source_split": "train",
+      "source_row": 3397,
+      "stem_hash": "3f4ba13c957ebfc7b350e2208ad95481ea46ac13335d923e3d100450a4436bc4"
+    },
+    {
+      "id": "medqa-us-train-03721",
+      "source_split": "train",
+      "source_row": 3721,
+      "stem_hash": "1fd17d60775e1050c5dbed8cb0e33e4d056cc2195906022032ecc948f945e92d"
+    },
+    {
+      "id": "medqa-us-train-10142",
+      "source_split": "train",
+      "source_row": 10142,
+      "stem_hash": "f67aea6ccf7ce96f9faee67313459799bf93378ea61bc3f8875785684f6a9cc5"
+    },
+    {
+      "id": "medqa-us-train-02741",
+      "source_split": "train",
+      "source_row": 2741,
+      "stem_hash": "25aa13366bd0791efedf9a0f69fbdb1b02be28c0b57469d9b19cc596ebb6fe75"
+    },
+    {
+      "id": "medqa-us-train-01459",
+      "source_split": "train",
+      "source_row": 1459,
+      "stem_hash": "2bf83d1043602c2567ab0c93e4e8f0777c574ad8d588974bd6e63acd9d7efcb6"
+    },
+    {
+      "id": "medqa-us-train-09941",
+      "source_split": "train",
+      "source_row": 9941,
+      "stem_hash": "9d9561a11c90ea9ece1800e754896de1e1b4fb96200bd81c2cfa66215193d23a"
+    },
+    {
+      "id": "medqa-us-train-08700",
+      "source_split": "train",
+      "source_row": 8700,
+      "stem_hash": "8bda7b019b0e66fbe8fe110e063f07e5c8699790d18229233e0631b76b340043"
+    },
+    {
+      "id": "medqa-us-train-00067",
+      "source_split": "train",
+      "source_row": 67,
+      "stem_hash": "9b6a84a17c26c0a4849614328899276c4d94479600c41c8579b621a5a07f018a"
+    },
+    {
+      "id": "medqa-us-train-03653",
+      "source_split": "train",
+      "source_row": 3653,
+      "stem_hash": "6f381e0a80e5897cb3c1715ec45a16cc7f55fe52c4ad440f01991307c465aaa4"
+    },
+    {
+      "id": "medqa-us-train-09087",
+      "source_split": "train",
+      "source_row": 9087,
+      "stem_hash": "ce5557ceed8008d60c82edee4c0c3a7e3bcaf5e12120fc9f1543e0c675cf0a2a"
+    },
+    {
+      "id": "medqa-us-train-01579",
+      "source_split": "train",
+      "source_row": 1579,
+      "stem_hash": "b9ad5549fbd06879fef858484ed877c89d983438819b0106e35322f1ff553e3f"
+    },
+    {
+      "id": "medqa-us-train-03041",
+      "source_split": "train",
+      "source_row": 3041,
+      "stem_hash": "8fd96795ad144182737eca5cc802fb78c7e70f94e9a46d1860764725192e2e0e"
+    },
+    {
+      "id": "medqa-us-train-02397",
+      "source_split": "train",
+      "source_row": 2397,
+      "stem_hash": "903b30e2d18fe62c04d606c70860c6018a1060f59ea2f1f32844ca72a3cd28e3"
+    },
+    {
+      "id": "medqa-us-train-07412",
+      "source_split": "train",
+      "source_row": 7412,
+      "stem_hash": "894d0422d05314b9c08f122c9fdae47748fbea0ec76a85ef304155a042006a16"
+    },
+    {
+      "id": "medqa-us-train-00472",
+      "source_split": "train",
+      "source_row": 472,
+      "stem_hash": "2dee0b354ed8b786d172340d3eb28546b208ffa12db5f01493342e3a3063789a"
+    },
+    {
+      "id": "medqa-us-train-09213",
+      "source_split": "train",
+      "source_row": 9213,
+      "stem_hash": "a0945037f325f3aaf086ea7c5c657e33b3a942b6fe29bb3283ccef7907603ef1"
+    },
+    {
+      "id": "medqa-us-train-08155",
+      "source_split": "train",
+      "source_row": 8155,
+      "stem_hash": "949a29b2a7cdb500c8e3904c7353ce288acbf4dd860d28d3708f385c79d1e4e2"
+    },
+    {
+      "id": "medqa-us-train-03905",
+      "source_split": "train",
+      "source_row": 3905,
+      "stem_hash": "4ef3fd8a1ef71f9824daf236456c3f105dd2c2e57d17add590451dba7bda8208"
+    },
+    {
+      "id": "medqa-us-train-09521",
+      "source_split": "train",
+      "source_row": 9521,
+      "stem_hash": "06300c22f5fd746f715f03a3e3c1ea2f3980bc7b23e7d63466f8546f6fb63435"
+    },
+    {
+      "id": "medqa-us-train-05134",
+      "source_split": "train",
+      "source_row": 5134,
+      "stem_hash": "14468e74b4e2d2b5b07d99075d5a617dc9a297321ca9d3f35902d4d49b677e0a"
+    },
+    {
+      "id": "medqa-us-train-06801",
+      "source_split": "train",
+      "source_row": 6801,
+      "stem_hash": "805887fb67bf5fa01fe221006b6041a27391ffea84954c6313ec01500bf228ad"
+    },
+    {
+      "id": "medqa-us-train-06474",
+      "source_split": "train",
+      "source_row": 6474,
+      "stem_hash": "49cee90d8727496587d8d6affe56c70e38186a6a19683b59588cf91b1fc54bbd"
+    },
+    {
+      "id": "medqa-us-train-03973",
+      "source_split": "train",
+      "source_row": 3973,
+      "stem_hash": "832650341752cbbb25a0735f8af2da7e4f5cb8b4327906931a3fd7da1e3c49d1"
+    },
+    {
+      "id": "medqa-us-train-07345",
+      "source_split": "train",
+      "source_row": 7345,
+      "stem_hash": "718ed3dbe93d88ac26d268a1a92f9d2e5fcb26189a26f8a167f2264709883f60"
+    },
+    {
+      "id": "medqa-us-train-05244",
+      "source_split": "train",
+      "source_row": 5244,
+      "stem_hash": "cf1df422a5e41eb34b09a9e08dacf432408d1e8de9483d72123b657d82cfdd52"
+    },
+    {
+      "id": "medqa-us-train-02400",
+      "source_split": "train",
+      "source_row": 2400,
+      "stem_hash": "ee3279d4f9889f4e0ced393741c887dae6af6e5c46345a184f9e6e39231efd23"
+    },
+    {
+      "id": "medqa-us-train-04705",
+      "source_split": "train",
+      "source_row": 4705,
+      "stem_hash": "97cdce05052e33fde51cd9cdc107ded0a7aff38bfbd10590dcdb2d5871e3ee1d"
+    },
+    {
+      "id": "medqa-us-train-05058",
+      "source_split": "train",
+      "source_row": 5058,
+      "stem_hash": "d60202b3f8e32ea36cda157a2a56b5d656dde5a353d427d47fa2b7376c092a89"
+    },
+    {
+      "id": "medqa-us-train-05549",
+      "source_split": "train",
+      "source_row": 5549,
+      "stem_hash": "0a6ae7d7f04cbe6f7b00b0f0bfcac4c0faff4ff1f046ada598848e9f721d8a21"
+    },
+    {
+      "id": "medqa-us-train-09760",
+      "source_split": "train",
+      "source_row": 9760,
+      "stem_hash": "31e9741187dc8c095ccb7db2c75b5d66cf2ad501e19ae73c4ea9385291f3aa38"
+    },
+    {
+      "id": "medqa-us-train-09513",
+      "source_split": "train",
+      "source_row": 9513,
+      "stem_hash": "0f0a097feb8d3841a06563f43c6319ba133503fb28b923c704c4c5d64bc9151f"
+    },
+    {
+      "id": "medqa-us-train-03986",
+      "source_split": "train",
+      "source_row": 3986,
+      "stem_hash": "a0ee24774bce00f95d764e4a665b5cb62501401e89c6665c50647254af0b4181"
+    },
+    {
+      "id": "medqa-us-train-02994",
+      "source_split": "train",
+      "source_row": 2994,
+      "stem_hash": "7d5eff84e7f5b01def55007b7ecd33a06a5bb75ece4d3b7bd6d96672691d318a"
+    },
+    {
+      "id": "medqa-us-train-02618",
+      "source_split": "train",
+      "source_row": 2618,
+      "stem_hash": "48e90486595ad784eb4ae07cc8fc4e6e21b4938b748f4a1d60c7609cf8283e0c"
+    },
+    {
+      "id": "medqa-us-train-08243",
+      "source_split": "train",
+      "source_row": 8243,
+      "stem_hash": "67ab1df16527858f89f4bdd2006c4dd19db470a73ee612932fb723c49e43a719"
+    },
+    {
+      "id": "medqa-us-train-03945",
+      "source_split": "train",
+      "source_row": 3945,
+      "stem_hash": "db24770c328b7c9d13af7189cff0257f67cc539385aa76190e2c89bd165ef4c7"
+    },
+    {
+      "id": "medqa-us-train-08600",
+      "source_split": "train",
+      "source_row": 8600,
+      "stem_hash": "72ee2db9300f825636393e0fb079aa03c136663c5fd9334305ab88c2567f562c"
+    },
+    {
+      "id": "medqa-us-train-08031",
+      "source_split": "train",
+      "source_row": 8031,
+      "stem_hash": "c3d37eb52445570a358c8ff1589cb4e08a7fadfd640f2fb0ce0f577244599a8e"
+    },
+    {
+      "id": "medqa-us-train-08018",
+      "source_split": "train",
+      "source_row": 8018,
+      "stem_hash": "2d475b782cf6ad41f2e5bf57ebe8a89401cb9c809001c7b4b1b2fc2143d26097"
+    },
+    {
+      "id": "medqa-us-train-08859",
+      "source_split": "train",
+      "source_row": 8859,
+      "stem_hash": "d3d79a46417c624e9c5a1750a4fa5bd6a30991c346f2300c682a1446201b6228"
+    },
+    {
+      "id": "medqa-us-train-05980",
+      "source_split": "train",
+      "source_row": 5980,
+      "stem_hash": "a2b9a2cea43826c693a1ecc297945c64ba626c0a8390ec52ee23ffbd1dfd672f"
+    },
+    {
+      "id": "medqa-us-train-06041",
+      "source_split": "train",
+      "source_row": 6041,
+      "stem_hash": "f170bbfeba36e916180238f66fdd4bd81ff86840003dab8a510b508afe6ef3ef"
+    },
+    {
+      "id": "medqa-us-train-05747",
+      "source_split": "train",
+      "source_row": 5747,
+      "stem_hash": "7db15d5f60e485df6c13a907db663303ce80f1720b099ee5a4e0a451e31d7216"
+    },
+    {
+      "id": "medqa-us-train-02275",
+      "source_split": "train",
+      "source_row": 2275,
+      "stem_hash": "c6d41301ec58fc3aa66e2b1a5b0f059f36ece165b15f746a2bff4ba4d44f208b"
+    },
+    {
+      "id": "medqa-us-train-01034",
+      "source_split": "train",
+      "source_row": 1034,
+      "stem_hash": "1a0f3c801a519f3f10b736f7c15ad48b007783768b05d69c7dc0df714c022d7c"
+    },
+    {
+      "id": "medqa-us-train-05464",
+      "source_split": "train",
+      "source_row": 5464,
+      "stem_hash": "f1c78eee18f5ba9440c8007c27da1029ea499a60518effd3ad415049b4d0f60c"
+    },
+    {
+      "id": "medqa-us-train-09067",
+      "source_split": "train",
+      "source_row": 9067,
+      "stem_hash": "eb57910ec23cb8a2a7592fea112fd0b86487a2827c72fe9f515a4c8430eeb443"
+    },
+    {
+      "id": "medqa-us-train-05078",
+      "source_split": "train",
+      "source_row": 5078,
+      "stem_hash": "463dc81809330efcf69903f8b0737c966ac7295f1d7ba2d45b4ca564a16cbf66"
+    },
+    {
+      "id": "medqa-us-train-06130",
+      "source_split": "train",
+      "source_row": 6130,
+      "stem_hash": "bf8437da5f2676813e3a1ee784a4c058721043b22752551b87cd5341affb58c3"
+    },
+    {
+      "id": "medqa-us-train-07672",
+      "source_split": "train",
+      "source_row": 7672,
+      "stem_hash": "77857d109034fba4ada585c71ed2586f0c9c9b962a4c80c6ae9ab3b5f84e7be2"
+    },
+    {
+      "id": "medqa-us-train-04284",
+      "source_split": "train",
+      "source_row": 4284,
+      "stem_hash": "1e6ecc43c96e61aca9a034fddb5d4149561deaf9211e926286c5e6804685e513"
+    },
+    {
+      "id": "medqa-us-train-09585",
+      "source_split": "train",
+      "source_row": 9585,
+      "stem_hash": "86ed410380ca9c6e0802584b0c9a726f4b545c42ab3eaab4f5dbe103bf50e148"
+    },
+    {
+      "id": "medqa-us-train-08710",
+      "source_split": "train",
+      "source_row": 8710,
+      "stem_hash": "c066748143df387f369d2911d9d3e1dc4d676fb108eeffb7387454c80275e862"
+    },
+    {
+      "id": "medqa-us-train-06850",
+      "source_split": "train",
+      "source_row": 6850,
+      "stem_hash": "5065f71f6b6ab31c1a4bfaa4ea978f1bc2ed87ea7c0a0d322839763f6877a28d"
+    },
+    {
+      "id": "medqa-us-train-05571",
+      "source_split": "train",
+      "source_row": 5571,
+      "stem_hash": "e284fc289ef3ae78898324865f594c21fb086f79244173bd9c78be00866cfa1a"
+    },
+    {
+      "id": "medqa-us-train-00748",
+      "source_split": "train",
+      "source_row": 748,
+      "stem_hash": "18ea21938872c64c3430a597551ba42566ce0549d1d99a47ae289b7c262f9145"
+    },
+    {
+      "id": "medqa-us-train-01439",
+      "source_split": "train",
+      "source_row": 1439,
+      "stem_hash": "a3ca3e792769e80dd6e59f16553da57417285369c40b929321233ead1b2f0514"
+    },
+    {
+      "id": "medqa-us-train-09676",
+      "source_split": "train",
+      "source_row": 9676,
+      "stem_hash": "1852f4ede9268b785f08e24996413620933dd629926d597f2e2dce09ce6ce9db"
+    },
+    {
+      "id": "medqa-us-train-09223",
+      "source_split": "train",
+      "source_row": 9223,
+      "stem_hash": "446d05c4f643dd2bb72ea83fb4e3228ca58400f659fd2b44afb3d78c2e307028"
+    },
+    {
+      "id": "medqa-us-train-01390",
+      "source_split": "train",
+      "source_row": 1390,
+      "stem_hash": "74091639f0411458dc78d50544e0b4913a817a563534db57c506ea46f988ad4a"
+    },
+    {
+      "id": "medqa-us-train-08079",
+      "source_split": "train",
+      "source_row": 8079,
+      "stem_hash": "cea5ff3c20cab073dba673a9efbc19016546385f8ea08bf250338356754be6b0"
+    },
+    {
+      "id": "medqa-us-train-10077",
+      "source_split": "train",
+      "source_row": 10077,
+      "stem_hash": "7de5fe79daef122dfe3c6ccb9656dd6fd69d4b0aa55393e89f24c71ddc9b23e2"
+    },
+    {
+      "id": "medqa-us-train-08589",
+      "source_split": "train",
+      "source_row": 8589,
+      "stem_hash": "0d55a3c14dbc51a69225ca3007319151b03a82f48bdeb5337b2f7f11a5a6e197"
+    },
+    {
+      "id": "medqa-us-train-06191",
+      "source_split": "train",
+      "source_row": 6191,
+      "stem_hash": "cc217ef2cc044c6581b99b32028b3e101db7a282c1ac1fbc872b95f6330d187f"
+    },
+    {
+      "id": "medqa-us-train-03063",
+      "source_split": "train",
+      "source_row": 3063,
+      "stem_hash": "e373ef70dd7d853d4c9b61f8c329dd0e5f7eab503731462eb509c2a21ef761bb"
+    },
+    {
+      "id": "medqa-us-train-09650",
+      "source_split": "train",
+      "source_row": 9650,
+      "stem_hash": "0ada420c84979c414a0153e828c77cb6eef46f431dcdd19c97ff2132d9b46263"
+    },
+    {
+      "id": "medqa-us-train-01283",
+      "source_split": "train",
+      "source_row": 1283,
+      "stem_hash": "54504d3a476d4a5c01a538ce00f02b131428a47ccf2bba9a07229271e2890841"
+    },
+    {
+      "id": "medqa-us-train-02926",
+      "source_split": "train",
+      "source_row": 2926,
+      "stem_hash": "3307898cb76e01a185ebfbcc9fa5cfa052c52b806803ec819e6eb0a211edbbda"
+    },
+    {
+      "id": "medqa-us-train-01111",
+      "source_split": "train",
+      "source_row": 1111,
+      "stem_hash": "1d33afbc6df0111a30dbc1f64712714bd49139ce044061b5682fc39b9d320b40"
+    },
+    {
+      "id": "medqa-us-train-10032",
+      "source_split": "train",
+      "source_row": 10032,
+      "stem_hash": "3628ede86a49580ce7418b187a5d3a29b3d6b715e78f2c2c4b06902a6b152061"
+    },
+    {
+      "id": "medqa-us-train-04901",
+      "source_split": "train",
+      "source_row": 4901,
+      "stem_hash": "5c2ed38c21fa21bc612d2640ae892af2d722a8e41d39189383279d456a947cb9"
+    },
+    {
+      "id": "medqa-us-train-01536",
+      "source_split": "train",
+      "source_row": 1536,
+      "stem_hash": "46273c121bca1df945d0dd192ef16107e584831bd8ec15b97043018e8dcc1195"
+    },
+    {
+      "id": "medqa-us-train-08069",
+      "source_split": "train",
+      "source_row": 8069,
+      "stem_hash": "97859ed04c8e43408e093ee8b38a742fbb39190b258c853440df773e1afa9d25"
+    },
+    {
+      "id": "medqa-us-train-00892",
+      "source_split": "train",
+      "source_row": 892,
+      "stem_hash": "82edbde5060c55c31a0f6bfd079ade832c98b732b4ad7512a6d83ee7483c0d15"
+    },
+    {
+      "id": "medqa-us-train-09912",
+      "source_split": "train",
+      "source_row": 9912,
+      "stem_hash": "2beef9f0f3b17b141bede58b35310a8fb5db50e33451399b8cd208ceeefdad96"
+    },
+    {
+      "id": "medqa-us-train-05331",
+      "source_split": "train",
+      "source_row": 5331,
+      "stem_hash": "a2371cda6d3f89c5dd980024405bb888b0ef89dfd2b1a5f495e64935f6f6406e"
+    },
+    {
+      "id": "medqa-us-train-00029",
+      "source_split": "train",
+      "source_row": 29,
+      "stem_hash": "3c850968eea74b14fff6cba2946ca35068d9830db45bb2ee913898e1a5679b25"
+    },
+    {
+      "id": "medqa-us-train-03656",
+      "source_split": "train",
+      "source_row": 3656,
+      "stem_hash": "0c3701f5ec565c45fb8272ac1698a99edec8f75a3e46d1b538f57af62c692780"
+    },
+    {
+      "id": "medqa-us-train-01794",
+      "source_split": "train",
+      "source_row": 1794,
+      "stem_hash": "adf1418698e8986c3eafe64d725b4a43e20e45daabe294adac4687cbcdf2ae41"
+    },
+    {
+      "id": "medqa-us-train-09375",
+      "source_split": "train",
+      "source_row": 9375,
+      "stem_hash": "a4d78b41b34cc4f0d1672bba608067a69eabf1caf391b2707dcc50350f25b09c"
+    },
+    {
+      "id": "medqa-us-train-05316",
+      "source_split": "train",
+      "source_row": 5316,
+      "stem_hash": "0fbe8c9a0c7371890bd9e13a892c8ea4d6cdfff5eeb873449633c829da561b0a"
+    },
+    {
+      "id": "medqa-us-train-04419",
+      "source_split": "train",
+      "source_row": 4419,
+      "stem_hash": "4bdfa1aee2ff2f9824649ff9636bed45da07d1a0150f35ecd674bf365eaf88e3"
+    },
+    {
+      "id": "medqa-us-train-07467",
+      "source_split": "train",
+      "source_row": 7467,
+      "stem_hash": "be44395a389fcd5235074a48d536559cb4b317dc5f7aa042121f9774a0785603"
+    },
+    {
+      "id": "medqa-us-train-03488",
+      "source_split": "train",
+      "source_row": 3488,
+      "stem_hash": "f2357d567cd5a640f0b3b8477db53bcfaf4ef111bbea040657d2acade22411d2"
+    },
+    {
+      "id": "medqa-us-train-08911",
+      "source_split": "train",
+      "source_row": 8911,
+      "stem_hash": "42544094538825c2f9003a76d83ee5987512bd209c468d1734ac77401186a95b"
+    },
+    {
+      "id": "medqa-us-train-03281",
+      "source_split": "train",
+      "source_row": 3281,
+      "stem_hash": "e70e8550e23493b675cd0d3552581f026d2cf83657a5da128135efdade9f80b3"
+    },
+    {
+      "id": "medqa-us-train-04173",
+      "source_split": "train",
+      "source_row": 4173,
+      "stem_hash": "52bce56fcaf42e007713fe15d685163ca998d4e2f64a2ea053c3fd44c8383d81"
+    },
+    {
+      "id": "medqa-us-train-08182",
+      "source_split": "train",
+      "source_row": 8182,
+      "stem_hash": "f2f277160e1d324883b4b16271d4a95a3dc7b5283759bf815ad0e4de0e207697"
+    },
+    {
+      "id": "medqa-us-train-01654",
+      "source_split": "train",
+      "source_row": 1654,
+      "stem_hash": "0042532627107d8c1b7cc5146733b5cbbcb1241c6a001ba921725ba96c3255f1"
+    },
+    {
+      "id": "medqa-us-train-01120",
+      "source_split": "train",
+      "source_row": 1120,
+      "stem_hash": "6b8b02da9fb1578408fa222754d95f3ea79471d5f6cdf77eac51eaee4559cb69"
+    },
+    {
+      "id": "medqa-us-train-08842",
+      "source_split": "train",
+      "source_row": 8842,
+      "stem_hash": "72a1b4998fe44899d83feaf88095785902a135ae1bdc794b6638d45d47c5b2ec"
+    },
+    {
+      "id": "medqa-us-train-03253",
+      "source_split": "train",
+      "source_row": 3253,
+      "stem_hash": "ca5152cb2300d6abc6ddfd08d2587637a1c5b054bb0d670d201d249b38a74e84"
+    },
+    {
+      "id": "medqa-us-train-07749",
+      "source_split": "train",
+      "source_row": 7749,
+      "stem_hash": "900f1f0432d06278358369d65d6b82bcf69a8c8beddeb803d6f2e7c505cc31d1"
+    },
+    {
+      "id": "medqa-us-train-03313",
+      "source_split": "train",
+      "source_row": 3313,
+      "stem_hash": "a25eff27c216884a4adab0e83ec0476c33bad74f4bd855de465847c75835ac7c"
+    },
+    {
+      "id": "medqa-us-train-09785",
+      "source_split": "train",
+      "source_row": 9785,
+      "stem_hash": "0587cea26832d7dec9a980bf0bf64d08efc5e293615b353cc9a1e7dfb77ed238"
+    },
+    {
+      "id": "medqa-us-train-02649",
+      "source_split": "train",
+      "source_row": 2649,
+      "stem_hash": "ef25b7b6a809e0d80968a8dfe4f6fa47d0e5308fc0c37befed1854b3c2764bc3"
+    },
+    {
+      "id": "medqa-us-train-04653",
+      "source_split": "train",
+      "source_row": 4653,
+      "stem_hash": "6765079208b6d63daa0fd172bc17dfc6bdc9b9e7b725c2077a50fd6937c14928"
+    },
+    {
+      "id": "medqa-us-train-08360",
+      "source_split": "train",
+      "source_row": 8360,
+      "stem_hash": "5145a2736e5e5766cdde8882c0552bc63a29b38ccbdc51b83fe5d6906756798c"
+    },
+    {
+      "id": "medqa-us-train-06763",
+      "source_split": "train",
+      "source_row": 6763,
+      "stem_hash": "cab37e23480632c9ebff039e4e0ef63c5469d89a956000f6f2129b5a71216f44"
+    },
+    {
+      "id": "medqa-us-train-02700",
+      "source_split": "train",
+      "source_row": 2700,
+      "stem_hash": "5038b68b2d85192b57acfd0e06f34f6ba9d7320a29e03748da6b657970fd45bb"
+    },
+    {
+      "id": "medqa-us-train-04035",
+      "source_split": "train",
+      "source_row": 4035,
+      "stem_hash": "0b9a5365503b03776b0e2f5db5a868eb24aabecac3bddd413c5cd25d878f5c45"
+    },
+    {
+      "id": "medqa-us-train-04083",
+      "source_split": "train",
+      "source_row": 4083,
+      "stem_hash": "80f14005f85911af57ef39dd4c88a5c822226fa77dd8ce3a1d4f4a4260f8a7e0"
+    },
+    {
+      "id": "medqa-us-train-03789",
+      "source_split": "train",
+      "source_row": 3789,
+      "stem_hash": "dfcf493e259cdc558f5bc085958a831a2519caf274399c54533cf29d1574b2b2"
+    },
+    {
+      "id": "medqa-us-train-03049",
+      "source_split": "train",
+      "source_row": 3049,
+      "stem_hash": "787f4caafbe670fef6abffb19f0d5a385f57934b8dc4c5f502a614329117ec96"
+    },
+    {
+      "id": "medqa-us-train-00747",
+      "source_split": "train",
+      "source_row": 747,
+      "stem_hash": "13be8ba9d9c33b2d5902cf9f80c1d2039e3c2832cb323b3adf7a3e6ef53757e5"
+    },
+    {
+      "id": "medqa-us-train-06625",
+      "source_split": "train",
+      "source_row": 6625,
+      "stem_hash": "be8bb2e0277db346bc2bdf58ea5ab0b6e6cf8b898f265778327870a61a9dff49"
+    },
+    {
+      "id": "medqa-us-train-02891",
+      "source_split": "train",
+      "source_row": 2891,
+      "stem_hash": "587ece3164e093b30632caaf77ab12860d4d9b42d84f61902553dea5f9056978"
+    },
+    {
+      "id": "medqa-us-train-06159",
+      "source_split": "train",
+      "source_row": 6159,
+      "stem_hash": "c517278cb43e3afff97ec86669df439b8cb7e07490b928aec752f283cc5ecdc7"
+    },
+    {
+      "id": "medqa-us-train-05683",
+      "source_split": "train",
+      "source_row": 5683,
+      "stem_hash": "d68d18a4698c38082168e0fed283900b0fd2b93e7ed922feeb3b67e51d81597a"
+    },
+    {
+      "id": "medqa-us-train-02735",
+      "source_split": "train",
+      "source_row": 2735,
+      "stem_hash": "75fa90d21a4af8662e9eb9bd19d769715dbb3dfbed8c4921289d7963d8d46e9c"
+    },
+    {
+      "id": "medqa-us-train-09890",
+      "source_split": "train",
+      "source_row": 9890,
+      "stem_hash": "39ec889da2706c0812dbd60df29d71a7ec0d977caf5c13e05f54355c667d48f0"
+    },
+    {
+      "id": "medqa-us-train-08989",
+      "source_split": "train",
+      "source_row": 8989,
+      "stem_hash": "5f547d02b154d2d56c830a602e8fa008ac990357b61e1bb79ef460d7cce40544"
+    },
+    {
+      "id": "medqa-us-train-08639",
+      "source_split": "train",
+      "source_row": 8639,
+      "stem_hash": "ba75b658941d5d2a05bc5d383ab0d279def88fa9f0ebc5393714919dd9d19d65"
+    },
+    {
+      "id": "medqa-us-train-05480",
+      "source_split": "train",
+      "source_row": 5480,
+      "stem_hash": "02ec68b96d490945751a146a7bbfa451baff684c14ac8c335e63d356a9ddb521"
+    },
+    {
+      "id": "medqa-us-train-03297",
+      "source_split": "train",
+      "source_row": 3297,
+      "stem_hash": "2249fb79a85464d59d83eb54c488e77a061afa9f48fd080709e0a7ab6887b0a9"
+    },
+    {
+      "id": "medqa-us-train-06179",
+      "source_split": "train",
+      "source_row": 6179,
+      "stem_hash": "f769e27d7dd28bdf00696de761940de57754f5e3f6e1d4a406e619678f72e820"
+    },
+    {
+      "id": "medqa-us-train-01848",
+      "source_split": "train",
+      "source_row": 1848,
+      "stem_hash": "c5de911069bf4b9898e035e97379c35638b33841a894772025a842df743b448b"
+    },
+    {
+      "id": "medqa-us-train-06970",
+      "source_split": "train",
+      "source_row": 6970,
+      "stem_hash": "c922b40e58ab59977255f7f20f8a0c6b65f847ce14c4b69d21f0c49cf551cec7"
+    },
+    {
+      "id": "medqa-us-train-10039",
+      "source_split": "train",
+      "source_row": 10039,
+      "stem_hash": "3a59dcff13ae40f5ffbb62716b4d1eacb95c75d8194b0f22f67bce5865cfe6be"
+    },
+    {
+      "id": "medqa-us-train-02001",
+      "source_split": "train",
+      "source_row": 2001,
+      "stem_hash": "b307eed952e30916f925dca96be18d52dd5fe9a837f0f580665e72b94014c700"
+    },
+    {
+      "id": "medqa-us-train-08844",
+      "source_split": "train",
+      "source_row": 8844,
+      "stem_hash": "606a1dc2e9c0f730bbd5795ef9c71f282b4e9e983dbc45c8e3dd3994f8bd5378"
+    },
+    {
+      "id": "medqa-us-train-04545",
+      "source_split": "train",
+      "source_row": 4545,
+      "stem_hash": "3305dd0773c2f6b42aae76b07e16874e49d4e129cdce3d94df0e2d17abed818a"
+    },
+    {
+      "id": "medqa-us-train-09468",
+      "source_split": "train",
+      "source_row": 9468,
+      "stem_hash": "19dd133ef5f43c0a77ca413f3d110e6b3d7ba855bee83a32f71a7d8649cf5b3d"
+    },
+    {
+      "id": "medqa-us-train-07529",
+      "source_split": "train",
+      "source_row": 7529,
+      "stem_hash": "2689ed0bc53269f2f2ac787d11b96236518bfbcb805bf04edf7f993cc8ab49f7"
+    },
+    {
+      "id": "medqa-us-train-04344",
+      "source_split": "train",
+      "source_row": 4344,
+      "stem_hash": "8510d8d22938a91523c1bcfb9160ff069d71a6d3fa756a6512afc7357a91d9d9"
+    },
+    {
+      "id": "medqa-us-train-00898",
+      "source_split": "train",
+      "source_row": 898,
+      "stem_hash": "3c28d6b38bf02157d88b109d31df686afd3e8f781d8ae655f00d1df4f8763fe7"
+    },
+    {
+      "id": "medqa-us-train-08114",
+      "source_split": "train",
+      "source_row": 8114,
+      "stem_hash": "b353386a43eea10c5a6af195a31466ed3be1713057bd0c8ffa744aaf93789efa"
+    },
+    {
+      "id": "medqa-us-train-09151",
+      "source_split": "train",
+      "source_row": 9151,
+      "stem_hash": "d343ad7497b949a33268bfe298bfa6db69d625f63f3cb7abced66870afdd734e"
+    },
+    {
+      "id": "medqa-us-train-03766",
+      "source_split": "train",
+      "source_row": 3766,
+      "stem_hash": "234ace9f2be0e44772dc071be972c14a84ebe841d02c2966e0e91c46f6fe23bd"
+    },
+    {
+      "id": "medqa-us-train-06895",
+      "source_split": "train",
+      "source_row": 6895,
+      "stem_hash": "2a7f861ca0417f68d9a5d0a2f8c094b6d0815709b44114b3702b4c6c994561bc"
+    },
+    {
+      "id": "medqa-us-train-07769",
+      "source_split": "train",
+      "source_row": 7769,
+      "stem_hash": "ee0b18fc7afec55bdfb1bf776755fc6ce1dd959faa671a392988049e3030eb4c"
+    },
+    {
+      "id": "medqa-us-train-01994",
+      "source_split": "train",
+      "source_row": 1994,
+      "stem_hash": "82162f3f54aff704e9e4be7a751d284fe8272beb2ae09e208200771be4dfc664"
+    },
+    {
+      "id": "medqa-us-train-02414",
+      "source_split": "train",
+      "source_row": 2414,
+      "stem_hash": "46d7b15d4ee2df10e29760d49f55b697abdee48e28a35c81b1df916c0d3c6fb3"
+    },
+    {
+      "id": "medqa-us-train-02872",
+      "source_split": "train",
+      "source_row": 2872,
+      "stem_hash": "601671c9a80f672d53092824280074a0a32a4a36309b4b9c2cfc4fbe2e73d866"
+    },
+    {
+      "id": "medqa-us-train-03974",
+      "source_split": "train",
+      "source_row": 3974,
+      "stem_hash": "db429956ea5b4e97ac96fd930d00f8910273f3aa0ee3721d69847e5b9c7184c5"
+    },
+    {
+      "id": "medqa-us-train-05507",
+      "source_split": "train",
+      "source_row": 5507,
+      "stem_hash": "aa8035962ad1352d9b1c787f2fddb0759d8f6b377bd0d00e7fb3caf00afaef18"
+    },
+    {
+      "id": "medqa-us-train-04510",
+      "source_split": "train",
+      "source_row": 4510,
+      "stem_hash": "debae56592a7f5e5f7a31756f76afef0725e7fd3c818748afe52d8e88ddc3757"
+    },
+    {
+      "id": "medqa-us-train-07510",
+      "source_split": "train",
+      "source_row": 7510,
+      "stem_hash": "037d1718a955376d3bcec9d2a608de2ff0802091a64fa3117f1b0a2229ec4bb1"
+    },
+    {
+      "id": "medqa-us-train-07915",
+      "source_split": "train",
+      "source_row": 7915,
+      "stem_hash": "24cee9b6cabd4e2b49eb0640ce3044f348a69fce8f5f237e6b4f375b3a00df12"
+    },
+    {
+      "id": "medqa-us-train-05962",
+      "source_split": "train",
+      "source_row": 5962,
+      "stem_hash": "e446d528ce92980b7b8fd4b79ef4448eff854e61c3e259eb12fdaf01e1f3549d"
+    },
+    {
+      "id": "medqa-us-train-08103",
+      "source_split": "train",
+      "source_row": 8103,
+      "stem_hash": "44fde76ab4cc047f97ec52aa38b65679f201e60ae9a9e3e1e877ebe010d4a501"
+    },
+    {
+      "id": "medqa-us-train-09342",
+      "source_split": "train",
+      "source_row": 9342,
+      "stem_hash": "125022673bbaf7cd234584f3736fac15e5d46f154e16ca7192e9fc0044dd6430"
+    },
+    {
+      "id": "medqa-us-train-07565",
+      "source_split": "train",
+      "source_row": 7565,
+      "stem_hash": "0661060e0a9699ffee3f9b9d574fe53acccd9eaa4ec4a6bcfd1366d29ebdb54a"
+    },
+    {
+      "id": "medqa-us-train-06297",
+      "source_split": "train",
+      "source_row": 6297,
+      "stem_hash": "1cc7e618556777f9705a1f24b65363bd7d0788ba2c4780da201219945518828c"
+    },
+    {
+      "id": "medqa-us-train-01907",
+      "source_split": "train",
+      "source_row": 1907,
+      "stem_hash": "9ab0a7f5dfc50c1983c5f34cd69c729ea878a4439f07c0aadc04f12f1c4837b4"
+    },
+    {
+      "id": "medqa-us-train-01156",
+      "source_split": "train",
+      "source_row": 1156,
+      "stem_hash": "6c6f8292e9190d29ca4134ebf7909e77ead528ea3dff7fe0ad24f17845917698"
+    },
+    {
+      "id": "medqa-us-train-08966",
+      "source_split": "train",
+      "source_row": 8966,
+      "stem_hash": "d353eff32253659114db7a83849387ec6410b22d5a0136fdefede93eadc586d5"
+    },
+    {
+      "id": "medqa-us-train-09964",
+      "source_split": "train",
+      "source_row": 9964,
+      "stem_hash": "2ca2b87380dfb4ef0b2f2fbd4279581ec992af636bea38c9847a449a9e71b5f0"
+    },
+    {
+      "id": "medqa-us-train-01545",
+      "source_split": "train",
+      "source_row": 1545,
+      "stem_hash": "27f856395fd5a58f3cc7178efa47616b3ee4364f29499fcb5b94b268210b3d27"
+    },
+    {
+      "id": "medqa-us-train-02303",
+      "source_split": "train",
+      "source_row": 2303,
+      "stem_hash": "87f0d12036476ab289489dc2e3be420875e4c0071d8fbe916ff00cf80b8ae0cf"
+    },
+    {
+      "id": "medqa-us-train-03081",
+      "source_split": "train",
+      "source_row": 3081,
+      "stem_hash": "abbb040e62fad7d286fd8134d6401e3142a4193203c64dc9ad5450a64228cb19"
+    },
+    {
+      "id": "medqa-us-train-05698",
+      "source_split": "train",
+      "source_row": 5698,
+      "stem_hash": "3f3e4b28c680a35cd946b4c2b95d591a87ced0d5e87fa7ecb0bfc897ea2025f2"
+    },
+    {
+      "id": "medqa-us-train-08633",
+      "source_split": "train",
+      "source_row": 8633,
+      "stem_hash": "181cc7d1e91a4579d106c3ffb127aafe0122c0b9ff8e59db154311995bd20e16"
+    },
+    {
+      "id": "medqa-us-train-03584",
+      "source_split": "train",
+      "source_row": 3584,
+      "stem_hash": "e55da0ee38a57ce299abf1b5c1ee127af28dab8ed58a13d5eef93e1021183c82"
+    },
+    {
+      "id": "medqa-us-train-06371",
+      "source_split": "train",
+      "source_row": 6371,
+      "stem_hash": "c910e0012a838faab66c70653144b35a957b4b9c6a126effaff75d9242750f3d"
+    },
+    {
+      "id": "medqa-us-train-02633",
+      "source_split": "train",
+      "source_row": 2633,
+      "stem_hash": "5f9b0f53dae29a91272e3c1a5e2009b5bcb259f3d4838dd61dadd25adeb91b8b"
+    },
+    {
+      "id": "medqa-us-train-07312",
+      "source_split": "train",
+      "source_row": 7312,
+      "stem_hash": "ed92abcbe3f4e488ed62ea2f845c1000e421df1ac4ed62a05bb669afecd1cf81"
+    },
+    {
+      "id": "medqa-us-train-08557",
+      "source_split": "train",
+      "source_row": 8557,
+      "stem_hash": "250e757cf3a16c2d8e3998c2784dde30465803ed5d563e6663b8a716c71cfdfe"
+    },
+    {
+      "id": "medqa-us-train-01450",
+      "source_split": "train",
+      "source_row": 1450,
+      "stem_hash": "4aaa1c44b534c4c585c1a66060ac1389c476bfc9541ef2f65264013eb7630227"
+    },
+    {
+      "id": "medqa-us-train-08094",
+      "source_split": "train",
+      "source_row": 8094,
+      "stem_hash": "a8ce23f4143a692e43101077be6bcb832d206a7b5b76b27dcccb5b2973492808"
+    },
+    {
+      "id": "medqa-us-train-00997",
+      "source_split": "train",
+      "source_row": 997,
+      "stem_hash": "9ca55008dda29bd283b8700016932412d0060f765d495b891be24105a78c5f47"
+    },
+    {
+      "id": "medqa-us-train-01200",
+      "source_split": "train",
+      "source_row": 1200,
+      "stem_hash": "60562012a6d4a261bb3f34a8cc173e9e79f165b3f1c20bc2f869c6c0ebda365c"
+    },
+    {
+      "id": "medqa-us-train-09573",
+      "source_split": "train",
+      "source_row": 9573,
+      "stem_hash": "7c562f00d4a5f85fa76821014b00b9596d2c6f2f27b4f8858d589f4ada8b9604"
+    },
+    {
+      "id": "medqa-us-train-09648",
+      "source_split": "train",
+      "source_row": 9648,
+      "stem_hash": "f74a7c4d4b62202370e7045a646e635aaf251d6b4f1d399f100b8e943e539cca"
+    },
+    {
+      "id": "medqa-us-train-04581",
+      "source_split": "train",
+      "source_row": 4581,
+      "stem_hash": "d19f17c2ce321668b1a481d8aa70a744977725f080321d95ff21468e67260a9d"
+    },
+    {
+      "id": "medqa-us-train-05435",
+      "source_split": "train",
+      "source_row": 5435,
+      "stem_hash": "9bbb72c0fdf5b7af7bfd4b96952e6610f9b8fc80db906d6ecda9582f7d340dea"
+    },
+    {
+      "id": "medqa-us-train-09395",
+      "source_split": "train",
+      "source_row": 9395,
+      "stem_hash": "2a890af4cfb5b93e6dbe68ad8956c9ce5766a42e8eee0fc948697c854cc9d05e"
+    },
+    {
+      "id": "medqa-us-train-04357",
+      "source_split": "train",
+      "source_row": 4357,
+      "stem_hash": "92657da185b5307237295612b167a530d0c994878d6a42d5c4f36c5e6dbe03f8"
+    },
+    {
+      "id": "medqa-us-train-02790",
+      "source_split": "train",
+      "source_row": 2790,
+      "stem_hash": "f59815989f0cf30074e8e23c3ea6b852ee7395bb420cc018ab32c4e6272c7ad8"
+    },
+    {
+      "id": "medqa-us-train-08744",
+      "source_split": "train",
+      "source_row": 8744,
+      "stem_hash": "8da1bf667b4ffa651d6b5a4f3f2f43d2084493313b3d57d6db1b4466c1286bd1"
+    },
+    {
+      "id": "medqa-us-train-09134",
+      "source_split": "train",
+      "source_row": 9134,
+      "stem_hash": "a69c59dc16dad31c8f409ee0d4db9222302ff24afdd5febd7c089bb0093e5766"
+    },
+    {
+      "id": "medqa-us-train-03169",
+      "source_split": "train",
+      "source_row": 3169,
+      "stem_hash": "f4d507821fdf6ef5566ffd168bb2138fd2dd4d294fb4e193180458dfbdd7dbf4"
+    },
+    {
+      "id": "medqa-us-train-01555",
+      "source_split": "train",
+      "source_row": 1555,
+      "stem_hash": "063617ccd976c6018da9ede9dc5eadea0543ed72589d3aa2c7cb55629afc3146"
+    },
+    {
+      "id": "medqa-us-train-01100",
+      "source_split": "train",
+      "source_row": 1100,
+      "stem_hash": "b65b671eac6cec1c5bf9f2c52df9fd747a5fbb61e87f214d3cd1d56619448aac"
+    },
+    {
+      "id": "medqa-us-train-03580",
+      "source_split": "train",
+      "source_row": 3580,
+      "stem_hash": "d1ca2d685f28c557ca2cf7efd69c643a56f7f836052cc3799e2b0c38f415f237"
+    },
+    {
+      "id": "medqa-us-train-06336",
+      "source_split": "train",
+      "source_row": 6336,
+      "stem_hash": "2ce16a23e520aa24287cb854406ada883112cd3b25876c81dce8552c55cbb9bf"
+    },
+    {
+      "id": "medqa-us-train-00032",
+      "source_split": "train",
+      "source_row": 32,
+      "stem_hash": "ab0cf82a70d17952d25c16f22332f5b442d0c376cac00977aa27b6da981bcb3b"
+    },
+    {
+      "id": "medqa-us-train-04706",
+      "source_split": "train",
+      "source_row": 4706,
+      "stem_hash": "acfc51ad86f64b0d572e1fa256623d2f3a2cf7509d1b1a300f0908f540be904f"
+    },
+    {
+      "id": "medqa-us-train-10121",
+      "source_split": "train",
+      "source_row": 10121,
+      "stem_hash": "3aaa63648a0a81307aa18acf2decf54290a368f8fc29bf2757bbd2fdbc7da847"
+    },
+    {
+      "id": "medqa-us-train-04119",
+      "source_split": "train",
+      "source_row": 4119,
+      "stem_hash": "fdf7528ce117b26bd5693c861544e17ca5c74442751a04957e33b4e471daf1eb"
+    },
+    {
+      "id": "medqa-us-train-05283",
+      "source_split": "train",
+      "source_row": 5283,
+      "stem_hash": "7272afd5471a147e46d6e54fd9ea05f54306582f5fe0ad49aecfbe9e1f8e407b"
+    },
+    {
+      "id": "medqa-us-train-00908",
+      "source_split": "train",
+      "source_row": 908,
+      "stem_hash": "b7ff6ad92a9943d6e92c1a173210c091a0c1ae87cd814ca9d253e5b5f7c96567"
+    },
+    {
+      "id": "medqa-us-train-01712",
+      "source_split": "train",
+      "source_row": 1712,
+      "stem_hash": "418f406a2b781e23e901f83c6b4315d7e31ac89e9439658da3090f6d925ffd35"
+    },
+    {
+      "id": "medqa-us-train-07712",
+      "source_split": "train",
+      "source_row": 7712,
+      "stem_hash": "00dbf7d2b8104f9fae1e3e7264120accb9b5d3fc8547646235dbeac890a6dbb9"
+    },
+    {
+      "id": "medqa-us-train-02130",
+      "source_split": "train",
+      "source_row": 2130,
+      "stem_hash": "ebd8aa7c0a4865ea35f21181dc843785414e54dac7d500de9aea41905318c7f7"
+    },
+    {
+      "id": "medqa-us-train-01088",
+      "source_split": "train",
+      "source_row": 1088,
+      "stem_hash": "4c43bb8fdd853fa9b12cb74f1a384304b0a151f397cd9990d8a784bd37ce5f28"
+    },
+    {
+      "id": "medqa-us-train-02240",
+      "source_split": "train",
+      "source_row": 2240,
+      "stem_hash": "a1ad5292e7f862232a9e829c401c56214aa06654575f27125b2bc3dcba05dc3a"
+    },
+    {
+      "id": "medqa-us-train-00812",
+      "source_split": "train",
+      "source_row": 812,
+      "stem_hash": "a56d426cb4cc10e077101bb136b674c08629a8eb592d30cfcbdde7eab730b5fc"
+    },
+    {
+      "id": "medqa-us-train-03829",
+      "source_split": "train",
+      "source_row": 3829,
+      "stem_hash": "6534b0e98ec3ba5dfda247a10c80341ed2837f46ba9779fd78cbcebf46c05436"
+    },
+    {
+      "id": "medqa-us-train-04566",
+      "source_split": "train",
+      "source_row": 4566,
+      "stem_hash": "76af8e9b47d376a545364aa4fffe0cee3950f5db4823e2a62edca8cb9385a05c"
+    },
+    {
+      "id": "medqa-us-train-00557",
+      "source_split": "train",
+      "source_row": 557,
+      "stem_hash": "24345e1eae4f3dfdf0dc866cd04d070b47412fdbcfd0780c173ed6c0de8877f8"
+    },
+    {
+      "id": "medqa-us-train-01647",
+      "source_split": "train",
+      "source_row": 1647,
+      "stem_hash": "d2484e2643a80241843338ecc7490949f819c61ffedbb1637ae76c15c45c2390"
+    },
+    {
+      "id": "medqa-us-train-00863",
+      "source_split": "train",
+      "source_row": 863,
+      "stem_hash": "92affb11797227cf2ee36a4810fe4036dda731ef82477a37d0c10228ee85e9f4"
+    },
+    {
+      "id": "medqa-us-train-02329",
+      "source_split": "train",
+      "source_row": 2329,
+      "stem_hash": "f4c92b6b1374dc3e407ab9e9b412ce67bd93009951e9a69713857c38058dc255"
+    },
+    {
+      "id": "medqa-us-train-04676",
+      "source_split": "train",
+      "source_row": 4676,
+      "stem_hash": "d6ef4ac9d175d3ccdce056bf62b8b64f71ce02f8c1d1ac47619ff08df985e5d5"
+    },
+    {
+      "id": "medqa-us-train-04637",
+      "source_split": "train",
+      "source_row": 4637,
+      "stem_hash": "0be3e5fa17d26e4272008a6761354a826e396e415a95ae3ef69bc49723551ce4"
+    },
+    {
+      "id": "medqa-us-train-01948",
+      "source_split": "train",
+      "source_row": 1948,
+      "stem_hash": "355cc16ea43d60822fc6db36de161321cc67ce1547954a689257cfc8ef73ce57"
+    },
+    {
+      "id": "medqa-us-train-09372",
+      "source_split": "train",
+      "source_row": 9372,
+      "stem_hash": "03b982efc1bccdc0466c9a922c448c474b3e9b4d88aada960f024879cd5624f7"
+    },
+    {
+      "id": "medqa-us-train-06236",
+      "source_split": "train",
+      "source_row": 6236,
+      "stem_hash": "5ae6ff56d3542cce1a182a76238aaf4015e39d423ebfcf107dcb5ebf87e3f0cd"
+    },
+    {
+      "id": "medqa-us-train-09447",
+      "source_split": "train",
+      "source_row": 9447,
+      "stem_hash": "9faf16b5e02b87a64806b31357f77f23ca9f761380fda64ef94a1d58d2c955cd"
+    },
+    {
+      "id": "medqa-us-train-06994",
+      "source_split": "train",
+      "source_row": 6994,
+      "stem_hash": "a9d21ba0ba4afe920e54551d36c1c7346f50f14852b8181cabf1607261a1147c"
+    },
+    {
+      "id": "medqa-us-train-08550",
+      "source_split": "train",
+      "source_row": 8550,
+      "stem_hash": "a6d1b7696cc8673a01302eaf065a98f6aa220fee808427e2fb303921d7a5dc86"
+    },
+    {
+      "id": "medqa-us-train-03607",
+      "source_split": "train",
+      "source_row": 3607,
+      "stem_hash": "261215e1cd94a15447f07cfdc662813d699d06ce0aeeaf6a154006e250da2035"
+    },
+    {
+      "id": "medqa-us-train-04657",
+      "source_split": "train",
+      "source_row": 4657,
+      "stem_hash": "d4ad74980801c5a20f1f685f587e68d2deb8fa8a928a2717ecc362c034d46ea7"
+    },
+    {
+      "id": "medqa-us-train-09677",
+      "source_split": "train",
+      "source_row": 9677,
+      "stem_hash": "f3239d6de02a7e5e7988c58e98af5fe04298e40c647304931778f42ba0dc664f"
+    },
+    {
+      "id": "medqa-us-train-00669",
+      "source_split": "train",
+      "source_row": 669,
+      "stem_hash": "28513e7564740f211bdcda0437757ec29b60676efab6343a930e63cce7a9f687"
+    },
+    {
+      "id": "medqa-us-train-06350",
+      "source_split": "train",
+      "source_row": 6350,
+      "stem_hash": "6796c6c390474b8401489c69681085406b88814727006015be41f93476267d5d"
+    },
+    {
+      "id": "medqa-us-train-01876",
+      "source_split": "train",
+      "source_row": 1876,
+      "stem_hash": "e631bb5957cdf65f8668f90479b1d2fc233fb7981520af4516c0a74f2372b4e1"
+    },
+    {
+      "id": "medqa-us-train-01464",
+      "source_split": "train",
+      "source_row": 1464,
+      "stem_hash": "40f5f2f844d3bacf88c5b3191c73e62797d107925f1cb0964a4589ed4aa2c9f8"
+    },
+    {
+      "id": "medqa-us-train-07296",
+      "source_split": "train",
+      "source_row": 7296,
+      "stem_hash": "7a16c5ad71a19ffefd15c2c372ef365e39c1bef9e88a212f7bdc7afef6baae73"
+    },
+    {
+      "id": "medqa-us-train-06002",
+      "source_split": "train",
+      "source_row": 6002,
+      "stem_hash": "2647713ff68ad199032246790cf1a6187ab68551cb80bf62b75b0411cb7d9d26"
+    },
+    {
+      "id": "medqa-us-train-00623",
+      "source_split": "train",
+      "source_row": 623,
+      "stem_hash": "d059a81660772d54e48206a0081176008663cadb3f299992236d4b1d3f8d4e6c"
+    },
+    {
+      "id": "medqa-us-train-07852",
+      "source_split": "train",
+      "source_row": 7852,
+      "stem_hash": "0f27aa6c4a46a04f419a41e77a93cc81aa4e8cb636739db0c48f796d0c6cff94"
+    },
+    {
+      "id": "medqa-us-train-02674",
+      "source_split": "train",
+      "source_row": 2674,
+      "stem_hash": "535bb297fdb81c78f4eedc9c3d85d04cb8c3dce0f97534edecadcdcee2bb23fd"
+    },
+    {
+      "id": "medqa-us-train-03396",
+      "source_split": "train",
+      "source_row": 3396,
+      "stem_hash": "b17390c2ce90711e3dc24ac960ed9556614237fe245797b60552373a23e9c397"
+    },
+    {
+      "id": "medqa-us-train-07844",
+      "source_split": "train",
+      "source_row": 7844,
+      "stem_hash": "7725c1c9f756c4921406879af8c7e13ea919f3957834083e962fc7d84c70a66c"
+    },
+    {
+      "id": "medqa-us-train-02459",
+      "source_split": "train",
+      "source_row": 2459,
+      "stem_hash": "0496ca06d3c99415ecc850aafc6829d17aa50251784bce96dd07a78baa980c81"
+    },
+    {
+      "id": "medqa-us-train-01199",
+      "source_split": "train",
+      "source_row": 1199,
+      "stem_hash": "7fa29767aee061d2019b862666e0b6e5d08f81e2de2aaab7418268f60ccc51de"
+    },
+    {
+      "id": "medqa-us-train-02426",
+      "source_split": "train",
+      "source_row": 2426,
+      "stem_hash": "475129ced777a9a07f9358301b14c2d487fe8214dafd9f771a82af95b318dcd7"
+    },
+    {
+      "id": "medqa-us-train-00454",
+      "source_split": "train",
+      "source_row": 454,
+      "stem_hash": "28734854d1fdfab3fee07448fc5d18b664ee489f8e5b602567e4ced66aeefcfe"
+    },
+    {
+      "id": "medqa-us-train-08858",
+      "source_split": "train",
+      "source_row": 8858,
+      "stem_hash": "0f9e0eb6535ba08d1aa46dbbab341e5080a658d082cc7f2bc48c1b21758d585a"
+    },
+    {
+      "id": "medqa-us-train-02510",
+      "source_split": "train",
+      "source_row": 2510,
+      "stem_hash": "13e3f6174205b5b692cfb328b1b15e3a9a2f56140ea13ae830d5029297716d2e"
+    },
+    {
+      "id": "medqa-us-train-03980",
+      "source_split": "train",
+      "source_row": 3980,
+      "stem_hash": "55496719b89fac46823e9ba05f41e35eb74e280fb90518bff2ad53a2310cbfc2"
+    },
+    {
+      "id": "medqa-us-train-08910",
+      "source_split": "train",
+      "source_row": 8910,
+      "stem_hash": "c0125e795eb4d85083c0f7a972f03c8946400fb06e3f82c4694798122cabc88a"
+    },
+    {
+      "id": "medqa-us-train-08768",
+      "source_split": "train",
+      "source_row": 8768,
+      "stem_hash": "77d33ba5cac1dce7492d5e7a464a62cd4e7f06ce19d6c4242b4fdc47da6cd80f"
+    },
+    {
+      "id": "medqa-us-train-00495",
+      "source_split": "train",
+      "source_row": 495,
+      "stem_hash": "ad877da908443e78b905843548462fe516e00bae85cdfd53c85fdd1992ee4dc9"
+    },
+    {
+      "id": "medqa-us-train-09966",
+      "source_split": "train",
+      "source_row": 9966,
+      "stem_hash": "0c6279686fe18b53159a8313fb7635cfa00927115c9e604aac994b1f5896eba9"
+    },
+    {
+      "id": "medqa-us-train-02888",
+      "source_split": "train",
+      "source_row": 2888,
+      "stem_hash": "438430f22dcbcca325838bcb49e0b314ea86a1e789929c427ae06b83cce44ae0"
+    },
+    {
+      "id": "medqa-us-train-01128",
+      "source_split": "train",
+      "source_row": 1128,
+      "stem_hash": "90850e1c5617a444592d96aba2d96b9c423d4551099e2b99111c16109f75fd86"
+    },
+    {
+      "id": "medqa-us-train-05817",
+      "source_split": "train",
+      "source_row": 5817,
+      "stem_hash": "32224e05abe9f0f9c7a59bfe05b4bfa449c26260e51d7870604c5026243acb28"
+    },
+    {
+      "id": "medqa-us-train-01538",
+      "source_split": "train",
+      "source_row": 1538,
+      "stem_hash": "8dc0000b67da7bbc3c1c050b6cb706a7e2a80ebe365bc941c3a50a03283ebc3a"
+    },
+    {
+      "id": "medqa-us-train-08810",
+      "source_split": "train",
+      "source_row": 8810,
+      "stem_hash": "fa428da6fbc6a76bcbcfcbc358de5e0242bbec2dbc0933bdfc7b7b728d32dcdb"
+    },
+    {
+      "id": "medqa-us-train-07132",
+      "source_split": "train",
+      "source_row": 7132,
+      "stem_hash": "ee74d2aac864a09efaa3ca4ae22baf763cfb8778b4f3d19e5f81fd00c96da4be"
+    },
+    {
+      "id": "medqa-us-train-08914",
+      "source_split": "train",
+      "source_row": 8914,
+      "stem_hash": "bdcfaf584a83309cc6c18598361ae1bfbf6810caf85b0eb975251c40536fad7e"
+    },
+    {
+      "id": "medqa-us-train-08918",
+      "source_split": "train",
+      "source_row": 8918,
+      "stem_hash": "274ad05dd5e1fe9eae91b9ac61c765cd0588d053fe5dd21d1235e7e279f6bca6"
+    },
+    {
+      "id": "medqa-us-train-02113",
+      "source_split": "train",
+      "source_row": 2113,
+      "stem_hash": "58cf40354c6e8f673cbc7f2388af79aecd0d90588882d80d41bf47af688d36ac"
+    },
+    {
+      "id": "medqa-us-train-01546",
+      "source_split": "train",
+      "source_row": 1546,
+      "stem_hash": "89200abfc2631b694f1a1741e4a6112be3ff753723a16b4bd8744ad4736d0cc2"
+    },
+    {
+      "id": "medqa-us-train-08732",
+      "source_split": "train",
+      "source_row": 8732,
+      "stem_hash": "3fc1bea32c3e97a944bd8fd4e409f9081320a355e2127f270a180b4745a5c17e"
+    },
+    {
+      "id": "medqa-us-train-08309",
+      "source_split": "train",
+      "source_row": 8309,
+      "stem_hash": "3c60d79f13b8fb20df70d0de43ae9e88f987c82c480a8ae8501b2e4ab8e19a95"
+    },
+    {
+      "id": "medqa-us-train-10026",
+      "source_split": "train",
+      "source_row": 10026,
+      "stem_hash": "4e7ae9187544afdf47af4cfbd6775008e203a09ffbe80cb90196a400e6aa7139"
+    },
+    {
+      "id": "medqa-us-train-05687",
+      "source_split": "train",
+      "source_row": 5687,
+      "stem_hash": "95a5685b25021981da04ec3c2b7d164223d732bec7763752366181bdc3973dbd"
+    },
+    {
+      "id": "medqa-us-train-01213",
+      "source_split": "train",
+      "source_row": 1213,
+      "stem_hash": "4af306854dbf9d64a2a88526f6e53dfdf963aa8cc44cd9bead439169356813d9"
+    },
+    {
+      "id": "medqa-us-train-01670",
+      "source_split": "train",
+      "source_row": 1670,
+      "stem_hash": "6af01fcf874d93c76c9dda0fa1c3a9e6326256258f692301764e7bbcc7ef63ba"
+    },
+    {
+      "id": "medqa-us-train-08841",
+      "source_split": "train",
+      "source_row": 8841,
+      "stem_hash": "bb57c1c31e802ec76148095b7e0cafd1e003a397e9adf59f95f33ea34f63d987"
+    },
+    {
+      "id": "medqa-us-train-05758",
+      "source_split": "train",
+      "source_row": 5758,
+      "stem_hash": "68be0783f878e32edce794a9d6d384a9f10d8aeccf1b432d4fadfa0d83b9a3e6"
+    },
+    {
+      "id": "medqa-us-train-08433",
+      "source_split": "train",
+      "source_row": 8433,
+      "stem_hash": "afea8aa78ebf9e8653c01c93ffbf64477b0bffad7e5bbf61c1247151420d43d1"
+    },
+    {
+      "id": "medqa-us-train-01498",
+      "source_split": "train",
+      "source_row": 1498,
+      "stem_hash": "2f50f3fc66572e7f96b2da1e98e04fde169dd55ee20bde7f92f953c081e2a90b"
+    },
+    {
+      "id": "medqa-us-train-08809",
+      "source_split": "train",
+      "source_row": 8809,
+      "stem_hash": "d851938e50c402c8b68b1813e2d8062601293281b4cd40ddea6dfb0f0bda2c13"
+    },
+    {
+      "id": "medqa-us-train-07071",
+      "source_split": "train",
+      "source_row": 7071,
+      "stem_hash": "71382f1bbe7b04f901d1bc5835eaa3076ad5efa36f9f388ed0a91b3c70c73d40"
+    },
+    {
+      "id": "medqa-us-train-05247",
+      "source_split": "train",
+      "source_row": 5247,
+      "stem_hash": "483c1f61f50c41b279851e5e0ba224c66627b15c5254a6dd2bd54efab3e23e6b"
+    },
+    {
+      "id": "medqa-us-train-05643",
+      "source_split": "train",
+      "source_row": 5643,
+      "stem_hash": "454296e5b666dc6be6df8b5932b198b7a083f7e00eae5e4ec3d5ca0aa9ac9b3b"
+    },
+    {
+      "id": "medqa-us-train-03524",
+      "source_split": "train",
+      "source_row": 3524,
+      "stem_hash": "051605265ce6c16f1ef01346d540cd1a42b740eb9c8abd9015fcc9a266707611"
+    },
+    {
+      "id": "medqa-us-train-10015",
+      "source_split": "train",
+      "source_row": 10015,
+      "stem_hash": "302da5e724eddef7ffee447737772bc5a7376162aa9db1a350b88473f7aae777"
+    },
+    {
+      "id": "medqa-us-train-04305",
+      "source_split": "train",
+      "source_row": 4305,
+      "stem_hash": "706fc1f2d8825c5adcd9d601752b14f78fde7770ffe56e898060465e2121fa6a"
+    },
+    {
+      "id": "medqa-us-train-02641",
+      "source_split": "train",
+      "source_row": 2641,
+      "stem_hash": "3a0c99f695e3d016b462fb9783a66e3fa488dc22fee8943c803d7ab205faa684"
+    },
+    {
+      "id": "medqa-us-train-04378",
+      "source_split": "train",
+      "source_row": 4378,
+      "stem_hash": "c8daaf8891190bbbf771a79bc445a40be5d513d6a67b9fbeca0853e85c8d0a00"
+    },
+    {
+      "id": "medqa-us-train-06175",
+      "source_split": "train",
+      "source_row": 6175,
+      "stem_hash": "91febd9c53b418186f02ba852ab24522c60b6d1f101ea4c93d91d03950ff65eb"
+    },
+    {
+      "id": "medqa-us-train-08434",
+      "source_split": "train",
+      "source_row": 8434,
+      "stem_hash": "1e4b4674414b077df76e8860b27152a5f3c8d185db8295caca46e8ffbc7a659c"
+    },
+    {
+      "id": "medqa-us-train-06919",
+      "source_split": "train",
+      "source_row": 6919,
+      "stem_hash": "3ffa01fff8bc2f0f68aa797b3aabaa9e1a5cd604150eab8af2d9093fb7f7e910"
+    },
+    {
+      "id": "medqa-us-train-03211",
+      "source_split": "train",
+      "source_row": 3211,
+      "stem_hash": "d0e23814d9b5ec1a192521868327f03ba2045b17d54fc50f2f2ce23995792bd7"
+    },
+    {
+      "id": "medqa-us-train-00553",
+      "source_split": "train",
+      "source_row": 553,
+      "stem_hash": "f28bd8df1621a5ac71669f15a3a7b1fac25c68eb8ce4ffd5a6cb0a3a221c5fb3"
+    },
+    {
+      "id": "medqa-us-train-08043",
+      "source_split": "train",
+      "source_row": 8043,
+      "stem_hash": "e9a05c2f385db81b8356d1e1574e741ca62af158a23207918592770113fa3b38"
+    },
+    {
+      "id": "medqa-us-train-03111",
+      "source_split": "train",
+      "source_row": 3111,
+      "stem_hash": "5981ca36886c1b28cb337c0ee0bf23b6280985df2eb8e17a9e5e309b0619d081"
+    },
+    {
+      "id": "medqa-us-train-05967",
+      "source_split": "train",
+      "source_row": 5967,
+      "stem_hash": "f2db61d3c2c85cd14a72291377358efa6860a41e88a324e67456d3328e73508c"
+    },
+    {
+      "id": "medqa-us-train-07870",
+      "source_split": "train",
+      "source_row": 7870,
+      "stem_hash": "a516a7e2297c6887f11b4ecc291fe9131cb5caccfe7e6e7ad859175188ac1071"
+    },
+    {
+      "id": "medqa-us-train-06776",
+      "source_split": "train",
+      "source_row": 6776,
+      "stem_hash": "ad31659d33902767ac98a4ded5a89a2ebf5116a2d5c20cda53f687f7f3315ab8"
+    },
+    {
+      "id": "medqa-us-train-03861",
+      "source_split": "train",
+      "source_row": 3861,
+      "stem_hash": "76e723ba42768d738d4cc5eba2f0c583072a03ac3004709589cb4fd890a92cb6"
+    },
+    {
+      "id": "medqa-us-train-07361",
+      "source_split": "train",
+      "source_row": 7361,
+      "stem_hash": "f856b6163d9ded0c6bc4c80719ef6b6558673ae60639cff6326296e22f74e72a"
+    },
+    {
+      "id": "medqa-us-train-06425",
+      "source_split": "train",
+      "source_row": 6425,
+      "stem_hash": "a7261bcfacd774e61fbadeb0592a8ad653ffe41d520e263593893616071c7e58"
+    },
+    {
+      "id": "medqa-us-train-08254",
+      "source_split": "train",
+      "source_row": 8254,
+      "stem_hash": "72dd1398a063d644dbcba5c514c5760110842ab873f2e455278ac3d9244a5654"
+    },
+    {
+      "id": "medqa-us-train-07970",
+      "source_split": "train",
+      "source_row": 7970,
+      "stem_hash": "a9b1f74ab01b088f2d3339e90661a393170897da510e2c54ae06655d6148f814"
+    },
+    {
+      "id": "medqa-us-train-08025",
+      "source_split": "train",
+      "source_row": 8025,
+      "stem_hash": "eb858b398193c3d2f461a00140beffdfc2f43488b95d2a05ef2074388b74c788"
+    },
+    {
+      "id": "medqa-us-train-01644",
+      "source_split": "train",
+      "source_row": 1644,
+      "stem_hash": "a79d1f7d608b4744edf9cc1a26b9c793ef1b611a2057b23e275a5394b8398b72"
+    },
+    {
+      "id": "medqa-us-train-09321",
+      "source_split": "train",
+      "source_row": 9321,
+      "stem_hash": "17d22aa3aedbd989b92b7b9bd5f9dcca7e5a28332e43b63272d896439fbbbd6e"
+    },
+    {
+      "id": "medqa-us-train-08758",
+      "source_split": "train",
+      "source_row": 8758,
+      "stem_hash": "541daf07957fade99727243ff7adbb4a2947f98a494b04cbc195b120b441e060"
+    },
+    {
+      "id": "medqa-us-train-07011",
+      "source_split": "train",
+      "source_row": 7011,
+      "stem_hash": "d2731e8b0ecb27c3ca99fae3ce24b19adfc9c423e1964cfbe06bfa8f566a2b32"
+    },
+    {
+      "id": "medqa-us-train-04383",
+      "source_split": "train",
+      "source_row": 4383,
+      "stem_hash": "de8fdd63b73bfc048635560fbffb4582de7e5d1e1fefa75204d3041c664856a0"
+    },
+    {
+      "id": "medqa-us-train-03559",
+      "source_split": "train",
+      "source_row": 3559,
+      "stem_hash": "c30a8e4e736204a201a1d2c5a11c8dbbe149e3fd2d0dfadd564deba4d8282ec8"
+    },
+    {
+      "id": "medqa-us-train-04606",
+      "source_split": "train",
+      "source_row": 4606,
+      "stem_hash": "440dbd463c6425b44c2b2aa815407a1c8e989bd03994ac65b4fe4cbe1232e108"
+    },
+    {
+      "id": "medqa-us-train-04853",
+      "source_split": "train",
+      "source_row": 4853,
+      "stem_hash": "d0e5ff4b13a10d8dc87db24fafca1e386a6e5376d81dc281cbabb976c5873916"
+    },
+    {
+      "id": "medqa-us-train-08892",
+      "source_split": "train",
+      "source_row": 8892,
+      "stem_hash": "a10b958a9d216d1d9566fdeff7ce76996039833538120c5671ea3c58d33ccbdc"
+    },
+    {
+      "id": "medqa-us-train-00996",
+      "source_split": "train",
+      "source_row": 996,
+      "stem_hash": "176420f7178678ef3f93b50f04454ffef36c48ecda79374f55286eff3c90e0e1"
+    },
+    {
+      "id": "medqa-us-train-03269",
+      "source_split": "train",
+      "source_row": 3269,
+      "stem_hash": "129c5453031c9172abb300659919d5219f8c64bea3404e05dfa26eaaad16504a"
+    },
+    {
+      "id": "medqa-us-train-07601",
+      "source_split": "train",
+      "source_row": 7601,
+      "stem_hash": "35f016985906665a422c05f1ac28a169d5c0f209cd5f673506423a0164fe425c"
+    },
+    {
+      "id": "medqa-us-train-04321",
+      "source_split": "train",
+      "source_row": 4321,
+      "stem_hash": "092cda5b24c91ac84283041c7d2461efd4ecb15bc5571c5907b504e38f3b371e"
+    },
+    {
+      "id": "medqa-us-train-04617",
+      "source_split": "train",
+      "source_row": 4617,
+      "stem_hash": "c0421209854e49e57c85eaa3ba9a3b4f576d40cfcccbb4a9c1b73a83995b55f3"
+    },
+    {
+      "id": "medqa-us-train-01010",
+      "source_split": "train",
+      "source_row": 1010,
+      "stem_hash": "0b3b23d710b6d502a387430de128d73578921bb17fe1a9ad0a635898fad2481a"
+    },
+    {
+      "id": "medqa-us-train-04448",
+      "source_split": "train",
+      "source_row": 4448,
+      "stem_hash": "76f21fc23a2e9e569d1f6f36ea7a9191db79f67f5d73fe387812ec11269a31b0"
+    },
+    {
+      "id": "medqa-us-train-09219",
+      "source_split": "train",
+      "source_row": 9219,
+      "stem_hash": "99f304bfec59a1e0688115f429b062d7c322b6a62bbe25894a71ab946f8334fa"
+    },
+    {
+      "id": "medqa-us-train-09840",
+      "source_split": "train",
+      "source_row": 9840,
+      "stem_hash": "3785bafa205fb14b34fce9917ded1c22be9f0e22844e5b662c9ee9a133f2da46"
+    },
+    {
+      "id": "medqa-us-train-03942",
+      "source_split": "train",
+      "source_row": 3942,
+      "stem_hash": "ee21589c5888579f854b18c76dc61d7350300aa37d0dee2cc58c1db013f833f3"
+    },
+    {
+      "id": "medqa-us-train-01639",
+      "source_split": "train",
+      "source_row": 1639,
+      "stem_hash": "342c1a93978fe08ff6222ec990613354ca81fcbc1649bd1b28241272bfa85e05"
+    },
+    {
+      "id": "medqa-us-train-09973",
+      "source_split": "train",
+      "source_row": 9973,
+      "stem_hash": "201ede32f07c4e6f800c2383bb115c71a9cf22c13a3981224094d6985829e326"
+    },
+    {
+      "id": "medqa-us-train-00034",
+      "source_split": "train",
+      "source_row": 34,
+      "stem_hash": "73e90fd991731feb0192d5a35dfc84693ffee4151fd30758df2fca910fafe1d0"
+    },
+    {
+      "id": "medqa-us-train-07929",
+      "source_split": "train",
+      "source_row": 7929,
+      "stem_hash": "9a89d1b08fac2fd7da464a54e56e32675322c5743d3b588732fd8f4e22fe2ee4"
+    },
+    {
+      "id": "medqa-us-train-03867",
+      "source_split": "train",
+      "source_row": 3867,
+      "stem_hash": "f3d97f7c9d96834a50c72afdd397c9143a321c120339173426671ae9d3225687"
+    },
+    {
+      "id": "medqa-us-train-03704",
+      "source_split": "train",
+      "source_row": 3704,
+      "stem_hash": "5144e68a41db5cfbacd13acb3c986d7e0ed3382630a1b84d14925f08f8698640"
+    },
+    {
+      "id": "medqa-us-train-04911",
+      "source_split": "train",
+      "source_row": 4911,
+      "stem_hash": "66b564e9a15d6d2332dc8715b9c8ebf9718ee8e14d1877f48371050b157a31f7"
+    },
+    {
+      "id": "medqa-us-train-01220",
+      "source_split": "train",
+      "source_row": 1220,
+      "stem_hash": "fa4579a2a36d7ca00bc3d9d3429e50d3ae328b5da0d4ce7d52f5649273405c34"
+    },
+    {
+      "id": "medqa-us-train-06322",
+      "source_split": "train",
+      "source_row": 6322,
+      "stem_hash": "126b29c178495aa4f9147c9ff6fa90761d2109e2c365aae6c6845b5aae77f829"
+    },
+    {
+      "id": "medqa-us-train-02557",
+      "source_split": "train",
+      "source_row": 2557,
+      "stem_hash": "c6437b4ec483988d6f6977af6572e4eaec681d744b6677a276a91c985e9be38b"
+    },
+    {
+      "id": "medqa-us-train-00977",
+      "source_split": "train",
+      "source_row": 977,
+      "stem_hash": "d2217b91b8cf6ffda2e88b198cce976d00a3e128ab91ebbd74aa90bfb638918b"
+    },
+    {
+      "id": "medqa-us-train-09153",
+      "source_split": "train",
+      "source_row": 9153,
+      "stem_hash": "22644bdde9c91af829e3c14de11be9b2d1787cc53d32f88fe6ba4b85b60525f3"
+    },
+    {
+      "id": "medqa-us-train-01787",
+      "source_split": "train",
+      "source_row": 1787,
+      "stem_hash": "359aa9395edc4ea5eb8adfb3a03de55e65543002502a395af740c7fbc6b3b4a4"
+    },
+    {
+      "id": "medqa-us-train-04570",
+      "source_split": "train",
+      "source_row": 4570,
+      "stem_hash": "b16ace99a5e0aa00c369c8022d547f51f28624bae5f44797e4f94c06f58f588f"
+    },
+    {
+      "id": "medqa-us-train-00706",
+      "source_split": "train",
+      "source_row": 706,
+      "stem_hash": "49c5e22672f5fe7d8f77a29d5d7dc9a40ae3cc1a677b64f9bcd225478aae5cfd"
+    },
+    {
+      "id": "medqa-us-train-04121",
+      "source_split": "train",
+      "source_row": 4121,
+      "stem_hash": "86570267fe2cae5d9c597d36ceb5002e6d4c3f1ec30e108115b97e74e181e970"
+    },
+    {
+      "id": "medqa-us-train-07074",
+      "source_split": "train",
+      "source_row": 7074,
+      "stem_hash": "ef7ba483642911e3058b870eab7c7dc18bb66399a7de15c8736e64f6e1e3a555"
+    },
+    {
+      "id": "medqa-us-train-00167",
+      "source_split": "train",
+      "source_row": 167,
+      "stem_hash": "d0616c329bc88674a389c56317493a59fb324d95424d953a568f3618191669c4"
+    },
+    {
+      "id": "medqa-us-train-06948",
+      "source_split": "train",
+      "source_row": 6948,
+      "stem_hash": "4b8913813d2ba1d73a01ec2a50ac2174d8e7672d4f727c7c6852e138bd653b64"
+    },
+    {
+      "id": "medqa-us-train-05953",
+      "source_split": "train",
+      "source_row": 5953,
+      "stem_hash": "b315d979cc478bd8a4bfbef26b210385c381264456c85f69f6bc021c7917fedc"
+    },
+    {
+      "id": "medqa-us-train-08223",
+      "source_split": "train",
+      "source_row": 8223,
+      "stem_hash": "c1b9ffe6acc555248e05b22466b19000d3320bc93bb7dbe918965a3d9f3fd4b7"
+    },
+    {
+      "id": "medqa-us-train-00899",
+      "source_split": "train",
+      "source_row": 899,
+      "stem_hash": "d156f83a3fa1b2ccd21bb6a44a872b0ec60e6b07a87160494b6ebd6a7dc5ca17"
+    },
+    {
+      "id": "medqa-us-train-04546",
+      "source_split": "train",
+      "source_row": 4546,
+      "stem_hash": "5874d2c8d614dcd8ef43572eebb79be68c4d21db150d7d516b21448aa9e25535"
+    },
+    {
+      "id": "medqa-us-train-07353",
+      "source_split": "train",
+      "source_row": 7353,
+      "stem_hash": "3ef11cc23a375b07032812b529d931aa32d379ec8b1fb56084b385d7944d12b1"
+    },
+    {
+      "id": "medqa-us-train-09672",
+      "source_split": "train",
+      "source_row": 9672,
+      "stem_hash": "868bb7e986f69927236342950c48a1178a5e819eb29d1efbed5d1a26577fe386"
+    },
+    {
+      "id": "medqa-us-train-00030",
+      "source_split": "train",
+      "source_row": 30,
+      "stem_hash": "73aab0e142c7979553129f7109f94c9b7c63217c4dd089664d4d29a710a157f7"
+    },
+    {
+      "id": "medqa-us-train-05518",
+      "source_split": "train",
+      "source_row": 5518,
+      "stem_hash": "3ce19e7ed3a77028ab1853430a6a4d38246eb2cd2de9ca5c0bc568ccbf111815"
+    },
+    {
+      "id": "medqa-us-train-00707",
+      "source_split": "train",
+      "source_row": 707,
+      "stem_hash": "b8c1003fe608e5bec43c73409f54a5fe499bcca985a7940ecfb7964686b5d9c8"
+    },
+    {
+      "id": "medqa-us-train-05835",
+      "source_split": "train",
+      "source_row": 5835,
+      "stem_hash": "8ef67b5ffca6abaf1162daf1eb69f91d62edb2c4a2d52aa347fda02511fdd1c7"
+    },
+    {
+      "id": "medqa-us-train-01102",
+      "source_split": "train",
+      "source_row": 1102,
+      "stem_hash": "41b6a71ff5c84b6bffd978bcdbb62ea0471b386ef2604e73619e5b11e1c5e68f"
+    },
+    {
+      "id": "medqa-us-train-08715",
+      "source_split": "train",
+      "source_row": 8715,
+      "stem_hash": "95b8aa4d2fb6302843fe0206e1e960c172b189ef3091f9c59fa07ba53af81bc6"
+    },
+    {
+      "id": "medqa-us-train-03089",
+      "source_split": "train",
+      "source_row": 3089,
+      "stem_hash": "760d56a67a6fc3a5616586beda3e5f805b711d5b1ca2042e28b28b8fa3bf9a5d"
+    },
+    {
+      "id": "medqa-us-train-09774",
+      "source_split": "train",
+      "source_row": 9774,
+      "stem_hash": "fffdad948be6cb6c0d01954518097722e4fe1daa9c6833f04b8a39aa78503d29"
+    },
+    {
+      "id": "medqa-us-train-05072",
+      "source_split": "train",
+      "source_row": 5072,
+      "stem_hash": "d9400734a8fec54669f760a2c9b15793719ad85dfbffec9d95904225a8016f13"
+    },
+    {
+      "id": "medqa-us-train-09251",
+      "source_split": "train",
+      "source_row": 9251,
+      "stem_hash": "37d8a81a2f3bb3af725f49ee2faff4946b1f6619456e1ecb0676e1a3a44d92be"
+    },
+    {
+      "id": "medqa-us-train-01705",
+      "source_split": "train",
+      "source_row": 1705,
+      "stem_hash": "014b40a85d7f1646e5e8d35b7069d967cb6ba661f010daa4f2cb3b33b720d4e2"
+    },
+    {
+      "id": "medqa-us-train-07999",
+      "source_split": "train",
+      "source_row": 7999,
+      "stem_hash": "d4e37099cebace95986649ed61713dbdf380213c1a3c9feb10e815a4c10715a6"
+    },
+    {
+      "id": "medqa-us-train-05203",
+      "source_split": "train",
+      "source_row": 5203,
+      "stem_hash": "39baac47e27c7524854dec1c44123014099693d66ca6b42eea04fac81e706d45"
+    },
+    {
+      "id": "medqa-us-train-06715",
+      "source_split": "train",
+      "source_row": 6715,
+      "stem_hash": "46f8e7c434f7ad8e0257a292ca3930fb76367c2759074cce65dbb905c9e6c63f"
+    },
+    {
+      "id": "medqa-us-train-05116",
+      "source_split": "train",
+      "source_row": 5116,
+      "stem_hash": "2d20b74e1c01b6539b579baf0b6090035ba8b1297feca837c71f4cb711c2db58"
+    },
+    {
+      "id": "medqa-us-train-05811",
+      "source_split": "train",
+      "source_row": 5811,
+      "stem_hash": "b6023a1c88663c1d6c1653b85b510832bce44aee5f18ac570f10e019e5505d6f"
+    },
+    {
+      "id": "medqa-us-train-06495",
+      "source_split": "train",
+      "source_row": 6495,
+      "stem_hash": "6743145697bba0ab1276b62a9abe22c8b22ce03e76b41f9af4ee1d272c251209"
+    },
+    {
+      "id": "medqa-us-train-08556",
+      "source_split": "train",
+      "source_row": 8556,
+      "stem_hash": "5253b179e6c257c4f6ab1dc5f06f8842408f28511c0fcac3c3d32bac73029dce"
+    },
+    {
+      "id": "medqa-us-train-00428",
+      "source_split": "train",
+      "source_row": 428,
+      "stem_hash": "e3155698c543bd62ae062f9a901a5d140a967286d62f85150b216349d7a3ff6e"
+    },
+    {
+      "id": "medqa-us-train-04670",
+      "source_split": "train",
+      "source_row": 4670,
+      "stem_hash": "d4016062f5a51cd125fc6bbf1eb9534d6e92e10ef8d580e43f524e604194a9bb"
+    },
+    {
+      "id": "medqa-us-train-03833",
+      "source_split": "train",
+      "source_row": 3833,
+      "stem_hash": "c2e885060555265c98cb043562f241e28f5868278c79f48d260cc8f9a49b3997"
+    },
+    {
+      "id": "medqa-us-train-03587",
+      "source_split": "train",
+      "source_row": 3587,
+      "stem_hash": "91c1556bddaf7870c991d1d48bfdd6c6bf6fba32284c8f920ec8104b691539f0"
+    },
+    {
+      "id": "medqa-us-train-03471",
+      "source_split": "train",
+      "source_row": 3471,
+      "stem_hash": "fa788b244c515748a19f560621ef7f06c9006301e271dfd0ad109b88290e87b9"
+    },
+    {
+      "id": "medqa-us-train-08549",
+      "source_split": "train",
+      "source_row": 8549,
+      "stem_hash": "565a61a2ea6972dec958d021084405a57ef4d65ba3f5f5deca09f43d44b99f1f"
+    },
+    {
+      "id": "medqa-us-train-01525",
+      "source_split": "train",
+      "source_row": 1525,
+      "stem_hash": "984f3644dcfaab2cb5c39336ed8d548447cf794801432212174e15e0e75414d3"
+    },
+    {
+      "id": "medqa-us-train-03098",
+      "source_split": "train",
+      "source_row": 3098,
+      "stem_hash": "44e6a401745ff561d88abe6186d963c3d7bca62e9c43ff01bb784268df0bca81"
+    },
+    {
+      "id": "medqa-us-train-08439",
+      "source_split": "train",
+      "source_row": 8439,
+      "stem_hash": "8943d2d0940a31be012a12fa82bfa9779e61aba1dbca1a6c31e2627dccd44453"
+    },
+    {
+      "id": "medqa-us-train-09348",
+      "source_split": "train",
+      "source_row": 9348,
+      "stem_hash": "ef4c1651381eff5c52fbd6c9ce6b9ee2eefe1350687216f61a5c68aefbe32a25"
+    },
+    {
+      "id": "medqa-us-train-05881",
+      "source_split": "train",
+      "source_row": 5881,
+      "stem_hash": "2840aebe4c32d85307e16fd0180f9efb3d700d1070030ffdb7e96ae4905f2677"
+    },
+    {
+      "id": "medqa-us-train-01919",
+      "source_split": "train",
+      "source_row": 1919,
+      "stem_hash": "f41c2eabbf548691bc63431e1671dfee888497246662d0fe7de231c2a98cb1c4"
+    },
+    {
+      "id": "medqa-us-train-06835",
+      "source_split": "train",
+      "source_row": 6835,
+      "stem_hash": "326cc75df0ae1b47dfff80eae63b78abbb5ca49a22045eb3b3859201eb0296fb"
+    },
+    {
+      "id": "medqa-us-train-07658",
+      "source_split": "train",
+      "source_row": 7658,
+      "stem_hash": "478d66b5e307876d9044b8758621cf54e12b02f0e6016538de42ca3dab656292"
+    },
+    {
+      "id": "medqa-us-train-07292",
+      "source_split": "train",
+      "source_row": 7292,
+      "stem_hash": "819de540a2bad5c8952a519d8b499175eb8822d3eea4c726fb49d331d958069d"
+    },
+    {
+      "id": "medqa-us-train-04415",
+      "source_split": "train",
+      "source_row": 4415,
+      "stem_hash": "38d9f6357a51c2485e4ec82e90e8210b9650db30262d4d39cd7b7a3689b56ff2"
+    },
+    {
+      "id": "medqa-us-train-00932",
+      "source_split": "train",
+      "source_row": 932,
+      "stem_hash": "d4294b82d116409240540a118e2a3c5b41c66c30b937be664b272c5e70d0028a"
+    },
+    {
+      "id": "medqa-us-train-08435",
+      "source_split": "train",
+      "source_row": 8435,
+      "stem_hash": "1bb2f21de80bb5fc4913575a6a3dbfe50e375d32a35170457619ac5d8baaf53b"
+    },
+    {
+      "id": "medqa-us-train-01285",
+      "source_split": "train",
+      "source_row": 1285,
+      "stem_hash": "f1b5007786948c26426e9eaebfaca6917ada599db3ab1fa61c46226b4a4fa346"
+    },
+    {
+      "id": "medqa-us-train-03173",
+      "source_split": "train",
+      "source_row": 3173,
+      "stem_hash": "946665a4b274b5ec405cdce2f2a9b6e46618fdbc85ece5e589a172aef00f4a17"
+    },
+    {
+      "id": "medqa-us-train-05484",
+      "source_split": "train",
+      "source_row": 5484,
+      "stem_hash": "9cea1af5ee61d9afa4b0b7a9a0be555634d9621b2b0f0664d5bdf6f401540db1"
+    },
+    {
+      "id": "medqa-us-train-08885",
+      "source_split": "train",
+      "source_row": 8885,
+      "stem_hash": "2c428e458655e60e43a33c5e2b3bebcde6eabaf19015b1a470fdf29b8c7862b8"
+    },
+    {
+      "id": "medqa-us-train-05521",
+      "source_split": "train",
+      "source_row": 5521,
+      "stem_hash": "19f90cc5c63459f6f5715dcf66085ff7c033a7cbc5526f498614b8f8211f6afe"
+    },
+    {
+      "id": "medqa-us-train-05447",
+      "source_split": "train",
+      "source_row": 5447,
+      "stem_hash": "fe074cfa00b54840a3cf672a956374a7f20fcf1a7b5f11fc81de33ff014330bf"
+    },
+    {
+      "id": "medqa-us-train-03839",
+      "source_split": "train",
+      "source_row": 3839,
+      "stem_hash": "0d554ada098a059e3b19a6e9ccdf9bff8f79dcd8bee99f201c33264a82bba97b"
+    },
+    {
+      "id": "medqa-us-train-06597",
+      "source_split": "train",
+      "source_row": 6597,
+      "stem_hash": "6af9b82be73f83bd7cbf2b640b6272228c2b28220d03a8e8ba710cdc36aa549d"
+    },
+    {
+      "id": "medqa-us-train-03852",
+      "source_split": "train",
+      "source_row": 3852,
+      "stem_hash": "60c29f894673471773a9270d690e31a3d170c860cbdb90750f5f8264ed040a66"
+    },
+    {
+      "id": "medqa-us-train-04258",
+      "source_split": "train",
+      "source_row": 4258,
+      "stem_hash": "13859491528e72a7142478d41827afd2471bd7f44b99a9159595cd2b25847184"
+    },
+    {
+      "id": "medqa-us-train-03502",
+      "source_split": "train",
+      "source_row": 3502,
+      "stem_hash": "52d33fdd1395053bbf2ef43c0c53bc3c400b9a82d76c12ab4af85aedad952c55"
+    },
+    {
+      "id": "medqa-us-train-04714",
+      "source_split": "train",
+      "source_row": 4714,
+      "stem_hash": "30d2107217fb2e80bdd2629832c17f12644c477eb9fc43748de2605a8a0fa284"
+    },
+    {
+      "id": "medqa-us-train-01134",
+      "source_split": "train",
+      "source_row": 1134,
+      "stem_hash": "53318b388eea2aff6ddffbdfaa3a5af1784b9d4a18dee58c134f10e757cc9ecc"
+    },
+    {
+      "id": "medqa-us-train-02603",
+      "source_split": "train",
+      "source_row": 2603,
+      "stem_hash": "6cc3de1baeecbb9576d647e7aa062576ff9b40d6af31b4328825ca790be6e545"
+    },
+    {
+      "id": "medqa-us-train-10106",
+      "source_split": "train",
+      "source_row": 10106,
+      "stem_hash": "5c7c8d65f28ca986631f3891d992191e680ad24b8f011217dbc12c4f9d0e6279"
+    },
+    {
+      "id": "medqa-us-train-03988",
+      "source_split": "train",
+      "source_row": 3988,
+      "stem_hash": "e3d9136aff26356f4cd9e2e45bef2cab617e8e97d7dfa06f530d683d5704d442"
+    },
+    {
+      "id": "medqa-us-train-04952",
+      "source_split": "train",
+      "source_row": 4952,
+      "stem_hash": "1f4f1565871be5f43047d5949915d325e7d9b992cd209c7be355eb1fbb783fce"
+    },
+    {
+      "id": "medqa-us-train-03568",
+      "source_split": "train",
+      "source_row": 3568,
+      "stem_hash": "f9f9dcad2edc7318e17c7af8cbedfaaf97fb4d161d556ebcab8167f3a64800ad"
+    },
+    {
+      "id": "medqa-us-train-08817",
+      "source_split": "train",
+      "source_row": 8817,
+      "stem_hash": "08defe7ee0e09a33c24535e5fd9cca916c89b091c0e8b3e5e35360be938c03c7"
+    },
+    {
+      "id": "medqa-us-train-04220",
+      "source_split": "train",
+      "source_row": 4220,
+      "stem_hash": "adee91799b351a3764971000e3cb83d00fc5cc932a706b23cabf7023d38fc487"
+    },
+    {
+      "id": "medqa-us-train-06149",
+      "source_split": "train",
+      "source_row": 6149,
+      "stem_hash": "08da2f1160aa308826bfa1bd47a38fe93133e7177a6c18e8c933304220d368ad"
+    },
+    {
+      "id": "medqa-us-train-09298",
+      "source_split": "train",
+      "source_row": 9298,
+      "stem_hash": "f4558df4f21cfaa815645dd0286432f18d58336b798b0b25f7497f0bc71d8d81"
+    },
+    {
+      "id": "medqa-us-train-09514",
+      "source_split": "train",
+      "source_row": 9514,
+      "stem_hash": "b3340afc1d8c7d8d502d192bdf087ca121472b142aed0b10ffb88de0ce148c8e"
+    },
+    {
+      "id": "medqa-us-train-06583",
+      "source_split": "train",
+      "source_row": 6583,
+      "stem_hash": "c6c0543de12ee007d1923bba989415bdeb1505bdc31dc1304f30d4886af70382"
+    },
+    {
+      "id": "medqa-us-train-06819",
+      "source_split": "train",
+      "source_row": 6819,
+      "stem_hash": "49e30b49796379ac6fe5b066af2776308e74b311c879e97933ddedc9f588e0ff"
+    },
+    {
+      "id": "medqa-us-train-08058",
+      "source_split": "train",
+      "source_row": 8058,
+      "stem_hash": "cc877be29326da59090ae014f8bcf627279d9554e366fcd114b3c1a9866118a9"
+    },
+    {
+      "id": "medqa-us-train-06467",
+      "source_split": "train",
+      "source_row": 6467,
+      "stem_hash": "a25ea5e0586e5ae5ace63a1f6c428aabae385744d82115aeca0e096d7ee73d1c"
+    },
+    {
+      "id": "medqa-us-train-06196",
+      "source_split": "train",
+      "source_row": 6196,
+      "stem_hash": "e4d41308fbef2726222c1918c0877c59a6d9a1a37bf3c868678c5b933f8163e9"
+    },
+    {
+      "id": "medqa-us-train-07474",
+      "source_split": "train",
+      "source_row": 7474,
+      "stem_hash": "6e19cf0545d9b8c6c97370287e3aacc90aa11b59f788da04af5f4f20ad435744"
+    },
+    {
+      "id": "medqa-us-train-04984",
+      "source_split": "train",
+      "source_row": 4984,
+      "stem_hash": "860abf4da8ac1a2c76bfe417607b25ab2dd3818fb1a7a3f698492889560ad430"
+    },
+    {
+      "id": "medqa-us-train-04585",
+      "source_split": "train",
+      "source_row": 4585,
+      "stem_hash": "01967f7d97faf4f73e4de9c1a6f8ca283b06e8b2ed468f47c7d74929d6f71f55"
+    },
+    {
+      "id": "medqa-us-train-05269",
+      "source_split": "train",
+      "source_row": 5269,
+      "stem_hash": "b6242648bbfba21e7a86ac002093f73e68e667109ecb44172b15c3fe520f1fab"
+    },
+    {
+      "id": "medqa-us-train-07770",
+      "source_split": "train",
+      "source_row": 7770,
+      "stem_hash": "ec4029c12dbb037568bb432199bc092e37b09852cbf7bf03806053ed965ed3ea"
+    },
+    {
+      "id": "medqa-us-train-01026",
+      "source_split": "train",
+      "source_row": 1026,
+      "stem_hash": "a16197472f41daf98167dc65a1a4e2d08d7486e566a46e1fa2ef9ee2b8aaaae8"
+    },
+    {
+      "id": "medqa-us-train-06463",
+      "source_split": "train",
+      "source_row": 6463,
+      "stem_hash": "b36b7e2782db45ce3daeb1461b994cfc56368bda4f3ba30a174b89e0cc15b37b"
+    },
+    {
+      "id": "medqa-us-train-05617",
+      "source_split": "train",
+      "source_row": 5617,
+      "stem_hash": "e7f9b04a2206c824f703f0d747086abae1952efd6ad694eccc0df0a6022ade6f"
+    },
+    {
+      "id": "medqa-us-train-06980",
+      "source_split": "train",
+      "source_row": 6980,
+      "stem_hash": "6b5242e638294415710475f52f9230439add8fb67173160497e76c43a06b3d0b"
+    },
+    {
+      "id": "medqa-us-train-08343",
+      "source_split": "train",
+      "source_row": 8343,
+      "stem_hash": "09b04cd63feee8b81f0ef87ab571c1d1b34a2b4cd2934b66f88da0b96cab060f"
+    },
+    {
+      "id": "medqa-us-train-09816",
+      "source_split": "train",
+      "source_row": 9816,
+      "stem_hash": "041804ad12f5b7593831fe9dc8b64b09cd8d1ca5c0389ccbb1ef6ae748b9ecb1"
+    },
+    {
+      "id": "medqa-us-train-05978",
+      "source_split": "train",
+      "source_row": 5978,
+      "stem_hash": "7d912d1aab46c239dbc7aee242554cd060af195bbd0703e6a8c1d35a22f5114f"
+    },
+    {
+      "id": "medqa-us-train-08929",
+      "source_split": "train",
+      "source_row": 8929,
+      "stem_hash": "54a797bab2a3be87ac17a51ad9e1db2eb6e5ee31d71f82993370c9792163d762"
+    },
+    {
+      "id": "medqa-us-train-04841",
+      "source_split": "train",
+      "source_row": 4841,
+      "stem_hash": "37856f01267f2401bf05ec4212f0770088cf6babe06464981fd278c3d4d087aa"
+    },
+    {
+      "id": "medqa-us-train-05527",
+      "source_split": "train",
+      "source_row": 5527,
+      "stem_hash": "1c85b752896470cd4f72b4094e0269fa5661d1c63d20f5f4f4764a2ea6fc4302"
+    },
+    {
+      "id": "medqa-us-train-08843",
+      "source_split": "train",
+      "source_row": 8843,
+      "stem_hash": "99bdcfb2887c996e4932d41267025e12943a5f7fb40b835af9c88496f2e56d13"
+    },
+    {
+      "id": "medqa-us-train-08160",
+      "source_split": "train",
+      "source_row": 8160,
+      "stem_hash": "52657bc814bed1195b484be849f7b276741dda861b28d55183114c442983d671"
+    },
+    {
+      "id": "medqa-us-train-01158",
+      "source_split": "train",
+      "source_row": 1158,
+      "stem_hash": "7e72196e2bf105b26ea5063604d6d9cd2e468342377f84014fc7de6acf659eb2"
+    },
+    {
+      "id": "medqa-us-train-07767",
+      "source_split": "train",
+      "source_row": 7767,
+      "stem_hash": "4a2c9e93ad1921e6739b902cf61210da30470dfc177526b55f1d145f8e0d45c2"
+    },
+    {
+      "id": "medqa-us-train-04480",
+      "source_split": "train",
+      "source_row": 4480,
+      "stem_hash": "d9beb070271d83e3d57c2764566cf769c31c4b91416ddef7d7eb7a2a509814b0"
+    },
+    {
+      "id": "medqa-us-train-03549",
+      "source_split": "train",
+      "source_row": 3549,
+      "stem_hash": "118b5eb808b297caa9ce6848f509cfd5240af8e0424098c65aa007761068c7c2"
+    },
+    {
+      "id": "medqa-us-train-09851",
+      "source_split": "train",
+      "source_row": 9851,
+      "stem_hash": "f3ebac21890986e4bd6e0d56c93720c26a8c03bba4ba6e217b4f76c195a7461b"
+    },
+    {
+      "id": "medqa-us-train-00092",
+      "source_split": "train",
+      "source_row": 92,
+      "stem_hash": "c85dc8090c9b8c0dfec8a8ba85f51c8b4c610f588d83fe50c08c06122f1bbb0d"
+    },
+    {
+      "id": "medqa-us-train-10099",
+      "source_split": "train",
+      "source_row": 10099,
+      "stem_hash": "e4a308e0498c0db18eac99ceaa3f6f2407c4758adf6e3c62fc780cdbc5281e11"
+    },
+    {
+      "id": "medqa-us-train-00083",
+      "source_split": "train",
+      "source_row": 83,
+      "stem_hash": "b66d4cc21af1ff74ba2e9691918791324a20606a889eae7f34c6e867cead5e65"
+    },
+    {
+      "id": "medqa-us-train-08275",
+      "source_split": "train",
+      "source_row": 8275,
+      "stem_hash": "32bb3977787e400f120304e669c1c55a831b333279a46fd7d0bba2cb3d9f05ef"
+    },
+    {
+      "id": "medqa-us-train-09183",
+      "source_split": "train",
+      "source_row": 9183,
+      "stem_hash": "7d52665a2b982057a48c5270decfebf063904e2f1650bbd065bd4facda1d4868"
+    },
+    {
+      "id": "medqa-us-train-01857",
+      "source_split": "train",
+      "source_row": 1857,
+      "stem_hash": "b6b341105a83fe3a76082c99afba95bea2e8b70a607ff6f64f234384403a47b9"
+    },
+    {
+      "id": "medqa-us-train-00403",
+      "source_split": "train",
+      "source_row": 403,
+      "stem_hash": "4d6113ce6f0b974ce5d2f7cf8bc38614a061f7c6a2fe0ac8e0ec702b825ae0aa"
+    },
+    {
+      "id": "medqa-us-train-07908",
+      "source_split": "train",
+      "source_row": 7908,
+      "stem_hash": "3de37361608d86b482fdf3e97f19883af4b23ca68f2285f022c1204b8d17a2e7"
+    },
+    {
+      "id": "medqa-us-train-01599",
+      "source_split": "train",
+      "source_row": 1599,
+      "stem_hash": "78fefe559ffdc8c5922644310c5d0bd2074b3ee5ba2bd5b447ef4920046d56e0"
+    },
+    {
+      "id": "medqa-us-train-02214",
+      "source_split": "train",
+      "source_row": 2214,
+      "stem_hash": "e09cc920fe0daf12137e10b612a3561beea2789d70582613746198da2410a7c9"
+    },
+    {
+      "id": "medqa-us-train-08422",
+      "source_split": "train",
+      "source_row": 8422,
+      "stem_hash": "abefff03971d416492c21a92f7cf9596ec3b37eaab101bfefdbaf0709d97b981"
+    },
+    {
+      "id": "medqa-us-train-04829",
+      "source_split": "train",
+      "source_row": 4829,
+      "stem_hash": "258430bf9c18b387bb47e68887d1d04c2c8c8045b51d167828a826a088fe3276"
+    },
+    {
+      "id": "medqa-us-train-07045",
+      "source_split": "train",
+      "source_row": 7045,
+      "stem_hash": "6b680f5790385512bb2f89d322231bf4af22bfbb937824930b9ff06ed69136a5"
+    }
+  ],
+  "pilot": [
+    {
+      "id": "medqa-us-train-06691",
+      "source_split": "train",
+      "source_row": 6691,
+      "stem_hash": "b0fc2823232acfcf154ac6d7f11e7466de09ed01bd933fa048e9bfd8475ece38"
+    },
+    {
+      "id": "medqa-us-train-09874",
+      "source_split": "train",
+      "source_row": 9874,
+      "stem_hash": "58b6db047a6dbabd550349249ce46a3cd15735d54d8c3aa4038e4b0a58ffe50a"
+    },
+    {
+      "id": "medqa-us-train-01173",
+      "source_split": "train",
+      "source_row": 1173,
+      "stem_hash": "beb43c8b668c067846e37be2510597321ca644490e2f2c46ee9643eb75720505"
+    },
+    {
+      "id": "medqa-us-train-06195",
+      "source_split": "train",
+      "source_row": 6195,
+      "stem_hash": "7cf3bda43e08c1d4ca15bd1ae6082a907f428b40f07336db095f55ef92c8520e"
+    },
+    {
+      "id": "medqa-us-train-05251",
+      "source_split": "train",
+      "source_row": 5251,
+      "stem_hash": "cbdaa591b6029c5fd8c8e6df4b0d278fc4f30c2204eb9ac30d559bea44cd225f"
+    },
+    {
+      "id": "medqa-us-train-08972",
+      "source_split": "train",
+      "source_row": 8972,
+      "stem_hash": "b1dcb4c417c561ac0c1a8bac6486371f1e8f221e41a94e4a0c573e94bd68cc02"
+    },
+    {
+      "id": "medqa-us-train-06279",
+      "source_split": "train",
+      "source_row": 6279,
+      "stem_hash": "4034719d18ab1402e4a682be12d325fac051c3f38cab96740ca12c303d4e4331"
+    },
+    {
+      "id": "medqa-us-train-05629",
+      "source_split": "train",
+      "source_row": 5629,
+      "stem_hash": "540bf0b0aed788d9289a74580063bd48bc8b67222b3f5909b32a6af787d65c2d"
+    },
+    {
+      "id": "medqa-us-train-09659",
+      "source_split": "train",
+      "source_row": 9659,
+      "stem_hash": "89fa566f7c8bb91f7553128f23683eb93561f6aef8976252bc42757b799b1f30"
+    },
+    {
+      "id": "medqa-us-train-09732",
+      "source_split": "train",
+      "source_row": 9732,
+      "stem_hash": "eb29d655ae1183d73a95725281bd9baa51ee97c2ced5c75c600a9674ddb40267"
+    }
+  ]
+}

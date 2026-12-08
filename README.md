@@ -1,0 +1,86 @@
+# When does specialized medical retrieval hurt?
+
+A reproducible MedQA experiment comparing model predictions under baseline, standard BM25 retrieval, verified supporting evidence, irrelevant evidence, and conflicting or clinically inapplicable evidence.
+
+The current implementation targets **GPT-5.2** and **Gemini 3.1 Pro**. Free-model alternatives were discussed but have not been implemented. No valid live model predictions have been collected. The status and reports describe the November 24, 2026 snapshot; this repository was prepared on December 8, 2026.
+
+## What is included
+
+- Python evaluation pipeline, REST API adapters, standardized prompts, strict parsing, resumable logs, and paired harm/correction metrics.
+- Fourteen offline tests, including mocked provider responses and billing-error handling.
+- Pinned download sources and reproducible sampling: 200 evaluation questions, 490 development questions, and 10 separate pilot questions.
+- BM25 index builder for 125,847 passages from 18 MedRAG textbooks.
+- Human evidence-review workflow and definitions.
+- Original proposal, progress report, graphs, audit data, and historical implementation notes.
+
+Downloaded question text, textbook passages, the index, review worksheets containing passages, provider request/response logs, and credentials are kept local. The setup script reconstructs the dataset and worksheets from pinned sources. The question-ID manifest preserves the exact frozen samples without embedding question text.
+
+## Setup
+
+Use Python 3.10 or newer with SQLite FTS5. The evaluation pipeline uses only the Python standard library.
+
+From the repository root:
+
+```bash
+python3 -m unittest discover -s tests -v
+python3 scripts/bootstrap.py
+```
+
+Bootstrap downloads roughly 212 MB of textbook source files plus MedQA and creates the local index. Allow additional disk space for the index and generated worksheets. It makes no model API calls and requires no API keys. It checks reconstructed question IDs against the committed manifest and leaves existing split and review files in place. For a fresh rebuild, use a new checkout rather than removing reviewed work.
+
+Copy `.env.example` to `.env` and fill the values locally if live API access is needed:
+
+```bash
+cp .env.example .env
+python3 -m medqa_eval check-keys
+```
+
+Environment variables override `.env`. Never commit real credentials. The last access check found OpenAI credits exhausted and Gemini 3.1 Pro free-tier quota set to zero; current billing and access must be checked before live evaluation.
+
+## Run a pilot
+
+Generate an eight-task plan without API calls:
+
+```bash
+python3 -m medqa_eval run --split pilot --limit 2 --output runs/pilot-2
+```
+
+Only after billing/access is available, run that same plan:
+
+```bash
+python3 -m medqa_eval run --split pilot --limit 2 --output runs/pilot-2 --live --max-calls 8
+python3 -m medqa_eval report --run-dir runs/pilot-2
+```
+
+`--live` makes billable API calls. A logical task may retry transient HTTP failures up to three times. Billing errors fail immediately. Resume with identical settings and the same output directory; use a new directory after changing code, prompts, models, splits, or evidence. Do not reuse old run plans after porting code to a new version.
+
+The main baseline/RAG evaluation plans 800 responses. The five-condition matrix plans 2,000 responses. Do not infer clinical performance from successful offline tests or retrieval coverage.
+
+## Curated evidence
+
+Read [the evidence protocol](docs/evidence_protocol.md). Bootstrap creates `data/reviews/pilot.csv`, `evaluation.csv`, and `development.csv` with pending candidate bundles. Human reviewers must check authenticity, support, relevance, and applicability. Exactly three distinct original passages are required per approved bundle. Candidate lists are not validated labels.
+
+```bash
+python3 -m medqa_eval import-review --split pilot
+python3 -m medqa_eval run --split pilot --conditions baseline standard_rag verified irrelevant conflicting --output runs/pilot-all
+```
+
+The dry run rejects missing curated bundles. Evidence selection must remain independent of model outcomes. Tune only on the pilot reserve; keep the 200 evaluation questions out of prompt tuning and filter training.
+
+## Reports and provenance
+
+- [Three-page progress report](reports/progress-2026-11-24/project-progress-report.pdf)
+- [Progress graphs](reports/progress-2026-11-24/progress-graphs.png)
+- [Milestone readiness](reports/progress-2026-11-24/milestone-readiness.png)
+- [Copyable report text](reports/progress-2026-11-24/progress-report-text.txt)
+- [Source and sampling manifests](data/manifests/)
+- [Historical implementation notes](docs/archive/implementation-notes-2026-11-24.md)
+- [Porting notes](docs/porting.md)
+
+To regenerate the historical report from reconstructed data, install ReportLab in a separate environment and run `python3 scripts/build_progress_report.py`. Its date and live-access narrative are intentionally historical. The script creates the report and an intermediate readiness PDF; PNG exports require Poppler. This optional report dependency is not needed by the evaluation pipeline.
+
+## Attribution and data rights
+
+MedQA originates from [Jin et al.](https://github.com/jind11/MedQA); the pinned [four-option mirror](https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options) declares CC BY 4.0. The [MedRAG textbook corpus](https://huggingface.co/datasets/MedRAG/textbooks) contains underlying textbook material and does not declare an explicit dataset license in the preserved card. Confirm applicable rights before redistributing text; the repository therefore stores download instructions and metadata rather than corpus excerpts.
+
+No license for this project's original code is selected by this migration. Dataset and upstream licenses remain separate from any license the authors later choose for their code.

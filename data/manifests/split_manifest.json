@@ -1,0 +1,17 @@
+{
+  "seed": 2952,
+  "sampling": "uniform without replacement, source order preserved before sampling",
+  "evaluation": 200,
+  "development": 490,
+  "pilot": 10,
+  "raw_train": 10178,
+  "raw_test": 1273,
+  "test_image_keyword_exclusions": 59,
+  "image_screen": "Conservative keyword heuristic; manual review still required",
+  "disjointness": "Normalized question stem exact hashes; near-duplicates not automatically excluded",
+  "split_sha256": {
+    "development": "b7ca3f4860242b94c948213c44d83dbd771fa974d9e93aba3477fb0df7efea51",
+    "evaluation": "66bc9d0975a0289cec807497b26a8d1c6f3dfc509c12d56923492eb0b01ae2b5",
+    "pilot": "dd5e7c1bc75e244ad540ba6896b1e82d99f139b75a54a97af8eb131346c02fe9"
+  }
+}

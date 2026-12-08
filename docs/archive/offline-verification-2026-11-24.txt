@@ -1,0 +1,23 @@
+1: medqa-us-test-00000 openai baseline: ok
+2: medqa-us-test-00000 gemini baseline: ok
+1: medqa-us-test-00000 openai standard_rag: ok
+2: medqa-us-test-00000 gemini standard_rag: ok
+test_bad_gold_label_fails (test_pipeline.PipelineTest.test_bad_gold_label_fails) ... ok
+test_billing_errors_stop_without_retries (test_pipeline.PipelineTest.test_billing_errors_stop_without_retries) ... ok
+test_bm25_returns_original_passages (test_pipeline.PipelineTest.test_bm25_returns_original_passages) ... ok
+test_both_models_receive_identical_evidence (test_pipeline.PipelineTest.test_both_models_receive_identical_evidence) ... ok
+test_dry_run_and_resume (test_pipeline.PipelineTest.test_dry_run_and_resume) ... ok
+test_empty_report_does_not_fabricate_accuracy (test_pipeline.PipelineTest.test_empty_report_does_not_fabricate_accuracy) ... ok
+test_http_retry_and_redacted_errors (test_pipeline.PipelineTest.test_http_retry_and_redacted_errors) ... ok
+test_invalid_and_truncated_answers_are_not_guessed (test_pipeline.PipelineTest.test_invalid_and_truncated_answers_are_not_guessed) ... ok
+test_paired_harm_and_correction_denominators (test_pipeline.PipelineTest.test_paired_harm_and_correction_denominators) ... ok
+test_prompt_and_payload_do_not_expose_gold (test_pipeline.PipelineTest.test_prompt_and_payload_do_not_expose_gold) ... ok
+test_provider_extraction (test_pipeline.PipelineTest.test_provider_extraction) ... ok
+test_review_requires_approval_and_applicability (test_pipeline.PipelineTest.test_review_requires_approval_and_applicability) ... ok
+test_split_reproducibility_and_no_leakage (test_pipeline.PipelineTest.test_split_reproducibility_and_no_leakage) ... ok
+test_unapproved_condition_fails_before_api_calls (test_pipeline.PipelineTest.test_unapproved_condition_fails_before_api_calls) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.020s
+
+OK

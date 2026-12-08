@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-24",
+  "data_ready": true,
+  "evaluation_questions": 200,
+  "development_questions": 490,
+  "pilot_questions": 10,
+  "reference_passages": 125847,
+  "offline_tests_passed": 14,
+  "live_valid_predictions": 0,
+  "openai_status": "Model metadata accessible; generation blocked: credit_balance_exhausted",
+  "gemini_status": "Model metadata accessible; generation blocked: Gemini 3.1 Pro free-tier quota is zero",
+  "curated_evidence_status": "Pending human review; no bundles approved",
+  "next_command": "python3 -m medqa_eval run --split pilot --limit 2 --output runs/ready-pilot-2 --live --max-calls 8"
+}
