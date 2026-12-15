@@ -7,7 +7,7 @@ The default pilot compares **Gemini 3.5 Flash-Lite** (`gemini-3.5-flash-lite`) w
 ## What is included
 
 - Python evaluation pipeline, REST API adapters, standardized prompts, strict parsing, resumable logs, and paired harm/correction metrics.
-- Twenty-two offline tests, including mocked responses from all three providers, free-model defaults, missing-key checks, quota handling, and resume behavior.
+- Twenty-eight offline tests, including mocked responses from all three providers, free-model defaults, quota/resume behavior, and review-packet/source-integrity checks.
 - Pinned download sources and reproducible sampling: 200 evaluation questions, 490 development questions, and 10 separate pilot questions.
 - BM25 index builder for 125,847 passages from 18 MedRAG textbooks.
 - Human evidence-review workflow and definitions.
@@ -32,7 +32,9 @@ specialized-retrieval/
 |   `-- test_pipeline.py         # Offline pipeline checks with mocked API responses
 |-- scripts/
 |   |-- bootstrap.py             # Reconstruct local data, index, and review worksheets
-|   `-- build_progress_report.py # Regenerate the historical PDF report
+|   |-- build_progress_report.py # Regenerate the historical PDF report
+|   |-- prepare_review_packet.py # Readable HTML/PDF packet and compact annotation CSV
+|   `-- import_review_annotations.py # Validate returned XLSX/CSV and preserve source text
 |-- data/
 |   `-- manifests/               # Versioned source revisions, hashes, and frozen question IDs
 |-- docs/
@@ -121,6 +123,8 @@ This remains a dry run unless `--live` is added, and that pair needs separate mo
 ## Curated evidence
 
 Read [the evidence protocol](docs/evidence_protocol.md). Bootstrap creates `data/reviews/pilot.csv`, `evaluation.csv`, and `development.csv` with pending candidate bundles. Human reviewers must check authenticity, support, relevance, and applicability. Exactly three distinct original passages are required per approved bundle. Candidate lists are not validated labels.
+
+Use [the review-materials workflow](docs/review-materials.md) to prepare a readable packet and import reviewed XLSX/CSV annotations. It preserves original source text and flags image-reference wording and corrupted source characters for human inspection.
 
 ```bash
 python3 -m medqa_eval import-review --split pilot
