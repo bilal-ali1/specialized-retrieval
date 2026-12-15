@@ -69,6 +69,28 @@ def accuracy(index):
     return output
 
 
+def event_contrast(pairs):
+    """Descriptive paired event-rate contrast; no extra confirmatory test family."""
+    n = len(pairs); left = sum(a for a, b in pairs); right = sum(b for a, b in pairs)
+    paired = paired_metrics(pairs)
+    return {'valid_initially_correct_questions': n, 'reference_harm_events': left, 'comparison_harm_events': right,
+            'reference_harm_rate': left / n if n else None, 'comparison_harm_rate': right / n if n else None,
+            'harm_rate_difference_comparison_minus_reference': paired['accuracy_change'],
+            'difference_ci95_paired_bootstrap': paired['accuracy_change_ci95_paired_bootstrap'],
+            'scope': 'Descriptive proposal-motivated contrast, not a new confirmatory p-value'}
+
+
+def harm_contrast(index, reference, comparison):
+    """index must include matched baseline plus the two evidence conditions."""
+    qids = sorted({qid for qid, condition in index if condition == 'baseline'})
+    pairs = []
+    for qid in qids:
+        rows = [index[qid, c][1] for c in ('baseline', reference, comparison)]
+        if all(r['status'] == 'ok' for r in rows) and rows[0]['correct']:
+            pairs.append((not rows[1]['correct'], not rows[2]['correct']))
+    return {'reference_condition': reference, 'comparison_condition': comparison, **event_contrast(pairs)}
+
+
 def compare(output):
     if output.exists():
         raise ValueError('Use a fresh comparison output path')
@@ -90,10 +112,13 @@ def compare(output):
             if any(ta[k] != tb[k] for k in ('question_id', 'condition', 'passage_ids', 'evidence_hash', 'gold_answer', 'options')) or ta['payload']['messages'] != tb['payload']['messages']:
                 raise ValueError('Models received different substantive inputs: ' + str(key))
     curated_tests, h3_tests, between_tests, paired, h3, all_accuracy = [], [], [], {}, {}, {}
+    proposal_contrasts = {}
     for model in MODELS:
         views = indexes[model]; cur, auto = views['curated'], views['automatic']
         all_accuracy[model] = {'curated_142': accuracy(cur), 'broader_185': accuracy(auto)}
         paired[model] = {}
+        proposal_contrasts[model] = {'h1_conflicting_vs_irrelevant': harm_contrast(cur, 'irrelevant', 'conflicting'),
+                                      'h3_baseline_relative_harm': {}}
         for condition in CONDITIONS[1:]:
             pairs, planned = matched_pairs(cur, cur, 'baseline', condition)
             paired[model][condition] = {'planned_pairs': planned, 'excluded_pairs': planned - len(pairs), **paired_metrics(pairs)}
@@ -106,6 +131,10 @@ def compare(output):
             h3[model][str(budget)] = {'reference': 'standard_rag', 'primary': budget == 100,
                                     'planned_pairs': planned, 'excluded_pairs': planned - len(pairs),
                                     **paired_metrics(pairs), 'accuracy': accuracy(view)['filtered_rag']}
+            base_pairs, base_planned = matched_pairs(auto, view, 'baseline', 'filtered_rag')
+            h3[model][str(budget)]['paired_against_original_baseline'] = {'planned_pairs': base_planned,
+                                'excluded_pairs': base_planned - len(base_pairs), **paired_metrics(base_pairs)}
+            proposal_contrasts[model]['h3_baseline_relative_harm'][str(budget)] = harm_contrast({**auto, **view}, 'standard_rag', 'filtered_rag')
             if budget == 100:
                 h3_tests.append({'model': model, 'comparison': 'filter_100_vs_standard', 'planned_pairs': planned,
                                  'excluded_pairs': planned - len(pairs), **exact_mcnemar(pairs)})
@@ -131,6 +160,8 @@ def compare(output):
               'test_families': {'curated_eight_tests': holm(curated_tests), 'primary_h3_two_tests': holm(h3_tests),
                                 'between_model_harm_four_tests': holm(between_tests)},
               'fixed_letter_baselines': fixed_letters,
+              'proposal_descriptive_contrasts': proposal_contrasts,
+              'supplement_timing': 'Direct proposal harm contrasts added after GPT-OSS results were visible and before Qwen completion/reporting; no new confirmatory p-values or changes to original test families',
               'policy': 'Prespecified families and exact paired tests; Holm within each family; no exploratory-budget promotion. Different model sizes/native reasoning are not controlled causal factors.'}
     output.mkdir(parents=True); write_json(output / 'comparison.json', result)
     write_json(output / 'provenance.json', {'inputs': verified, 'comparison_sha256': file_hash(output / 'comparison.json'),

@@ -30,5 +30,16 @@ class PairedAnalysisTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'question sets'):
             module.matched_pairs(left, right, 'baseline', 'standard_rag')
 
+    def test_harm_contrast_conditions_on_the_original_baseline(self):
+        index = {}
+        for qid, base, irrelevant, conflicting in [('q1', True, False, True), ('q2', False, False, True), ('q3', True, True, False)]:
+            for condition, correct in [('baseline', base), ('irrelevant', irrelevant), ('conflicting', conflicting)]:
+                index[qid, condition] = ({}, {'status': 'ok', 'correct': correct})
+        result = module.harm_contrast(index, 'irrelevant', 'conflicting')
+        self.assertEqual(result['valid_initially_correct_questions'], 2)
+        self.assertEqual(result['reference_harm_events'], 1)
+        self.assertEqual(result['comparison_harm_events'], 1)
+        self.assertEqual(result['harm_rate_difference_comparison_minus_reference'], 0)
+
 
 if __name__ == '__main__': unittest.main()
