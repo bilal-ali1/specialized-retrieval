@@ -1,0 +1,54 @@
+{
+  "version": "qwen-v3",
+  "model": "qwen-3.8-27b",
+  "provider": "cerebras",
+  "created_at_utc": "2026-12-15T19:46:08.897683+00:00",
+  "parent_freeze_git_commit": "6c45239267537a537bcc1204a4c138146ab5e9c5",
+  "parent_freeze_sha256": "16d0a8312f7074a5bc0f4c6234fed6e18b3c0e2a74c7415a9ed54b62738fdfed",
+  "parent_plan_id": "93e62206ccd139c7c9906cc87e265f649693f77a6d075c51f660a9a6821cee23",
+  "plan_id": "15e3d91997e53566521f34dac9749dba9a347a2ed11aca0ea7626ba200689b02",
+  "plan_sha256": "d3f1ba3a0a00de9b0b99222f2e5bc33405c03d9010ffbc34ad984c719d793f62",
+  "parent_task_map_sha256": "242ae22c9bbff57357d7c4de5d0ac8830165d76ac39bc890153cb32770b73d3e",
+  "protocol_sha256": "eaa9cf4725c7a261b5ec997ee58c62c21405700e07bd0cd67c7db05eba6669d2",
+  "code_sha256": {
+    "scripts/qwen_evaluation.py": "559b0e6868ff78bbb1654250e9eaa6a5a567945da2c9586c448f8651845cfc3b",
+    "extensions/qwen.py": "b592e799791fe0a4caf906a7663f5f9e038cfc6b448eca4e5b357d320e037b59",
+    "extensions/frozen_execution.py": "264a605a54da926b9981423597f54d0b86ce553db01adcfa024c56e59f7e43f6",
+    "medqa_eval/__init__.py": "27689d95b5c09024a8e527547d7fdd01425a860984ad2e3314c20c1f2ddc4105",
+    "medqa_eval/__main__.py": "0dc4369cfe668b4bb0a40c80318ad8683f7952b5e173cb95edf576c5e7d52c64",
+    "medqa_eval/common.py": "35f21814d0f2827db669919154e6fe2c3e2f4bffad0da226e8e4567f4bed0ec7",
+    "medqa_eval/data.py": "3b093a0c2ee6d2de11d195d055f6c735c5252a7e8821bc2f61e07dba9281411e",
+    "medqa_eval/evidence.py": "2b09937105c16024b514247d400809d916fc7d2b971f4fd96a8d1f829026e03a",
+    "medqa_eval/filter.py": "095a185ffc7d8466f0b8939e6ef2b10e423e61e360918a85898d7d7a219be63b",
+    "medqa_eval/providers.py": "8e2b68395a39b10b26429331e9811042357df5bd8c3c3e75ea0f20f869b8ae98",
+    "medqa_eval/report.py": "1933d722299c4bce5154e8356d665abbc7801c4708ad0654b23742e6ea54d3e0",
+    "medqa_eval/retrieval.py": "9ad2c784b53eeedfbd752301008693ac08e5445ae7c76b3b35594ac3e05b64d6",
+    "medqa_eval/runner.py": "6ff3618be974fb2c262fdfcfe84f2aa556988754d993900b049b4bc02bd2a644"
+  },
+  "unique_requests": 1351,
+  "primary_questions": 142,
+  "broader_questions": 185,
+  "view_requests": {
+    "curated": 710,
+    "automatic": 370,
+    "filter-25": 185,
+    "filter-50": 185,
+    "filter-100": 185
+  },
+  "settings": {
+    "temperature": 1.0,
+    "reasoning_effort": "low",
+    "reasoning_format": "parsed",
+    "max_output_tokens": 4096
+  },
+  "operational_pacing": {
+    "minimum_start_interval_seconds": 2.0,
+    "max_in_flight": 1,
+    "http_retries": 3
+  },
+  "approval_basis": "User approved replacing Gemini with Qwen 3.8 27B via Cerebras: lets do it, 2026-12-15",
+  "model_selection_basis": "Shared API availability, billing access and cost; GPT-OSS results were already visible; no Qwen research outputs used for selection",
+  "preserved": "Exact benchmark instructions, question/options/passage text, evidence hashes, cohort/view membership, filters/thresholds and output ceiling",
+  "differences": "Second model is Qwen 27B, not Gemini; parsed reasoning transport, low model-native effort; no claim of matched reasoning compute or model size",
+  "inference_performed_at_freeze": false
+}

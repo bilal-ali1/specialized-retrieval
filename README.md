@@ -146,6 +146,7 @@ python3 -m medqa_eval run --split evaluation --conditions baseline standard_rag 
 
 ## Reports and provenance
 
+- [Qwen replacement second-model freeze](research/main-evaluation/qwen-v3/README.md)
 - [Completed Cerebras GPT-OSS evaluation: 1,351 valid responses](reports/cerebras-evaluation-v2/README.md)
 - [Cerebras GPT-OSS provider-versioned evaluation](research/main-evaluation/cerebras-v2/README.md)
 - [Main evaluation progress and resume instructions](reports/main-evaluation-v1/README.md)
