@@ -1,0 +1,29 @@
+{
+  "plan_id": "8ebe0d7fec30b4e45d5edd7aeef9d5286bbe2d93f2e0f7b4f4c730800550ccc7",
+  "source_hash": "9c47a70b62e7207e7681a5627ea39eac3ce842baaa495563e121b42b517446e1",
+  "split": "pilot",
+  "questions": 2,
+  "conditions": [
+    "baseline",
+    "standard_rag"
+  ],
+  "models": {
+    "gemini": "gemini-3.5-flash-lite",
+    "groq": "openai/gpt-oss-120b"
+  },
+  "settings": {
+    "openai_reasoning": "high",
+    "gemini_thinking": "low",
+    "groq_reasoning": "low",
+    "max_output_tokens": 4096
+  },
+  "valid_responses": 8,
+  "offline_tests_passed": 22,
+  "transport_migration": {
+    "reason": "Only the HTTP User-Agent header changed to avoid Groq edge error 1010. Prompts, model settings, question/evidence content and task IDs are identical.",
+    "source_run": "runs/free-pilot-2",
+    "carried_valid_responses": 1,
+    "new_plan_id": "8ebe0d7fec30b4e45d5edd7aeef9d5286bbe2d93f2e0f7b4f4c730800550ccc7"
+  },
+  "note": "The first run stopped after an initial Groq 403 edge error (1010). Adding an application User-Agent corrected it. One successful Gemini response was carried forward only after matching its exact task ID; no model prompt, evidence or generation setting changed. Raw prompts, passages, credentials and responses remain local."
+}

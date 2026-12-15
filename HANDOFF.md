@@ -10,7 +10,7 @@ Git holds only code. The labeled data is git-ignored (it contains textbook passa
 git clone https://github.com/bilal-ali1/specialized-retrieval
 cd specialized-retrieval
 git switch feat/h3-evidence-filter
-python3 -m unittest discover -s tests        # expect 18 tests OK
+python3 -m unittest discover -s tests        # expect 32 tests OK (after merging main)
 python3 scripts/bootstrap.py                 # ~212 MB download; rebuilds raw data, splits, index, retrieval, blank worksheets
 ```
 
@@ -81,7 +81,7 @@ A five-condition evaluation dry run currently stops at the first question missin
 1. **Evaluation set for H1/H2:** run on the 148 complete questions, or amend and re-freeze the split. Decide before seeing any model output, and document it.
 2. **Image filter fix** and whether to re-screen/replace questions.
 3. **Disclosure** of AI-selected bundles and labels (see §2).
-4. **Model access:** OpenAI credits exhausted and Gemini 3.1 Pro free quota is zero as of the last check. Options: school funding, trial credits, or open-weight local models (needs a new provider adapter).
+4. **Model access:** `main` now defaults to a free-model configuration (Gemini 3.5 Flash-Lite + Groq GPT-OSS 120B; see `docs/free-model-pilot.md`), and its 8-call baseline/RAG pilot succeeded. These are different models from the proposal's GPT-5.2/Gemini 3.1 Pro, so the change must be described in the report. `filtered_rag` works with these default providers (dry run: 1,200 calls for baseline/standard/filtered on 200 questions).
 
 ## 5. Next steps
 1. Merge `feat/h3-evidence-filter` (PR: https://github.com/bilal-ali1/specialized-retrieval/pull/new/feat/h3-evidence-filter).
@@ -90,7 +90,7 @@ A five-condition evaluation dry run currently stops at the first question missin
    - between-model paired test (e.g., McNemar on harm events)
    - tables/figures
    - optional local-model adapter in `providers.py`
-3. With access: 8-call smoke test (`run --split pilot --limit 2 --live --max-calls 8`) → five-condition pilot → freeze settings → main runs → `filtered_rag` per budget → `report` → write-up.
+3. Next live step: five-condition pilot on the 10 pilot questions (bundles are approved and imported) → freeze settings → main runs → `filtered_rag` per budget → `report` → write-up. `main` also added a blinded review-packet workflow (`docs/review-materials.md`), which can be used for a human check of the AI-selected bundles.
 
 ## 6. Conventions to keep
 - Never tune or select evidence using model outputs; never train/tune on the 200 evaluation questions.

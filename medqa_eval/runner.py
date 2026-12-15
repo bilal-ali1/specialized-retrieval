@@ -8,8 +8,11 @@ from . import filter as evidence_filter
 from . import providers
 from .common import digest, file_hash, read_jsonl, write_json
 
-MODELS = {'openai': 'gpt-5.2-2025-12-11', 'gemini': 'gemini-3.1-pro-preview'}
-DEFAULTS = {'openai_reasoning': 'high', 'gemini_thinking': 'high', 'max_output_tokens': 8192}
+MODELS = {'gemini': 'gemini-3.5-flash-lite', 'groq': 'openai/gpt-oss-120b',
+          'openai': 'gpt-5.2-2025-12-11'}
+DEFAULT_PROVIDERS = ('gemini', 'groq')
+DEFAULTS = {'openai_reasoning': 'high', 'gemini_thinking': 'low',
+            'groq_reasoning': 'low', 'max_output_tokens': 4096}
 CONDITIONS = ('baseline', 'standard_rag', 'verified', 'irrelevant', 'conflicting', 'filtered_rag')
 
 
@@ -23,7 +26,7 @@ def load_env(path='.env'):
         if not line or line.startswith('#'):
             continue
         key, sep, value = line.partition('=')
-        if sep and key.strip() in ('OPENAI_API_KEY', 'GEMINI_API_KEY', 'GOOGLE_API_KEY'):
+        if sep and key.strip() in ('OPENAI_API_KEY', 'GEMINI_API_KEY', 'GOOGLE_API_KEY', 'GROQ_API_KEY'):
             value = value.strip().strip('\"\'')
             if value:
                 os.environ.setdefault(key.strip(), value)
@@ -32,11 +35,12 @@ def load_env(path='.env'):
 def make_plan(root, split, conditions, providers_selected, limit=None, settings=None, models=None,
               filter_model=None):
     root = Path(root)
-    settings, models = settings or DEFAULTS.copy(), models or MODELS.copy()
+    settings = {**DEFAULTS, **(settings or {})}
+    models = {**MODELS, **(models or {})}
     if not conditions or len(set(conditions)) != len(conditions) or set(conditions) - set(CONDITIONS):
         raise ValueError('Conditions must be distinct supported names')
     if not providers_selected or len(set(providers_selected)) != len(providers_selected) or set(providers_selected) - set(MODELS):
-        raise ValueError('Providers must be openai and/or gemini')
+        raise ValueError('Providers must be gemini, groq and/or openai')
     questions = read_jsonl(root / 'splits' / f'{split}.jsonl')
     if limit is not None:
         if limit <= 0:
@@ -87,7 +91,8 @@ def make_plan(root, split, conditions, providers_selected, limit=None, settings=
     # Include source code so a resumed run never silently mixes changed implementations.
     source_hash = digest({p.name: file_hash(p) for p in sorted(Path(__file__).parent.glob('*.py'))})
     plan = {'split': split, 'conditions': conditions, 'providers': providers_selected,
-            'questions': len(questions), 'settings': settings, 'models': models,
+            'questions': len(questions), 'settings': settings,
+            'models': {p: models[p] for p in providers_selected},
             'source_hash': source_hash, 'tasks': tasks}
     if model:
         plan['filter_model_id'] = model['model_id']
@@ -95,11 +100,13 @@ def make_plan(root, split, conditions, providers_selected, limit=None, settings=
     return plan
 
 
-def run(plan, out, live=False, max_calls=None, retry_errors=False, transport=None, pause=0.25):
+def run(plan, out, live=False, max_calls=None, retry_errors=False, transport=None, pause=30):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     if max_calls is not None and max_calls <= 0:
         raise ValueError('max-calls must be positive')
+    if not isinstance(pause, (int, float)) or not 0 <= pause <= 60:
+        raise ValueError('pause must be between 0 and 60 seconds')
     plan_path = out / 'plan.json'
     if plan_path.exists() and json.loads(plan_path.read_text())['plan_id'] != plan['plan_id']:
         raise ValueError('Run plan changed; choose a new output directory')

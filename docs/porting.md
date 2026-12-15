@@ -25,4 +25,4 @@ The local `.env` credentials, caches, temporary renderings and machine-specific 
 
 This is the first Git commit for work previously created outside a Git repository; no earlier commit history existed. Future clinical annotations and approved evidence need an explicit storage policy before committing material derived from copyrighted sources. Choose a project-code license separately if open-source reuse is intended.
 
-Free alternatives discussed in chat are not implemented adapters. The committed pipeline still targets GPT-5.2 and Gemini 3.1 Pro, and report metrics remain historical until new experiments are actually run.
+At the December 8 migration, free-model alternatives had not yet been implemented. On December 14, the defaults changed to Gemini 3.5 Flash-Lite and GPT-OSS 120B through Groq; the original pair remains available explicitly. See [the model-change note](free-model-pilot.md). Historical report metrics remain unchanged until new experiments are actually run.

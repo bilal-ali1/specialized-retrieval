@@ -1,6 +1,8 @@
 import json
 import io
 import os
+import subprocess
+import sys
 import tempfile
 import unittest
 import urllib.error
@@ -10,10 +12,10 @@ from unittest.mock import patch
 from medqa_eval.common import read_jsonl, write_jsonl
 from medqa_eval.data import normalize, prepare
 from medqa_eval.evidence import validate_review
-from medqa_eval.providers import extract, prompt, request_payload, post
+from medqa_eval.providers import credential, extract, prompt, request_payload, post
 from medqa_eval.report import paired_metrics, report
 from medqa_eval.retrieval import build, Retriever
-from medqa_eval.runner import DEFAULTS, make_plan, run
+from medqa_eval.runner import DEFAULTS, DEFAULT_PROVIDERS, load_env, make_plan, run
 
 
 def question(i=0, stem=None):
@@ -60,7 +62,7 @@ class PipelineTest(unittest.TestCase):
 
     def test_prompt_and_payload_do_not_expose_gold(self):
         q = dict(self.q, answer='SECRET GOLD ANSWER', rationale='SECRET RATIONALE')
-        for provider in ['openai','gemini']:
+        for provider in ['openai','gemini','groq']:
             payload = request_payload(provider, 'test-model', q, [], DEFAULTS)
             serialized = json.dumps(payload)
             self.assertNotIn('SECRET', serialized)
@@ -195,6 +197,112 @@ class PipelineTest(unittest.TestCase):
         run(self.make_plan(),out)
         result = report(out)
         self.assertTrue(all(g['valid_accuracy'] is None for g in result['accuracy']))
+
+    def test_groq_payload_uses_strict_schema_and_correct_token_field(self):
+        payload = request_payload('groq','openai/gpt-oss-120b',self.q,[],DEFAULTS)
+        self.assertEqual(payload['max_completion_tokens'],4096)
+        self.assertNotIn('max_output_tokens',payload)
+        self.assertFalse(payload['include_reasoning'])
+        self.assertNotIn('reasoning_format',payload)  # Unsupported by GPT-OSS.
+        self.assertEqual(payload['reasoning_effort'],'low')
+        output = payload['response_format']['json_schema']
+        self.assertTrue(output['strict'])
+        self.assertEqual(output['schema']['properties']['answer']['enum'],list('ABCD'))
+
+    def test_groq_extract_handles_usage_and_bad_finish_reasons(self):
+        raw={'model':'openai/gpt-oss-120b','usage':{'total_tokens':123},'choices':[
+            {'finish_reason':'stop','message':{'content':'{"answer":"C"}','reasoning':'Do not parse this.'}}]}
+        result=extract('groq',raw,list('ABCD'))
+        self.assertEqual(result['answer'],'C')
+        self.assertEqual(result['usage']['total_tokens'],123)
+        self.assertEqual(result['returned_model'],'openai/gpt-oss-120b')
+        for finish,expected in [('length','incomplete'),('content_filter','blocked'),('tool_calls','invalid_format')]:
+            raw['choices'][0]['finish_reason']=finish
+            result=extract('groq',raw,list('ABCD'))
+            self.assertEqual(result['status'],expected)
+            self.assertIsNone(result['answer'])
+        raw['choices'][0]['finish_reason']='stop'
+        raw['choices'][0]['message']['refusal']='Cannot answer'
+        self.assertEqual(extract('groq',raw,list('ABCD'))['status'],'refusal')
+        self.assertEqual(extract('groq',{},list('ABCD'))['status'],'invalid_format')
+
+    def test_groq_post_uses_own_endpoint_and_key(self):
+        class Response:
+            def __enter__(self):return self
+            def __exit__(self,*args):pass
+            def read(self):return b'{"choices":[]}'
+        with patch.dict(os.environ,{'GROQ_API_KEY':'groq-test-only','OPENAI_API_KEY':'not-groq'}), \
+             patch('urllib.request.urlopen',return_value=Response()) as call:
+            post('groq','openai/gpt-oss-120b',{})
+            request=call.call_args.args[0]
+            self.assertEqual(request.full_url,'https://api.groq.com/openai/v1/chat/completions')
+            self.assertEqual(request.get_header('Authorization'),'Bearer groq-test-only')
+            self.assertEqual(request.get_header('User-agent'),'medqa-retrieval-study/0.1')
+
+    def test_dotenv_loads_groq_without_overwriting_environment(self):
+        path=self.root/'.env'
+        path.write_text('GROQ_API_KEY="local-test"\nGEMINI_API_KEY=gemini-test\n')
+        with patch.dict(os.environ,{'GROQ_API_KEY':'environment-test'},clear=True):
+            load_env(path)
+            self.assertEqual(credential('groq'),'environment-test')
+            self.assertEqual(credential('gemini'),'gemini-test')
+            with self.assertRaisesRegex(ValueError,'Unknown provider'):credential('wrong')
+
+    def test_free_models_have_identical_evidence_and_resume_without_openai_key(self):
+        self.make_plan()
+        plan=make_plan(self.root,'pilot',['baseline','standard_rag'],list(DEFAULT_PROVIDERS))
+        self.assertEqual(plan['models'],{'gemini':'gemini-3.5-flash-lite','groq':'openai/gpt-oss-120b'})
+        for condition in ['baseline','standard_rag']:
+            a,b=[t for t in plan['tasks'] if t['condition']==condition]
+            self.assertEqual(a['evidence_hash'],b['evidence_hash'])
+            self.assertEqual(a['payload']['contents'][0]['parts'][0]['text'],b['payload']['messages'][1]['content'])
+        def mock(provider,model,payload):
+            if provider=='groq':
+                return {'model':model,'choices':[{'finish_reason':'stop','message':{'content':'{"answer":"A"}'}}]}
+            return {'modelVersion':model,'candidates':[{'finishReason':'STOP','content':{'parts':[{'text':'{"answer":"A"}'}]}}]}
+        out=self.root/'free-run'
+        with patch.dict(os.environ,{'GEMINI_API_KEY':'test','GROQ_API_KEY':'test'},clear=True), \
+             patch('medqa_eval.runner.load_env'):
+            self.assertEqual(run(plan,out,True,max_calls=1,transport=mock,pause=0)['new_calls'],1)
+            self.assertEqual(run(plan,out,True,transport=mock,pause=0)['new_calls'],3)
+            self.assertEqual(run(plan,out,True,transport=mock,pause=0)['new_calls'],0)
+        summary=report(out)
+        self.assertEqual(summary['models'],plan['models'])
+        self.assertTrue(all(g['valid_accuracy']==1 for g in summary['accuracy']))
+        self.assertIn('openai/gpt-oss-120b',(out/'report.md').read_text())
+
+    def test_missing_groq_fails_before_any_provider_request(self):
+        self.make_plan()
+        plan=make_plan(self.root,'pilot',['baseline','standard_rag'],list(DEFAULT_PROVIDERS))
+        with patch.dict(os.environ,{'GEMINI_API_KEY':'test'},clear=True), \
+             patch('medqa_eval.runner.load_env'), patch('medqa_eval.providers.post') as transport:
+            with self.assertRaisesRegex(ValueError,'GROQ_API_KEY'):
+                run(plan,self.root/'missing-key',live=True,pause=0)
+            transport.assert_not_called()
+
+    def test_groq_long_retry_after_and_daily_quota_stop(self):
+        cases=[({'Retry-After':'120'},{'code':'rate_limit_exceeded'},'retry after 120'),
+               ({},{'code':'rate_limit_exceeded','message':'Tokens per day limit reached'},'daily_quota_exhausted')]
+        for headers,error,expected in cases:
+            err=urllib.error.HTTPError('https://example.com',429,'quota',headers,
+                                      io.BytesIO(json.dumps({'error':error}).encode()))
+            with patch.dict(os.environ,{'GROQ_API_KEY':'test'}), \
+                 patch('urllib.request.urlopen',side_effect=err) as request,patch('time.sleep') as sleep:
+                with self.assertRaisesRegex(RuntimeError,expected):post('groq','model',{})
+                self.assertEqual(request.call_count,1)
+                sleep.assert_not_called()
+
+    def test_cli_defaults_to_free_pair_and_generates_only_a_dry_run(self):
+        self.make_plan()
+        out=self.root/'cli-run'
+        process=subprocess.run([sys.executable,'-m','medqa_eval','--data-dir',str(self.root),
+                               'run','--split','pilot','--limit','1','--output',str(out)],
+                               capture_output=True,text=True,check=True)
+        self.assertEqual(json.loads(process.stdout)['planned_calls'],4)
+        plan=json.loads((out/'plan.json').read_text())
+        self.assertEqual(plan['providers'],['gemini','groq'])
+        self.assertEqual(plan['settings']['groq_reasoning'],'low')
+        self.assertFalse((out/'responses.jsonl').exists())
 
 
 if __name__ == '__main__':

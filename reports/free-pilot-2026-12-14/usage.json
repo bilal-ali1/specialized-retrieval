@@ -1,0 +1,27 @@
+{
+  "providers": {
+    "gemini": {
+      "responses": 4,
+      "requested_model": "gemini-3.5-flash-lite",
+      "returned_models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "input_tokens": 2223,
+      "output_tokens_including_reasoning": 522,
+      "reasoning_tokens": 488,
+      "total_tokens": 2745
+    },
+    "groq": {
+      "responses": 4,
+      "requested_model": "openai/gpt-oss-120b",
+      "returned_models": [
+        "openai/gpt-oss-120b"
+      ],
+      "input_tokens": 2652,
+      "output_tokens_including_reasoning": 375,
+      "reasoning_tokens": 291,
+      "total_tokens": 3027
+    }
+  },
+  "note": "Token counts are provider-reported. Reasoning is a component of output, not an additional billable total here. Actual monetary charges and free-tier account status were not audited."
+}
