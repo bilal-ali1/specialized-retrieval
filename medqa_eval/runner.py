@@ -4,12 +4,13 @@ import os
 import time
 from pathlib import Path
 
+from . import filter as evidence_filter
 from . import providers
 from .common import digest, file_hash, read_jsonl, write_json
 
 MODELS = {'openai': 'gpt-5.2-2025-12-11', 'gemini': 'gemini-3.1-pro-preview'}
 DEFAULTS = {'openai_reasoning': 'high', 'gemini_thinking': 'high', 'max_output_tokens': 8192}
-CONDITIONS = ('baseline', 'standard_rag', 'verified', 'irrelevant', 'conflicting')
+CONDITIONS = ('baseline', 'standard_rag', 'verified', 'irrelevant', 'conflicting', 'filtered_rag')
 
 
 def load_env(path='.env'):
@@ -28,7 +29,8 @@ def load_env(path='.env'):
                 os.environ.setdefault(key.strip(), value)
 
 
-def make_plan(root, split, conditions, providers_selected, limit=None, settings=None, models=None):
+def make_plan(root, split, conditions, providers_selected, limit=None, settings=None, models=None,
+              filter_model=None):
     root = Path(root)
     settings, models = settings or DEFAULTS.copy(), models or MODELS.copy()
     if not conditions or len(set(conditions)) != len(conditions) or set(conditions) - set(CONDITIONS):
@@ -40,8 +42,17 @@ def make_plan(root, split, conditions, providers_selected, limit=None, settings=
         if limit <= 0:
             raise ValueError('Limit must be positive')
         questions = questions[:limit]
+    model = None
+    if 'filtered_rag' in conditions:
+        if not filter_model:
+            raise ValueError('filtered_rag requires --filter-model (train one with train-filter)')
+        model = json.loads(Path(filter_model).read_text())
+        if split in ('development',) and model.get('training_pairs'):
+            trained = {qid for qid, _ in model['training_pairs']}
+            if trained & {q['id'] for q in questions}:
+                raise ValueError('filtered_rag would run on questions the filter was trained on')
     retrieval = {}
-    if 'standard_rag' in conditions:
+    if {'standard_rag', 'filtered_rag'} & set(conditions):
         retrieval = {r['question_id']: r['passages'] for r in read_jsonl(root / 'retrieval' / f'{split}.jsonl')}
     evidence = {}
     if set(conditions) & {'verified', 'irrelevant', 'conflicting'}:
@@ -53,18 +64,24 @@ def make_plan(root, split, conditions, providers_selected, limit=None, settings=
         for condition in conditions:
             if condition == 'baseline':
                 passages = []
-            elif condition == 'standard_rag':
+            elif condition in ('standard_rag', 'filtered_rag'):
                 passages = retrieval.get(q['id'], [])
             else:
                 passages = evidence.get((q['id'], condition), [])
             if condition != 'baseline' and len(passages) != 3:
                 raise ValueError(f'Missing three approved/retrieved passages for {q["id"]}/{condition}')
+            probs = None
+            if condition == 'filtered_rag':
+                # Keeps 0-3 of the same frozen top-3 passages; zero kept means a baseline-style prompt.
+                passages, probs = evidence_filter.filter_passages(model, q, passages)
             for provider in providers_selected:
                 payload = providers.request_payload(provider, models[provider], q, passages, settings)
                 task = {'question_id': q['id'], 'condition': condition, 'provider': provider,
                         'model': models[provider], 'gold_answer': q['answer'],
                         'options': sorted(q['options']), 'passage_ids': [p['id'] for p in passages],
                         'evidence_hash': digest(passages), 'payload': payload}
+                if probs is not None:
+                    task['filter_probabilities'] = [round(v, 4) for v in probs]
                 task['task_id'] = digest(task)
                 tasks.append(task)
     # Include source code so a resumed run never silently mixes changed implementations.
@@ -72,6 +89,8 @@ def make_plan(root, split, conditions, providers_selected, limit=None, settings=
     plan = {'split': split, 'conditions': conditions, 'providers': providers_selected,
             'questions': len(questions), 'settings': settings, 'models': models,
             'source_hash': source_hash, 'tasks': tasks}
+    if model:
+        plan['filter_model_id'] = model['model_id']
     plan['plan_id'] = digest(plan)
     return plan
 
