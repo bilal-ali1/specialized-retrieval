@@ -57,5 +57,6 @@
   "default_configuration_scope": "default_providers/default_models describe the historical generic CLI; use versioned scripts for the current Cerebras study.",
   "prespecified_tests": 14,
   "holm_rejections": 0,
-  "active_jobs": 0
+  "active_jobs": 0,
+  "analysis_handoff": "docs/analysis-handoff.md"
 }

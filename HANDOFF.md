@@ -2,6 +2,8 @@
 
 The experiments and analysis are complete: **2,702/2,702 valid main responses**, 1,351 each for GPT-OSS 120B and Qwen 3.8 27B, both hosted on Cerebras. No inference process is running. The latest offline suite passed **54 tests**. None of the **14 prespecified tests** rejected after Holm correction; this is not evidence of equivalence.
 
+For analysis and writing, use the dedicated [analysis handoff](docs/analysis-handoff.md).
+
 Start with the [final comparison and three PNG/SVG figures](reports/two-model-comparison-v3/README.md), [GPT-OSS report](reports/cerebras-evaluation-v2/README.md), [Qwen report](reports/qwen-evaluation-v3/README.md), and [status](STATUS.json). Public prediction CSVs contain answer metadata; raw text and reasoning stay local.
 
 ## Frozen versions and interpretation
