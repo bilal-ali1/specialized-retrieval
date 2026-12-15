@@ -1,0 +1,47 @@
+{
+  "version": "pilot-evidence-v1",
+  "frozen_at_utc": "2026-12-15T06:44:03.314207+00:00",
+  "manifest_sha256": "b5f17bc2a2c57511a24c9900aa7c1b8e46435d6ca34ff9ac59ce43a18f551729",
+  "manifest_preserved_byte_for_byte": true,
+  "manifest_columns": [
+    "question_id",
+    "condition",
+    "passage_ids",
+    "status",
+    "reviewer",
+    "source_checked",
+    "rationale",
+    "applicability_difference",
+    "second_reviewer",
+    "adjudication",
+    "second_review_decision",
+    "second_review_rationale",
+    "second_review_applicability_and_flags"
+  ],
+  "question_count": 9,
+  "bundle_count": 27,
+  "selected_passage_entries": 81,
+  "included_question_ids": [
+    "medqa-us-train-06691",
+    "medqa-us-train-09874",
+    "medqa-us-train-01173",
+    "medqa-us-train-06195",
+    "medqa-us-train-05251",
+    "medqa-us-train-08972",
+    "medqa-us-train-05629",
+    "medqa-us-train-09659",
+    "medqa-us-train-09732"
+  ],
+  "excluded_original_pilot_question_ids": [
+    "medqa-us-train-06279"
+  ],
+  "exclusion_reason": "Absent from user-supplied final manifest; no clinical reason inferred",
+  "source_sha256": {
+    "splits/pilot.jsonl": "dd5e7c1bc75e244ad540ba6896b1e82d99f139b75a54a97af8eb131346c02fe9",
+    "retrieval/pilot.jsonl": "6c4580d644f72060271cdda865ea532a7ea561a1652964f8a16764426abde08b",
+    "bm25.sqlite": "bc6d00295f3425d377bb58cd123a2eccc16b1baf03ca6ca31ec01e70f5f88adf"
+  },
+  "human_review_provenance": "Preserve uploaded assertions unchanged. Some rows identify AI reviewers and human review pending; no independent clinical certification inferred.",
+  "prior_model_exposure": "An earlier eight-request baseline/standard-RAG pilot already occurred. This freeze precedes the new final-manifest experiment; it is not a preregistration before all prior model outputs.",
+  "inference_performed_during_freeze": false
+}
