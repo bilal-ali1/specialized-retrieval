@@ -1,0 +1,82 @@
+{
+  "version": "main-evaluation-v1",
+  "created_at_utc": "2026-12-15T16:35:03.761565+00:00",
+  "approval_basis": "User reviewed documents and approved proceeding on 2026-12-15",
+  "clinical_signoff": "Imported AI-label provenance preserved; cohort approval does not certify clinical correctness",
+  "protocol_sha256": "bca3ceecf28c442bf93c27a5126679cc05cb10e410d1134eb912aef841d8da0c",
+  "preparer_sha256": "ced83dff6083d927b799f77daed4ff194dc582f5505424b5467e6d8017af28bf",
+  "source_sha256": {
+    "splits/evaluation.jsonl": "66bc9d0975a0289cec807497b26a8d1c6f3dfc509c12d56923492eb0b01ae2b5",
+    "reviews/evaluation.csv": "a3f7742c69327d213f0257d23e3c1130bcbdb4af13839f4c980f61d878848944",
+    "bm25.sqlite": "bc6d00295f3425d377bb58cd123a2eccc16b1baf03ca6ca31ec01e70f5f88adf",
+    "retrieval/evaluation.jsonl": "81b4affbea44eb97c2a939b18c56d61a8719edaf994fa9dff55a3f56191bcb17",
+    "splits/development.jsonl": "b7ca3f4860242b94c948213c44d83dbd771fa974d9e93aba3477fb0df7efea51",
+    "retrieval/development.jsonl": "23192661bdd68b50e5ead0bc6ff4eb13e4abc6efd57deb4a5acffb0471574fa9"
+  },
+  "public_files_sha256": {
+    "broader-ids.json": "9f9452314563e6af88d948f7402cb2c57dd4e3f75f3b222bc0a898b5a6570ce0",
+    "cohort-decisions.csv": "398c1f5428aafbb5c3c1c22ad0bcab70feff7a2de099014943845dba99b1632d",
+    "curated-evidence-manifest.csv": "499175d51d9eee40a60644e973458b44cbf4a7a81af7bb717112a894be7b958b",
+    "primary-ids.json": "3933a7c7ca5b3b771fd9b0ee3bd0105a0ed95b26abd1d82d7b41ba91de2e72f8"
+  },
+  "local_files_sha256": {
+    "experiment/plan.json": "0025220f517a70d689e11f7810dde04d2715e2c3d72149197dd8ce3238a0bdf7",
+    "inputs/broader/retrieval/evaluation.jsonl": "2998f89cf7caab02610c35be80a840e5ec9e3291ece708afc31f698e2026c221",
+    "inputs/broader/splits/evaluation.jsonl": "3d95f160e503678f575b228972b4720dd942dfaba861c66becf1c339bc709e50",
+    "inputs/curated/evidence/evaluation.jsonl": "2474eb155e9962f890f90826058614f05b06889c147441fa5dd95d5eef3c7ca3",
+    "inputs/curated/retrieval/evaluation.jsonl": "964f2410bdbd5796c53bb2e9fde51c49cb2e9af69a2025a3e899c663cfc57e87",
+    "inputs/curated/splits/evaluation.jsonl": "67766ca429eb73ae6c74ef4200fea9ebe5cf3700678f1eec05f2cc7575204bd5",
+    "snapshots/filter/model-100.json": "2c53f262008ba6d844dffb120cda313bcd49d531c4e9944d9eb497bfa23b0e1d",
+    "snapshots/filter/model-25.json": "f168c624eb9f430f40a92686a937df913deae7d0c6d1b33f0d94f4d8eb6c3ea1",
+    "snapshots/filter/model-50.json": "760c59dbef80e57bb62d01c9ba8879002adf15533ba9e439b750f94a6df8619c",
+    "snapshots/filter/summary.json": "2d0d6ba18c8a96614155a20302629112e714009beaca998193b2fd12be17cb60",
+    "snapshots/reviews/evaluation.csv": "a3f7742c69327d213f0257d23e3c1130bcbdb4af13839f4c980f61d878848944",
+    "snapshots/reviews/h3_pairs.csv": "911f4236affb861e365164036979befcdbf94af58238b67b9b831af6601d7421",
+    "views/automatic/plan.json": "c4b9a92847e306137d3276de4c05e80db691947f6e57bce9752097dbda105c1e",
+    "views/curated/plan.json": "7a36c6a1a03c0f7236691cf2cc4e711b06fb699907ec60e264b468d88677227a",
+    "views/filter-100/plan.json": "6d6e459847207de580352a2ff511c18ee2135008b47724bc0ca14dd2d72de14b",
+    "views/filter-25/plan.json": "675d79e574d20626e48479f0a97dbf325d3b9e1f8bd070d43a4ec6d37eaa33b8",
+    "views/filter-50/plan.json": "f9dcdfde23b7362ae6fd362aca90a0384440ef282ed40ba0684fe6db125cc600"
+  },
+  "plan_id": "6f8ce5bed058f54f0c3f1d96c20475e9cef64e132ef96efa413fac84fc9528b2",
+  "source_hash": "6efe8515bc69d933b901d51f803241ae04a31f4637836b15f81612c03b231455",
+  "models": {
+    "gemini": "gemini-3.5-flash-lite",
+    "groq": "openai/gpt-oss-120b"
+  },
+  "settings": {
+    "openai_reasoning": "high",
+    "gemini_thinking": "low",
+    "groq_reasoning": "low",
+    "max_output_tokens": 4096
+  },
+  "primary_questions": 142,
+  "broader_questions": 185,
+  "curated_bundles": 426,
+  "unique_requests": 2702,
+  "view_requests": {
+    "curated": 1420,
+    "automatic": 740,
+    "filter-25": 370,
+    "filter-50": 370,
+    "filter-100": 370
+  },
+  "filter_models": {
+    "25": {
+      "model_id": "d3e2b3176c6c05b575e93426d55c12e626f601141a7de4b7381870e61b1aad4d",
+      "sha256": "f168c624eb9f430f40a92686a937df913deae7d0c6d1b33f0d94f4d8eb6c3ea1",
+      "threshold": 0.5
+    },
+    "50": {
+      "model_id": "e56c4728291b1fddfbf48451475710e347329000c69d3e9221def420ad277ddc",
+      "sha256": "760c59dbef80e57bb62d01c9ba8879002adf15533ba9e439b750f94a6df8619c",
+      "threshold": 0.5
+    },
+    "100": {
+      "model_id": "e06ee1bc505aa9e4c245e07bcdda2e45dade0513c9385c4aa62882e61c74a3f0",
+      "sha256": "2c53f262008ba6d844dffb120cda313bcd49d531c4e9944d9eb497bfa23b0e1d",
+      "threshold": 0.5
+    }
+  },
+  "inference_performed_at_preparation": false
+}

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "configuration": "completed frozen-evidence pilot",
+  "configuration": "main evaluation prepared",
   "default_providers": [
     "gemini",
     "groq"
@@ -12,10 +12,10 @@
   "output_token_ceiling": 4096,
   "gemini_thinking": "low",
   "groq_reasoning": "low",
-  "offline_tests_passed": 37,
+  "offline_tests_passed": 40,
   "live_valid_predictions": 90,
   "live_access_status": "Both providers completed all 90 final-pilot requests with valid parsed answers; account billing tier not audited.",
-  "next_command": "Finalize and freeze the main evaluation population, screening exclusions, evidence provenance and H3 settings before inference.",
+  "next_command": "python3 scripts/run_frozen_main.py --live --max-calls 8",
   "historical_snapshot": {
     "date": "2026-11-24",
     "data_ready": true,
@@ -36,8 +36,10 @@
   "final_pilot_questions": 9,
   "final_pilot_manifest": "research/pilot-evidence/v1/pilot-annotations-final.csv",
   "final_pilot_manifest_commit": "b3e9216d79780b810dfd17d1a094b27756e4599a",
-  "main_evaluation_status": "Not run. Screening draft proposes 142 complete curated cases and 185 broader cases; adoption and final protocol freeze pending.",
+  "main_evaluation_status": "Cohort policy approved in chat. Frozen protocol and plans prepared: 142 curated / 185 broader questions, 2702 unique requests; no main inference yet.",
   "evaluation_screening_draft": "research/evaluation-screening/draft-v1/README.md",
   "handoff": "HANDOFF.md",
-  "private_transfer_inventory": "research/handoff-transfer-2026-12-15.json"
+  "private_transfer_inventory": "research/handoff-transfer-2026-12-15.json",
+  "main_evaluation_freeze": "research/main-evaluation/v1/freeze.json",
+  "main_evaluation_protocol": "docs/main-evaluation-v1.md"
 }

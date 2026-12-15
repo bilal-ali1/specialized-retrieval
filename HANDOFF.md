@@ -7,7 +7,7 @@ Checkout: `/Users/bilalali/Documents/Codex/2026-11-24/loo/outputs/github-ready/m
 
 Run `git status --short --branch` before editing. The pilot-results snapshot is `e65c888`; the screening draft, audit script/tests and updated handoff are included in the subsequent handoff commit. Check live Git state because this snapshot can become outdated. H3 is already merged. Screening decisions remain proposed despite being versioned.
 
-**Immediate task: review and adopt evaluation exclusions and cohort membership. Do not run the main evaluation yet.**
+**Current task:** the user approved the screening documents on December 15, 2026. The 142/185 cohorts, protocol and 2,702-request union are prepared in `research/main-evaluation/v1/` and `runs/main-evaluation-v1/`. Use `scripts/run_frozen_main.py` to verify/execute/resume the committed plan. Final cohort-aware analysis remains to implement; see `docs/main-evaluation-v1.md`. The roadmap below records the original sequence; screening adoption and input preparation are now complete.
 
 ## Completed and frozen
 
@@ -64,4 +64,4 @@ python3 -m medqa_eval import-review --split evaluation
 
 The audit requires fresh output paths. Back up edited labels before importing; import rebuilds evidence from current approvals. The stock 200-question curated run fails on missing bundles; prepare the adopted subset instead. Passing metadata checks does not certify clinical accuracy, and the three key concerns have not been independently adjudicated. The 142-question set is selected for evidence availability, so disclose its coverage limits. Exact stem disjointness does not rule out near-duplicates.
 
-**Never select/relabel evidence or questions based on model performance. No main evaluation inference has been run.**
+**Never select/relabel evidence or questions based on model performance.** Read `runs/main-evaluation-v1/progress.json` and current Git state for live progress; the original draft files retain their historical proposed status, while `research/main-evaluation/v1/` is the adopted freeze.
