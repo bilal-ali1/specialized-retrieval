@@ -77,6 +77,7 @@ def post(provider, model, payload, timeout=180, retries=3):
         url = f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
         headers = {'x-goog-api-key': key}
     headers['Content-Type'] = 'application/json'
+    headers['User-Agent'] = 'medqa-retrieval-study/0.1'
     request = urllib.request.Request(url, data=json.dumps(payload).encode(), headers=headers, method='POST')
     for attempt in range(retries + 1):
         try:

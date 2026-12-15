@@ -237,6 +237,7 @@ class PipelineTest(unittest.TestCase):
             request=call.call_args.args[0]
             self.assertEqual(request.full_url,'https://api.groq.com/openai/v1/chat/completions')
             self.assertEqual(request.get_header('Authorization'),'Bearer groq-test-only')
+            self.assertEqual(request.get_header('User-agent'),'medqa-retrieval-study/0.1')
 
     def test_dotenv_loads_groq_without_overwriting_environment(self):
         path=self.root/'.env'

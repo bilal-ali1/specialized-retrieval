@@ -2,7 +2,7 @@
 
 A reproducible MedQA experiment comparing model predictions under baseline, standard BM25 retrieval, verified supporting evidence, irrelevant evidence, and conflicting or clinically inapplicable evidence.
 
-The default pilot compares **Gemini 3.5 Flash-Lite** (`gemini-3.5-flash-lite`) with **GPT-OSS 120B through Groq** (`openai/gpt-oss-120b`). These models offer free-tier access subject to account eligibility and quotas; selecting them does not enforce a billing tier or guarantee zero cost on a paid account. GPT-5.2 and Gemini 3.1 Pro remain available as explicit overrides for the original comparison. No valid live predictions have been collected for the new pair. The existing progress reports retain their November 24, 2026 snapshot; the pilot configuration was updated on December 14, 2026.
+The default pilot compares **Gemini 3.5 Flash-Lite** (`gemini-3.5-flash-lite`) with **GPT-OSS 120B through Groq** (`openai/gpt-oss-120b`). These models offer free-tier access subject to account eligibility and quotas; selecting them does not enforce a billing tier or guarantee zero cost on a paid account. GPT-5.2 and Gemini 3.1 Pro remain available as explicit overrides for the original comparison. The two-question baseline/RAG pilot completed with eight valid responses; see [the pilot results](reports/free-pilot-2026-12-14/README.md). This validates operation, not general performance. The existing progress reports retain their November 24, 2026 snapshot; the pilot configuration was updated on December 14, 2026.
 
 ## What is included
 
@@ -131,6 +131,7 @@ The dry run rejects missing curated bundles. Evidence selection must remain inde
 
 ## Reports and provenance
 
+- [Free-model pilot results and usage](reports/free-pilot-2026-12-14/README.md)
 - [Three-page progress report](reports/progress-2026-11-24/project-progress-report.pdf)
 - [Progress graphs](reports/progress-2026-11-24/progress-graphs.png)
 - [Milestone readiness](reports/progress-2026-11-24/milestone-readiness.png)

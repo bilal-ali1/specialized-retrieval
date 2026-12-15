@@ -13,9 +13,9 @@
   "gemini_thinking": "low",
   "groq_reasoning": "low",
   "offline_tests_passed": 22,
-  "live_valid_predictions": 0,
-  "live_access_status": "Not yet validated for the new pair; configure Gemini and Groq keys and verify free-tier eligibility.",
-  "next_command": "python3 -m medqa_eval run --split pilot --limit 2 --output runs/free-pilot-2",
+  "live_valid_predictions": 8,
+  "live_access_status": "Both free-model endpoints completed the two-question baseline/RAG pilot; account billing tier not audited.",
+  "next_command": "Review and approve pilot evidence bundles before running all five conditions.",
   "historical_snapshot": {
     "date": "2026-11-24",
     "data_ready": true,
@@ -29,5 +29,6 @@
     "gemini_status": "Model metadata accessible; generation blocked: Gemini 3.1 Pro free-tier quota is zero",
     "curated_evidence_status": "Pending human review; no bundles approved",
     "next_command": "python3 -m medqa_eval run --split pilot --limit 2 --output runs/ready-pilot-2 --live --max-calls 8"
-  }
+  },
+  "latest_pilot_report": "reports/free-pilot-2026-12-14/README.md"
 }

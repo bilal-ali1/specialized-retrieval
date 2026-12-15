@@ -31,3 +31,7 @@ All original question splits, source revisions, top-three retrievals, five condi
 - [Groq free-plan limits](https://console.groq.com/docs/rate-limits)
 
 Live availability is account-specific. Offline tests use mock responses and do not establish access or clinical performance.
+
+## First live pilot
+
+The [two-question baseline/RAG pilot](../reports/free-pilot-2026-12-14/README.md) completed with eight valid responses. The client now sends an application `User-Agent`: the first Groq request received an edge-service error 1010 with Python's default identifier, while an application identifier succeeded. The successful Gemini response from the initial run was carried forward after verifying its exact task ID; prompts, evidence and generation settings were unchanged. The original logs remain local, and published summaries exclude question and passage text.
