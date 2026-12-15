@@ -1,0 +1,30 @@
+{
+  "manifest_git_commit": "b3e9216d79780b810dfd17d1a094b27756e4599a",
+  "preparation_git_commit": "b3e9216d79780b810dfd17d1a094b27756e4599a",
+  "manifest_sha256": "b5f17bc2a2c57511a24c9900aa7c1b8e46435d6ca34ff9ac59ce43a18f551729",
+  "freeze_record_sha256": "890a42635f29fb625d8865eda7a100155c88e5ec75b6cfc97eadf477312a1631",
+  "plan_id": "823311f15abb66d6ee703a74b95fba77cb2856e84c0973f6f7a50e6c305dc5fa",
+  "plan_sha256": "504ad8b1233e1ee0111bfb93cabb15d6aec2931ea337b5e6645360fb9cc1a3f0",
+  "source_hash": "6efe8515bc69d933b901d51f803241ae04a31f4637836b15f81612c03b231455",
+  "questions": 9,
+  "bundles": 27,
+  "planned_calls": 90,
+  "models": {
+    "gemini": "gemini-3.5-flash-lite",
+    "groq": "openai/gpt-oss-120b"
+  },
+  "inference_performed": false,
+  "inputs_sha256": {
+    "evidence/pilot.jsonl": "c8e4c1c03e01d6d813a083f6ab5af32fc1178a980168f5a1f7ffce700b538211",
+    "retrieval/pilot.jsonl": "988fb3cc6cf6311d2346f3a2cd70633646f59c757438eea50b16d54418de6b0d",
+    "splits/pilot.jsonl": "49854a74e412d9aee468472004e7530a3f5adbd46d324557afc04122264d92c4"
+  },
+  "verification": {
+    "committed_csv_matches_uploaded_bytes": true,
+    "all_90_task_selections_match_manifest": true,
+    "all_annotation_columns_preserved": true,
+    "tamper_guard_checked": true,
+    "output_overwrite_guard_checked": true,
+    "model_calls_made": 0
+  }
+}
