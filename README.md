@@ -2,12 +2,12 @@
 
 A reproducible MedQA experiment comparing model predictions under baseline, standard BM25 retrieval, verified supporting evidence, irrelevant evidence, and conflicting or clinically inapplicable evidence.
 
-The current implementation targets **GPT-5.2** and **Gemini 3.1 Pro**. Free-model alternatives were discussed but have not been implemented. No valid live model predictions have been collected. The status and reports describe the November 24, 2026 snapshot; this repository was prepared on December 8, 2026.
+The default pilot compares **Gemini 3.5 Flash-Lite** (`gemini-3.5-flash-lite`) with **GPT-OSS 120B through Groq** (`openai/gpt-oss-120b`). These models offer free-tier access subject to account eligibility and quotas; selecting them does not enforce a billing tier or guarantee zero cost on a paid account. GPT-5.2 and Gemini 3.1 Pro remain available as explicit overrides for the original comparison. No valid live predictions have been collected for the new pair. The existing progress reports retain their November 24, 2026 snapshot; the pilot configuration was updated on December 14, 2026.
 
 ## What is included
 
 - Python evaluation pipeline, REST API adapters, standardized prompts, strict parsing, resumable logs, and paired harm/correction metrics.
-- Fourteen offline tests, including mocked provider responses and billing-error handling.
+- Twenty-two offline tests, including mocked responses from all three providers, free-model defaults, missing-key checks, quota handling, and resume behavior.
 - Pinned download sources and reproducible sampling: 200 evaluation questions, 490 development questions, and 10 separate pilot questions.
 - BM25 index builder for 125,847 passages from 18 MedRAG textbooks.
 - Human evidence-review workflow and definitions.
@@ -24,7 +24,7 @@ specialized-retrieval/
 |   |-- data.py                  # Pinned downloads and reproducible question splits
 |   |-- retrieval.py             # BM25 index construction and top-three retrieval
 |   |-- evidence.py              # Candidate worksheets and approved evidence import
-|   |-- providers.py             # OpenAI/Gemini requests, prompts, and response parsing
+|   |-- providers.py             # Gemini/Groq/OpenAI requests, prompts, and parsing
 |   |-- runner.py                # Evaluation plans, execution, and resumable logs
 |   |-- report.py                # Accuracy, paired harm/correction rates, and intervals
 |   `-- common.py                # JSON, hashing, and file utilities
@@ -46,7 +46,7 @@ specialized-retrieval/
 |-- .env.example                # Blank API-key configuration template
 |-- .gitignore                  # Excludes credentials and generated research data
 |-- .gitattributes              # Text/binary file handling
-|-- STATUS.json                 # Historical project status snapshot
+|-- STATUS.json                 # Current configuration and historical progress snapshot
 `-- README.md                   # Project overview and usage
 ```
 
@@ -76,33 +76,47 @@ python3 scripts/bootstrap.py
 
 Bootstrap downloads roughly 212 MB of textbook source files plus MedQA and creates the local index. Allow additional disk space for the index and generated worksheets. It makes no model API calls and requires no API keys. It checks reconstructed question IDs against the committed manifest and leaves existing split and review files in place. For a fresh rebuild, use a new checkout rather than removing reviewed work.
 
-Copy `.env.example` to `.env` and fill the values locally if live API access is needed:
+If `.env` does not exist yet, copy `.env.example` to `.env`. Fill `GEMINI_API_KEY` and `GROQ_API_KEY` locally; `OPENAI_API_KEY` is optional and is not used by the default pilot:
 
 ```bash
-cp .env.example .env
+test -f .env || cp .env.example .env
 python3 -m medqa_eval check-keys
 ```
 
-Environment variables override `.env`. Never commit real credentials. The last access check found OpenAI credits exhausted and Gemini 3.1 Pro free-tier quota set to zero; current billing and access must be checked before live evaluation.
+Get a Gemini key from [Google AI Studio](https://aistudio.google.com/apikey) and a Groq key from [Groq Console](https://console.groq.com/keys). An existing Gemini key can be reused if its project has quota for Flash-Lite. Environment variables override `.env`. Never commit real credentials. `check-keys` checks presence, not authentication or quota. Use `check-keys --providers openai` for the optional OpenAI credential.
 
 ## Run a pilot
 
-Generate an eight-task plan without API calls:
+From the repository root, after bootstrap and local key setup, generate an eight-task plan without API calls. The default providers are **only Gemini and Groq**:
 
 ```bash
-python3 -m medqa_eval run --split pilot --limit 2 --output runs/pilot-2
+python3 -m medqa_eval run --split pilot --limit 2 --output runs/free-pilot-2
 ```
 
-Only after billing/access is available, run that same plan:
+After confirming free-tier access on both accounts, run that same plan (two questions x two conditions x two models):
 
 ```bash
-python3 -m medqa_eval run --split pilot --limit 2 --output runs/pilot-2 --live --max-calls 8
-python3 -m medqa_eval report --run-dir runs/pilot-2
+python3 -m medqa_eval run --split pilot --limit 2 --output runs/free-pilot-2 --live --max-calls 8
+python3 -m medqa_eval report --run-dir runs/free-pilot-2
 ```
 
-`--live` makes billable API calls. A logical task may retry transient HTTP failures up to three times. Billing errors fail immediately. Resume with identical settings and the same output directory; use a new directory after changing code, prompts, models, splits, or evidence. Do not reuse old run plans after porting code to a new version.
+`--live` sends API requests and may incur costs according to the account's tier. Default settings are 4,096 total output/reasoning tokens, low Gemini thinking, low Groq reasoning effort, and 30 seconds between tasks. Equal names or token ceilings do not imply equal reasoning compute. The two models receive identical question/evidence text and strict answer schemas; no built-in web search or tools are enabled. Pacing is configurable with `--pause` (0-60 seconds). It reduces request bursts but does not guarantee compliance with every token or daily quota.
+
+A logical task may retry transient HTTP failures up to three times. Numeric `Retry-After` delays up to 60 seconds are respected; longer delays and recognized daily-quota failures stop the run rather than repeatedly consuming requests. Billing errors also fail immediately. To resume an API error after quota resets, repeat the identical command with `--retry-errors`. Valid, refused and malformed outputs are not resampled. Both keys are checked before the first model call; an optional OpenAI key is never required for this pair.
+
+Resume with identical settings and the same output directory; use a new directory after changing code, prompts, models, splits, or evidence. Do not reuse old paid-model run directories for the new pair. Requested model IDs, returned model versions when supplied, usage, settings and response statuses are recorded. Reports identify both provider and model.
 
 The main baseline/RAG evaluation plans 800 responses. The five-condition matrix plans 2,000 responses. Do not infer clinical performance from successful offline tests or retrieval coverage.
+
+### Optional original model comparison
+
+The original proposal targeted GPT-5.2 and Gemini 3.1 Pro. To select that pair explicitly with its original high-reasoning settings and output ceiling:
+
+```bash
+python3 -m medqa_eval run --split pilot --limit 2 --providers openai gemini --gemini-model gemini-3.1-pro-preview --gemini-thinking high --openai-reasoning high --max-output-tokens 8192 --output runs/original-pilot-2
+```
+
+This remains a dry run unless `--live` is added, and that pair needs separate model access/billing. The OpenAI snapshot defaults to `gpt-5.2-2025-12-11`; Groq's `openai/` model namespace does not route requests through the OpenAI API. See [the model-change note](docs/free-model-pilot.md) for interpretation and account-limit guidance.
 
 ## Curated evidence
 
@@ -124,6 +138,7 @@ The dry run rejects missing curated bundles. Evidence selection must remain inde
 - [Source and sampling manifests](data/manifests/)
 - [Historical implementation notes](docs/archive/implementation-notes-2026-11-24.md)
 - [Porting notes](docs/porting.md)
+- [Free-model pilot configuration and protocol change](docs/free-model-pilot.md)
 
 To regenerate the historical report from reconstructed data, install ReportLab in a separate environment and run `python3 scripts/build_progress_report.py`. Its date and live-access narrative are intentionally historical. The script creates the report and an intermediate readiness PDF; PNG exports require Poppler. This optional report dependency is not needed by the evaluation pipeline.
 

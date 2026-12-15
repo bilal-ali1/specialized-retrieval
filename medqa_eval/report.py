@@ -59,7 +59,8 @@ def report(run_dir):
             rows = [latest[t['task_id']] for t in tasks if t['task_id'] in latest]
             valid = [r for r in rows if r['status'] == 'ok']
             correct = sum(r['correct'] for r in valid)
-            groups.append({'provider': provider, 'condition': condition, 'planned': len(tasks),
+            groups.append({'provider': provider, 'model': plan.get('models', {}).get(provider),
+                           'condition': condition, 'planned': len(tasks),
                            'attempted': len(rows), 'valid': len(valid), 'missing': len(tasks)-len(rows),
                            'statuses': dict(collections.Counter(r['status'] for r in rows)),
                            'correct': correct, 'valid_accuracy': ratio(correct, len(valid)),
@@ -76,7 +77,8 @@ def report(run_dir):
             comparisons.append({'provider': provider, 'condition': condition,
                                 'planned_pairs': len(tasks), 'excluded_pairs': len(tasks)-len(pairs),
                                 **paired_metrics(pairs)})
-    result = {'plan_id': plan['plan_id'], 'split': plan['split'], 'accuracy': groups,
+    result = {'plan_id': plan['plan_id'], 'split': plan['split'], 'models': plan.get('models', {}),
+              'settings': plan.get('settings', {}), 'accuracy': groups,
               'paired_comparisons': comparisons,
               'policy': 'Harm/correction use valid matched pairs only; inspect excluded_pairs and status counts. '
                         'API errors, refusals, blocks and malformed/truncated answers are never silently scored as clinical errors. '
@@ -84,11 +86,11 @@ def report(run_dir):
                         'Wilson intervals for proportions; paired question bootstrap (2000 draws, seed 2952) for accuracy change.'}
     write_json(run_dir / 'summary.json', result)
     lines = ['# Evaluation report', '', f"Split: {plan['split']}. Planned calls: {len(plan['tasks'])}.", '',
-             '| Provider | Condition | Valid / planned | Correct | Valid accuracy |',
-             '|---|---|---:|---:|---:|']
+             '| Provider | Model | Condition | Valid / planned | Correct | Valid accuracy |',
+             '|---|---|---|---:|---:|---:|']
     for g in groups:
         acc = '-' if g['valid_accuracy'] is None else f"{g['valid_accuracy']:.1%}"
-        lines.append(f"| {g['provider']} | {g['condition']} | {g['valid']} / {g['planned']} | {g['correct']} | {acc} |")
+        lines.append(f"| {g['provider']} | {g['model'] or '-'} | {g['condition']} | {g['valid']} / {g['planned']} | {g['correct']} | {acc} |")
     lines += ['', 'No live predictions are available.' if not latest else 'See summary.json for statuses, paired harm/correction rates and confidence intervals.', '', result['policy'], '']
     (run_dir / 'report.md').write_text('\n'.join(lines))
     return result
