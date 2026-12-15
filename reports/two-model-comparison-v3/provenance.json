@@ -1,0 +1,34 @@
+{
+  "inputs": {
+    "gpt-oss-120b": {
+      "freeze_commit": "6c45239267537a537bcc1204a4c138146ab5e9c5",
+      "plan_id": "93e62206ccd139c7c9906cc87e265f649693f77a6d075c51f660a9a6821cee23",
+      "plan_sha256": "07d0cf1f26ad0e966c51b7c82428b44a152e5c43f28209f30f6bab82a8edcf9f",
+      "raw_responses_sha256": "6be37d515be8d9f3f7610f52f1c6cf5b217d54e959de79aae310ffe82555770f",
+      "valid": 1351
+    },
+    "qwen-3.8-27b": {
+      "freeze_commit": "6fa25bb591932102684b75c5a5cbef1d571703ec",
+      "plan_id": "15e3d91997e53566521f34dac9749dba9a347a2ed11aca0ea7626ba200689b02",
+      "plan_sha256": "d3f1ba3a0a00de9b0b99222f2e5bc33405c03d9010ffbc34ad984c719d793f62",
+      "raw_responses_sha256": "3407f8c5f91252751e3dcaa6368509d7eb49bf7ffc471684c34aac54d2beb5aa",
+      "valid": 1351
+    }
+  },
+  "comparison_sha256": "76f96792b871213e3c77069e2604a2c126c742c7f073b6863c43355ff4fbc033",
+  "analysis_script_sha256": "ea010fffa6a2553d93284ad05b2ef46c367d213ece78270835528fab9704bed5",
+  "substantive_input_matching_verified": true,
+  "readable_report_script_sha256": "b06b470aedff59db07f9927d17b84acee6e2c6f9bb9905c634cc59c1d5f1695d",
+  "result_files_sha256": {
+    "README.md": "b4eaaf8fb3f37da3825dda467276fd1ec13921408bc447567a595dcc5fa91e6c",
+    "comparison-tests.csv": "1c072e7493a260fa765e9101e5b9c1c25ef82987149442609a29ddcf44dc9518",
+    "comparison.json": "76f96792b871213e3c77069e2604a2c126c742c7f073b6863c43355ff4fbc033",
+    "figures/accuracy-comparison.png": "74501d7238a32909d77db5ec6b0865ed3964d61fa2b7387c1b6cd57180d1271a",
+    "figures/accuracy-comparison.svg": "cf6c2ed38a62672fcabad4ba1a83a5a95dccd6222c3196dc27309cc60c06de52",
+    "figures/figure-provenance.json": "f33ad2da61af30959ed2bf463a1a8167714d1614a45ce439b44e6d6308c1e7ba",
+    "figures/h3-effect-intervals.png": "e46d64c3d9a059b62dc09a14384006a2fedf6c0f523b5c2d01ea896c3da0abec",
+    "figures/h3-effect-intervals.svg": "b5ded50043334722aa3af632fed35c6b70b49a3a97a3d92a7f2aacffaaa41264",
+    "figures/harm-correction-events.png": "ada4e6aaead3040ff5822266459fcd3289563fafeaba8ac64cf39282d600a1d4",
+    "figures/harm-correction-events.svg": "fca67b91b9bec835f6bfd31b84d66792c91d6c1f544cc208c3e869a7a1f965a7"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "configuration": "Cerebras GPT-OSS side completed; second model unresolved",
+  "configuration": "Both Cerebras model evaluations and prespecified analyses complete",
   "default_providers": [
     "gemini",
     "groq"
@@ -12,10 +12,10 @@
   "output_token_ceiling": 4096,
   "gemini_thinking": "low",
   "groq_reasoning": "low",
-  "offline_tests_passed": 47,
-  "live_valid_predictions": 90,
-  "live_access_status": "Both providers completed all 90 final-pilot requests with valid parsed answers; account billing tier not audited.",
-  "next_command": "Resolve exact second-model ID/billing, freeze its amendment before inference, and complete the second-model evaluation.",
+  "offline_tests_passed": 54,
+  "live_valid_predictions": 2702,
+  "live_access_status": "Current main evaluation: 1351/1351 valid GPT-OSS and 1351/1351 valid Qwen responses; no active inference process. Historical pilot counts remain separate.",
+  "next_command": "Review the final comparison and figures; write the final research report.",
   "historical_snapshot": {
     "date": "2026-11-24",
     "data_ready": true,
@@ -36,14 +36,26 @@
   "final_pilot_questions": 9,
   "final_pilot_manifest": "research/pilot-evidence/v1/pilot-annotations-final.csv",
   "final_pilot_manifest_commit": "b3e9216d79780b810dfd17d1a094b27756e4599a",
-  "main_evaluation_status": "GPT-OSS completed through Cerebras in v2. Original v1 remains at 16 valid tasks. Gemini paused pending exact model and paid API access.",
+  "main_evaluation_status": "Complete: both models evaluated on frozen 142-question curated and 185-question automatic/H3 cohorts.",
   "evaluation_screening_draft": "research/evaluation-screening/draft-v1/README.md",
   "handoff": "HANDOFF.md",
-  "private_transfer_inventory": "research/handoff-transfer-2026-12-15.json",
+  "private_transfer_inventory": "research/handoff-transfer-two-models-2026-12-15.json",
   "main_evaluation_freeze": "research/main-evaluation/v1/freeze.json",
   "main_evaluation_protocol": "docs/main-evaluation-v1.md",
   "main_evaluation_progress": "reports/main-evaluation-v1/progress.json",
   "cerebras_evaluation_status": "1351/1351 unique tasks completed and valid; frozen v2 inputs verified; no active run",
   "cerebras_evaluation_report": "reports/cerebras-evaluation-v2/README.md",
-  "cerebras_freeze_commit": "6c45239267537a537bcc1204a4c138146ab5e9c5"
+  "cerebras_freeze_commit": "6c45239267537a537bcc1204a4c138146ab5e9c5",
+  "qwen_evaluation_status": "1351/1351 unique tasks completed and valid; frozen v3 inputs verified; no active run",
+  "qwen_evaluation_report": "reports/qwen-evaluation-v3/README.md",
+  "qwen_freeze_commit": "6fa25bb591932102684b75c5a5cbef1d571703ec",
+  "comparison_report": "reports/two-model-comparison-v3/README.md",
+  "active_study_models": {
+    "cerebras_gpt_oss": "gpt-oss-120b",
+    "cerebras_qwen": "qwen-3.8-27b"
+  },
+  "default_configuration_scope": "default_providers/default_models describe the historical generic CLI; use versioned scripts for the current Cerebras study.",
+  "prespecified_tests": 14,
+  "holm_rejections": 0,
+  "active_jobs": 0
 }

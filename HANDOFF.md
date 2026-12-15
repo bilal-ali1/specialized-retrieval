@@ -1,73 +1,58 @@
-# Research handoff - December 15, 2026
+# Research handoff — December 15, 2026
 
-**Latest state:** Cerebras GPT-OSS v2 completed all 1,351 unique tasks, all valid. See `reports/cerebras-evaluation-v2/README.md`; freeze commit `6c45239`, local raw files `runs/main-evaluation-cerebras-v2/`. The complete GPT-OSS side was rerun through Cerebras; prior Groq responses were not mixed in. All v1 inputs and 16 responses remain intact. No inference process is currently running. Latest suite: 47 tests passing.
+The experiments and analysis are complete: **2,702/2,702 valid main responses**, 1,351 each for GPT-OSS 120B and Qwen 3.8 27B, both hosted on Cerebras. No inference process is running. The latest offline suite passed **54 tests**. None of the **14 prespecified tests** rejected after Holm correction; this is not evidence of equivalence.
 
-**Immediate next task:** resolve the exact second-model API ID and paid access. Google payment setup encountered `OR_BAOOC_15`; a model described as Gemini Flash in another dashboard was marked Dedicated, so no replacement has been assumed. Preserve the original Flash-Lite records. Freeze the second-model amendment before requests, then finish its evaluation and the full prespecified paired/multiplicity analyses. The older snapshot/roadmap below is retained as history; its "no main run"/16-task references are superseded by this update for the Cerebras side.
+Start with the [final comparison and three PNG/SVG figures](reports/two-model-comparison-v3/README.md), [GPT-OSS report](reports/cerebras-evaluation-v2/README.md), [Qwen report](reports/qwen-evaluation-v3/README.md), and [status](STATUS.json). Public prediction CSVs contain answer metadata; raw text and reasoning stay local.
 
-## Start here
+## Frozen versions and interpretation
 
-Repo: https://github.com/bilal-ali1/specialized-retrieval, branch `main`.
-Checkout: `/Users/bilalali/Documents/Codex/2026-11-24/loo/outputs/github-ready/medical-retrieval-study`.
-
-Run `git status --short --branch` before editing. The pilot-results snapshot is `e65c888`; the screening draft, audit script/tests and updated handoff are included in the subsequent handoff commit. Check live Git state because this snapshot can become outdated. H3 is already merged. Screening decisions remain proposed despite being versioned.
-
-**Current task:** the user approved the screening documents on December 15, 2026. The 142/185 cohorts, protocol and 2,702-request union are prepared in `research/main-evaluation/v1/` and `runs/main-evaluation-v1/`. Use `scripts/run_frozen_main.py` to verify/execute/resume the committed plan. Final cohort-aware analysis remains to implement; see `docs/main-evaluation-v1.md`. The roadmap below records the original sequence; screening adoption and input preparation are now complete.
-
-Main freeze commit: `3fb3235`. The initial technical batch completed 16 valid tasks, covering one question across both providers and all conditions/budgets; 2,686 remain. No process is currently running at this snapshot. Resume with `python3 scripts/run_frozen_main.py --live --max-calls 20`; see `reports/main-evaluation-v1/`. The older private transfer archive predates the main run: also transfer `runs/main-evaluation-v1/` to preserve these new inputs, snapshots and raw responses. Latest suite: 40 tests passing.
-
-## Completed and frozen
-
-- Pinned datasets, BM25 retrieval, API adapters, curated-evidence review, H3 filtering and reports are implemented. Latest local suite: **37 passing tests**.
-- Final pilot: **9 questions, 27 bundles, 90/90 valid responses**. Both models scored 9/9 at baseline and with verified/irrelevant/conflicting evidence; 8/9 with standard retrieval. Each model had one correct-to-wrong change, on different questions. This is exploratory; no baseline errors means correction rates are undefined.
-- Models: Gemini `gemini-3.5-flash-lite`, Groq `openai/gpt-oss-120b`; thinking/reasoning `low`, temperature 1, output ceiling 4096. The proposal's model pair changed; disclose this.
-- Final manifest: `research/pilot-evidence/v1/pilot-annotations-final.csv`, committed byte-for-byte at **`b3e9216d79780b810dfd17d1a094b27756e4599a`**. SHA-256: `b5f17bc2a2c57511a24c9900aa7c1b8e46435d6ca34ff9ac59ce43a18f551729`.
-- P07 (`medqa-us-train-06279`) was omitted from that final CSV. Original ten-question pilot/canonical labels remain unchanged; final inference used isolated inputs. An earlier eight-request access pilot preceded the freeze; do not claim zero prior model exposure.
-
-## Data to access
-
-Paths are relative to the checkout unless absolute.
-
-| Path | Purpose |
+| Record | Commit |
 |---|---|
-| `STATUS.json`, `docs/evidence_protocol.md` | Project status and condition definitions |
-| `research/pilot-evidence/v1/` | Final CSV, freeze hashes and preparation receipt |
-| `reports/final-pilot-2026-12-15/` | Results, 90 answer records, usage, intervals and audit |
-| `runs/pilot-evidence-v1-prepared/` | Local isolated inputs, provenance, `experiment/plan.json` and raw `responses.jsonl`; preserve all |
-| `data/splits/`, `data/manifests/` | Original 200 evaluation / 490 development / 10 pilot questions and frozen identities |
-| `data/raw/`, `data/bm25.sqlite`, `data/retrieval/` | Pinned questions/textbooks, index and frozen retrieval |
-| `data/reviews/evaluation.csv`, `data/evidence/evaluation.jsonl` | 600 decisions: 515 approved, 85 pending; 515 imported bundles |
-| `data/reviews/h3_pairs.csv`, `data/filter/` | 204 development labels and trained 25/50/100-label filters |
-| `research/evaluation-screening/draft-v1/` | Proposed cohort CSV, policy, hashes and 142/185 ID lists |
-| `work/evaluation-cohort-review/index.html` | Local searchable questions, keys and screening decisions |
+| Original final pilot manifest, nine questions | `b3e9216d79780b810dfd17d1a094b27756e4599a` |
+| Adopted main cohorts, inputs and protocol | `3fb32352838ffe94ecd6e59c9954fc6ec9612a2a` |
+| Cerebras GPT-OSS model/provider amendment | `6c45239267537a537bcc1204a4c138146ab5e9c5` |
+| Qwen second-model amendment | `6fa25bb591932102684b75c5a5cbef1d571703ec` |
 
-Local `data/raw`, `data/splits`, `data/retrieval` and `data/bm25.sqlite` point into `/Users/bilalali/Documents/Codex/2026-11-24/loo/outputs/medqa-retrieval-study/data`. Do not delete that source directory; copying the checkout alone does not transfer these symlink targets.
+Freeze records are in `research/main-evaluation/{v1,cerebras-v2,qwen-v3}/`. Preserve frozen `medqa_eval/` source bytes, evidence, plans and responses. Do not regenerate plans, change labels, or select exclusions after seeing performance. New experiments require a separate version. The generic CLI still has historical Gemini/Groq defaults; the current study uses versioned Cerebras scripts.
 
-**New machine:** run `python3 scripts/bootstrap.py` to reconstruct pinned data, then restore the private transfer archive at the repository root. The current archive is `/Users/bilalali/Documents/Codex/2026-11-24/loo/research-handoff-2026-12-15.zip`; its checksum and inventory are in `research/handoff-transfer-2026-12-15.json`. It contains current review labels, evidence, H3 assets and the complete final-pilot run with raw responses. Transfer it separately; it is not on GitHub. Back up any existing local annotations before extracting. The older Downloads `labels-handoff.zip` lacks final-pilot responses. Restore labels after bootstrap; never replace edited labels with blank worksheets. The committed final CSV defines the nine-question pilot, not the canonical old 30 pilot decisions.
+The original random evaluation sample was 200. Fifteen screening exclusions yield 185 automatic-retrieval/H3 questions; a further 43 lack complete curated bundles, leaving 142 for all five curated conditions. No replacement sampling or key edits occurred. The cohort policy was approved; this does not certify clinical evidence labels. The imported labels are AI-selected and independent expert review is not established.
 
-Configure `GEMINI_API_KEY` and `GROQ_API_KEY` only in local `.env`. `python3 -m medqa_eval check-keys --providers gemini groq` checks presence, not authentication. Never publish keys, full-text packets, source passages or raw request/response logs.
+The 100-label H3 filter remains primary; 25/50 labels are exploratory. Exact McNemar/Holm families contain 8 curated, 2 primary-H3 and 4 between-model unconditional-harm tests. Direct conflicting-versus-irrelevant conditional-harm contrasts were added descriptively after GPT-OSS results were visible: retain [the timing disclosure](docs/proposal-contrast-note-v3.md). Do not describe these as preregistered tests.
 
-## Roadmap to completion
+## Data access and transfer
 
-1. **Adopt cohort screening.** Review `research/evaluation-screening/draft-v1/README.md` and fill reviewer/adjudication fields in `cohort-review.csv`. Proposed flow: **200 - 15 screening exclusions = 185; 185 - 43 incomplete curated cases = 142**. Screening flags: 11 unavailable visuals/recordings, one missing summary, three prior unresolved key concerns. Six visual cases were inside the old 148 complete cases: `01143`, `01110`, `00397`, `00835`, `00794`, `00126` (prefix `medqa-us-test-`). Review these first. Sets remain **proposed, not frozen**. No replacement sampling or key changes are proposed; the asset policy applies even if textual clues might suffice.
+Repository: https://github.com/bilal-ali1/specialized-retrieval, branch `main`. Current checkout: `/Users/bilalali/Documents/Codex/2026-11-24/loo/outputs/github-ready/medical-retrieval-study`.
 
-2. **Review evidence/provenance and freeze the protocol.** Bundles and H3 labels were AI-selected. Some final-pilot metadata still states human review pending; preserve it and document actual human review, especially of conflicting evidence. Cohort approval is not clinical bundle approval. Adopt the same 142 questions across all five curated-comparison conditions; use the proposed 185-question set separately for automatic-retrieval/H3 comparisons. Decide hypotheses, H3 budgets/thresholds, primary outcomes, exclusions and statistical tests before main inference. Never train/tune on evaluation questions. H3's 102 train and 102 test pairs use disjoint development questions; review the prior suspect development key `medqa-us-train-06622` before new training. Commit final IDs, evidence/label snapshots, code/source hashes, model settings and analysis plan.
+| Local path | Contents |
+|---|---|
+| `data/splits/`, `data/manifests/` | Original 200 evaluation / 490 development / 10 pilot identities and source pins |
+| `data/raw/`, `data/bm25.sqlite`, `data/retrieval/` | Downloaded questions/textbooks, BM25 index, frozen retrieval |
+| `data/reviews/`, `data/evidence/` | Local full-text decisions and approved bundles |
+| `data/filter/` | Frozen H3 labels, train/test partitions and 25/50/100-label models |
+| `runs/pilot-evidence-v1-prepared/` | Final nine-question, 90-response pilot; separate from main analysis |
+| `runs/main-evaluation-v1/` | Original inputs and 16 historical Gemini/Groq responses; not pooled |
+| `runs/main-evaluation-cerebras-v2/` | GPT-OSS frozen plan, inputs, execution provenance and 1,351 responses |
+| `runs/main-evaluation-qwen-v3/` | Qwen frozen plan, inputs, execution provenance and 1,351 responses |
 
-3. **Build isolated main inputs and dry-run.** Implement a main-cohort preparation step: `scripts/prepare_frozen_pilot.py` handles the pilot only. Use fresh directories containing adopted evaluation subsets, matching frozen retrieval and approved evidence. Validate membership, source hashes, completeness and disjointness. Proposed curated run: **142 × 5 × 2 = 1,420 requests**. Broader baseline/standard/H3 at one budget: **185 × 3 × 2 = 1,110 requests**. Reuse identical baseline/standard tasks across additional budgets where possible. Dry-run without `--live`; record Git versions and plan hashes before inference. Final counts depend on the adopted protocol.
+Several `data/` paths are symlinks into `../../medqa-retrieval-study/data`; copying the checkout alone does not copy their targets. Preserve that source directory.
 
-4. **Run main inference.** Confirm access/quota, start with `--max-calls`, then resume the exact plan using explicit `--live` and existing 30-second pacing. Responses save incrementally; completed tasks are skipped. Preserve failures; use `--retry-errors` only after fixing the cause. Never resample valid answers. Changed code, evidence, models or settings require a new run directory.
+The private transfer archive is `/Users/bilalali/Documents/Codex/2026-11-24/loo/outputs/research-handoff-two-models-2026-12-15.zip`. Its inventory/checksums are in `research/handoff-transfer-two-models-2026-12-15.json`. It contains labels, evidence, H3 assets and frozen pilot/main runs including raw responses. It excludes credentials, corpus/index downloads and duplicate analysis views. Transfer separately and securely; do not upload it to GitHub. Older handoff archives predate these completed runs.
 
-5. **Analyze and finish the paper.** Run `python3 -m medqa_eval report --run-dir <run-directory>`, verify all responses against plans and recheck hashes. Report accuracy, correct-to-wrong harm, wrong-to-correct correction, exclusions/nonanswers, uncertainty, paired comparisons, tokens and latency. Implement prespecified tests missing from `report.py`. Produce cohort-flow, accuracy, harm/correction and H3 budget figures. Disclose AI labels, actual human review, missing assets, evidence-availability selection, passage-length differences, model changes and pilot size. Update progress/final reports, README and status; publish code and permitted result metadata while retaining raw text locally.
-
-## Commands and safeguards
+On a new machine, clone with Git line-ending conversion disabled (`git -c core.autocrlf=false clone ...`), reconstruct pinned sources/index using `python3 scripts/bootstrap.py`, back up existing annotations, then extract the private archive at the repository root. Restore labels after bootstrap and verify the inventory hashes. Keep the full Git history for freeze verification. Verification without API calls:
 
 ```bash
 python3 -m unittest discover -s tests
-python3 scripts/audit_evaluation_cohort.py --data-dir data \
-  --output research/evaluation-screening/draft-v2 \
-  --local-html work/evaluation-cohort-review-v2/index.html
-python3 -m medqa_eval import-review --split evaluation
+python3 scripts/cerebras_evaluation.py run
+python3 scripts/qwen_evaluation.py run
 ```
 
-The audit requires fresh output paths. Back up edited labels before importing; import rebuilds evidence from current approvals. The stock 200-question curated run fails on missing bundles; prepare the adopted subset instead. Passing metadata checks does not certify clinical accuracy, and the three key concerns have not been independently adjudicated. The 142-question set is selected for evidence availability, so disclose its coverage limits. Exact stem disjointness does not rule out near-duplicates.
+No API keys are required to read results or perform offline verification. Any newly authorized inference uses `CEREBRAS_API_KEY` in local `.env`; never share keys in Git or chat. The original Gemini/Groq pilot remains a separate historical experiment.
 
-**Never select/relabel evidence or questions based on model performance.** Read `runs/main-evaluation-v1/progress.json` and current Git state for live progress; the original draft files retain their historical proposed status, while `research/main-evaluation/v1/` is the adopted freeze.
+## Roadmap to completion
+
+1. **Review the final results and methods.** Check paired counts, exclusions, fixed-letter baselines and limitations in `comparison.json` and the readable report. Retain the three prespecified test families and their null findings. The 142- and 185-question denominators must remain separate.
+2. **Write the final paper/report.** Use the exported figures, frozen protocols and result tables. Discuss mixed H1 directions, observed verified-evidence errors without attributing a clinical mechanism, and lack of confirmed primary H3 benefit. Include uncertainty and avoid selecting an exploratory filter as primary. Explain the model/provider changes and Qwen selection after GPT-OSS results were visible.
+3. **Address limitations and review feedback.** Disclose AI labels, missing assets, evidence-availability selection, unresolved prior key concerns, one stochastic sample per condition, unequal native reasoning computation, and separately sampled zero-passage H3 prompts. Exact stem disjointness does not exclude semantic near-duplicates. Additional expert adjudication or repeated inference would be a new study version, not a revision of this frozen analysis.
+4. **Finalize delivery.** Review citations and provenance, proofread figures and the report, commit the final write-up and provide the private archive to authorized collaborators. No further inference is required for the current frozen comparison.
+
+Report regeneration scripts protect existing outputs; use fresh destinations and preserve exports. See `scripts/report_*_evaluation.py`, `scripts/compare_models.py`, `scripts/write_comparison_report.py`, and `scripts/make_study_figures.py`. Recreating per-model reports can require fresh local analysis directories; existing committed reports are ready to use.

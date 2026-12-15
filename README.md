@@ -6,6 +6,8 @@ The current study compares **GPT-OSS 120B** (`gpt-oss-120b`) with **Qwen 3.8 27B
 
 The generic CLI retains its historical Gemini Flash-Lite/Groq defaults so frozen earlier experiments remain verifiable. The versioned scripts below implement the current study. Earlier pilot results and the November progress report are historical snapshots; do not pool them into the current two-model evaluation.
 
+Both evaluations are complete: **2,702/2,702 valid responses**. Read the [final comparison and three figures](reports/two-model-comparison-v3/README.md), [GPT-OSS results](reports/cerebras-evaluation-v2/README.md), [Qwen results](reports/qwen-evaluation-v3/README.md), and [current handoff](HANDOFF.md). None of the 14 prespecified tests rejected after Holm correction; this does not establish equivalence.
+
 ## What is included
 
 - Python evaluation pipeline, REST API adapters, standardized prompts, strict parsing, resumable logs, and paired harm/correction metrics.
@@ -64,7 +66,8 @@ specialized-retrieval/
 |-- reports/
 |   |-- progress-2026-11-24/     # Historical progress report and graphs
 |   |-- cerebras-evaluation-v2/  # Completed GPT-OSS main results
-|   `-- two-model-comparison-v3/ # Final paired-model analysis and figures after completion
+|   |-- qwen-evaluation-v3/      # Completed Qwen main results
+|   `-- two-model-comparison-v3/ # Final paired-model analysis and figures
 |-- .github/workflows/tests.yml  # Automated offline checks
 |-- .env.example                # Blank API-key configuration template
 |-- .gitignore                  # Excludes credentials and generated research data

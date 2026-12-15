@@ -1,0 +1,127 @@
+{
+  "plan_id": "a3f99ae1e0c13341a07038dbc2de1055395d3d7c8dfafe6b7f28665800985192",
+  "split": "filter-100",
+  "models": {
+    "cerebras": "qwen-3.8-27b"
+  },
+  "settings": {
+    "temperature": 1.0,
+    "reasoning_effort": "low",
+    "reasoning_format": "parsed",
+    "max_output_tokens": 4096
+  },
+  "accuracy": [
+    {
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "condition": "baseline",
+      "planned": 185,
+      "attempted": 185,
+      "valid": 185,
+      "missing": 0,
+      "statuses": {
+        "ok": 185
+      },
+      "correct": 171,
+      "valid_accuracy": 0.9243243243243243,
+      "valid_accuracy_ci95": [
+        0.8769960624147529,
+        0.9543891693053242
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.9243243243243243
+    },
+    {
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "condition": "standard_rag",
+      "planned": 185,
+      "attempted": 185,
+      "valid": 185,
+      "missing": 0,
+      "statuses": {
+        "ok": 185
+      },
+      "correct": 175,
+      "valid_accuracy": 0.9459459459459459,
+      "valid_accuracy_ci95": [
+        0.9033716179587122,
+        0.9703771924477383
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.9459459459459459
+    },
+    {
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "condition": "filtered_rag",
+      "planned": 185,
+      "attempted": 185,
+      "valid": 185,
+      "missing": 0,
+      "statuses": {
+        "ok": 185
+      },
+      "correct": 170,
+      "valid_accuracy": 0.918918918918919,
+      "valid_accuracy_ci95": [
+        0.8705442076987493,
+        0.9502501293497345
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.918918918918919
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "provider": "cerebras",
+      "condition": "standard_rag",
+      "planned_pairs": 185,
+      "excluded_pairs": 0,
+      "valid_pairs": 185,
+      "initially_correct": 171,
+      "initially_incorrect": 14,
+      "correct_to_incorrect": 1,
+      "incorrect_to_correct": 5,
+      "harm_rate": 0.005847953216374269,
+      "harm_rate_ci95": [
+        0.0010330543138187542,
+        0.03237697818130321
+      ],
+      "correction_rate": 0.35714285714285715,
+      "correction_rate_ci95": [
+        0.16344731753554492,
+        0.6123557689609198
+      ],
+      "accuracy_change": 0.021621621621621623,
+      "accuracy_change_ci95_paired_bootstrap": [
+        -0.005405405405405406,
+        0.04864864864864865
+      ]
+    },
+    {
+      "provider": "cerebras",
+      "condition": "filtered_rag",
+      "planned_pairs": 185,
+      "excluded_pairs": 0,
+      "valid_pairs": 185,
+      "initially_correct": 171,
+      "initially_incorrect": 14,
+      "correct_to_incorrect": 5,
+      "incorrect_to_correct": 4,
+      "harm_rate": 0.029239766081871343,
+      "harm_rate_ci95": [
+        0.012552802350977211,
+        0.06661296825088454
+      ],
+      "correction_rate": 0.2857142857142857,
+      "correction_rate_ci95": [
+        0.11721378644577207,
+        0.5464908432989249
+      ],
+      "accuracy_change": -0.005405405405405406,
+      "accuracy_change_ci95_paired_bootstrap": [
+        -0.03783783783783784,
+        0.02702702702702703
+      ]
+    }
+  ],
+  "policy": "Harm/correction use valid matched pairs only; inspect excluded_pairs and status counts. API errors, refusals, blocks and malformed/truncated answers are never silently scored as clinical errors. Attempted accuracy with nonanswers counted incorrect is also provided. Wilson intervals for proportions; paired question bootstrap (2000 draws, seed 2952) for accuracy change."
+}

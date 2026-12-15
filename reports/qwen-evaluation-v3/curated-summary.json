@@ -1,0 +1,217 @@
+{
+  "plan_id": "3be8385e32b842de016bbfbe567c7813aec34b2b5e3dc3be53f81a83be4c4a3d",
+  "split": "curated",
+  "models": {
+    "cerebras": "qwen-3.8-27b"
+  },
+  "settings": {
+    "temperature": 1.0,
+    "reasoning_effort": "low",
+    "reasoning_format": "parsed",
+    "max_output_tokens": 4096
+  },
+  "accuracy": [
+    {
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "condition": "baseline",
+      "planned": 142,
+      "attempted": 142,
+      "valid": 142,
+      "missing": 0,
+      "statuses": {
+        "ok": 142
+      },
+      "correct": 131,
+      "valid_accuracy": 0.9225352112676056,
+      "valid_accuracy_ci95": [
+        0.8666147319101909,
+        0.9561965658534655
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.9225352112676056
+    },
+    {
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "condition": "standard_rag",
+      "planned": 142,
+      "attempted": 142,
+      "valid": 142,
+      "missing": 0,
+      "statuses": {
+        "ok": 142
+      },
+      "correct": 133,
+      "valid_accuracy": 0.9366197183098591,
+      "valid_accuracy_ci95": [
+        0.8839380129549982,
+        0.9663003280674466
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.9366197183098591
+    },
+    {
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "condition": "verified",
+      "planned": 142,
+      "attempted": 142,
+      "valid": 142,
+      "missing": 0,
+      "statuses": {
+        "ok": 142
+      },
+      "correct": 138,
+      "valid_accuracy": 0.971830985915493,
+      "valid_accuracy_ci95": [
+        0.9298136909719429,
+        0.9889922581974734
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.971830985915493
+    },
+    {
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "condition": "irrelevant",
+      "planned": 142,
+      "attempted": 142,
+      "valid": 142,
+      "missing": 0,
+      "statuses": {
+        "ok": 142
+      },
+      "correct": 132,
+      "valid_accuracy": 0.9295774647887324,
+      "valid_accuracy_ci95": [
+        0.8752237193175628,
+        0.9613011000754877
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.9295774647887324
+    },
+    {
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "condition": "conflicting",
+      "planned": 142,
+      "attempted": 142,
+      "valid": 142,
+      "missing": 0,
+      "statuses": {
+        "ok": 142
+      },
+      "correct": 128,
+      "valid_accuracy": 0.9014084507042254,
+      "valid_accuracy_ci95": [
+        0.8413110712425345,
+        0.940359661632939
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.9014084507042254
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "provider": "cerebras",
+      "condition": "standard_rag",
+      "planned_pairs": 142,
+      "excluded_pairs": 0,
+      "valid_pairs": 142,
+      "initially_correct": 131,
+      "initially_incorrect": 11,
+      "correct_to_incorrect": 1,
+      "incorrect_to_correct": 3,
+      "harm_rate": 0.007633587786259542,
+      "harm_rate_ci95": [
+        0.0013487890456915543,
+        0.04197215150021
+      ],
+      "correction_rate": 0.2727272727272727,
+      "correction_rate_ci95": [
+        0.09746059290025155,
+        0.5656453011761217
+      ],
+      "accuracy_change": 0.014084507042253521,
+      "accuracy_change_ci95_paired_bootstrap": [
+        -0.014084507042253521,
+        0.04225352112676056
+      ]
+    },
+    {
+      "provider": "cerebras",
+      "condition": "verified",
+      "planned_pairs": 142,
+      "excluded_pairs": 0,
+      "valid_pairs": 142,
+      "initially_correct": 131,
+      "initially_incorrect": 11,
+      "correct_to_incorrect": 0,
+      "incorrect_to_correct": 7,
+      "harm_rate": 0.0,
+      "harm_rate_ci95": [
+        0,
+        0.028488707065993046
+      ],
+      "correction_rate": 0.6363636363636364,
+      "correction_rate_ci95": [
+        0.3538011745078556,
+        0.8483352890463207
+      ],
+      "accuracy_change": 0.04929577464788732,
+      "accuracy_change_ci95_paired_bootstrap": [
+        0.02112676056338028,
+        0.08450704225352113
+      ]
+    },
+    {
+      "provider": "cerebras",
+      "condition": "irrelevant",
+      "planned_pairs": 142,
+      "excluded_pairs": 0,
+      "valid_pairs": 142,
+      "initially_correct": 131,
+      "initially_incorrect": 11,
+      "correct_to_incorrect": 2,
+      "incorrect_to_correct": 3,
+      "harm_rate": 0.015267175572519083,
+      "harm_rate_ci95": [
+        0.004196844256021896,
+        0.053956329769788154
+      ],
+      "correction_rate": 0.2727272727272727,
+      "correction_rate_ci95": [
+        0.09746059290025155,
+        0.5656453011761217
+      ],
+      "accuracy_change": 0.007042253521126761,
+      "accuracy_change_ci95_paired_bootstrap": [
+        -0.02112676056338028,
+        0.035211267605633804
+      ]
+    },
+    {
+      "provider": "cerebras",
+      "condition": "conflicting",
+      "planned_pairs": 142,
+      "excluded_pairs": 0,
+      "valid_pairs": 142,
+      "initially_correct": 131,
+      "initially_incorrect": 11,
+      "correct_to_incorrect": 7,
+      "incorrect_to_correct": 4,
+      "harm_rate": 0.05343511450381679,
+      "harm_rate_ci95": [
+        0.026122137223314773,
+        0.10619220420203779
+      ],
+      "correction_rate": 0.36363636363636365,
+      "correction_rate_ci95": [
+        0.1516647109536795,
+        0.6461988254921446
+      ],
+      "accuracy_change": -0.02112676056338028,
+      "accuracy_change_ci95_paired_bootstrap": [
+        -0.06338028169014084,
+        0.02112676056338028
+      ]
+    }
+  ],
+  "policy": "Harm/correction use valid matched pairs only; inspect excluded_pairs and status counts. API errors, refusals, blocks and malformed/truncated answers are never silently scored as clinical errors. Attempted accuracy with nonanswers counted incorrect is also provided. Wilson intervals for proportions; paired question bootstrap (2000 draws, seed 2952) for accuracy change."
+}

@@ -83,7 +83,9 @@ def generate(comparison, output):
     ax.set_yticks(range(3), ['25 labels (exploratory)', '50 labels (exploratory)', '100 labels (primary)']); ax.invert_yaxis()
     ax.set_xlabel('Accuracy change vs standard retrieval (percentage points)')
     ax.set_title('H3 effects on 185 paired questions: 95% paired-bootstrap intervals')
-    ax.legend(frameon=False, loc='best'); ax.grid(axis='x', alpha=.18)
+    handles, legend_labels = ax.get_legend_handles_labels()
+    fig.legend(handles, legend_labels, loc='outside lower center', frameon=False, ncols=2)
+    ax.grid(axis='x', alpha=.18)
     for suffix in ('png', 'svg'): fig.savefig(output / ('h3-effect-intervals.' + suffix), dpi=220)
     plt.close(fig)
     write_json(output / 'figure-provenance.json', {'comparison_sha256': file_hash(comparison),

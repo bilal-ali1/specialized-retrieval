@@ -5,3 +5,5 @@ research/pilot-evidence/v1/pilot-annotations-final.csv -text
 reports/final-pilot-2026-12-15/predictions.csv -text
 research/main-evaluation/v1/*.csv -text
 reports/cerebras-evaluation-v2/predictions.csv -text
+reports/qwen-evaluation-v3/predictions.csv -text
+reports/two-model-comparison-v3/comparison-tests.csv -text

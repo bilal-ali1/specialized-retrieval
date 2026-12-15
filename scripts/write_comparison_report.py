@@ -89,7 +89,7 @@ def generate(output):
     lines += ['', 'Tests are two-sided exact McNemar with Holm correction within each stated family. '
               'The between-model tests compare unconditional harm-event indicators on the same 142 questions; '
               'they are not tests of conditional rates with different baseline-correct denominators. '
-              'A failure to reject does not demonstrate equivalence or absence of harm. Full discordant counts, p-values, intervals and excluded-pair counts are in the machine-readable files.', '',
+              'A failure to reject does not demonstrate equivalence or absence of harm. Confidence intervals are pointwise, not simultaneous/multiplicity-adjusted; inferential decisions use the stated Holm-corrected p-values. Full discordant counts, p-values, intervals and excluded-pair counts are in the machine-readable files.', '',
               '## Figures', '',
               '![Accuracy comparison with Wilson 95% intervals](figures/accuracy-comparison.png)', '',
               '![Paired harmful and corrective answer changes](figures/harm-correction-events.png)', '',

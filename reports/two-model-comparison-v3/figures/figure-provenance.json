@@ -1,0 +1,14 @@
+{
+  "comparison_sha256": "76f96792b871213e3c77069e2604a2c126c742c7f073b6863c43355ff4fbc033",
+  "plot_script_sha256": "6b5fd7cf3f0d0a4b2631bfd2055c16722688155e6a27a026c7c22303a1bd7eb3",
+  "matplotlib_version": "3.11.2",
+  "intervals": "Wilson 95% for accuracy; paired question bootstrap 2000 draws, seed 2952, for H3 accuracy change",
+  "files_sha256": {
+    "accuracy-comparison.png": "74501d7238a32909d77db5ec6b0865ed3964d61fa2b7387c1b6cd57180d1271a",
+    "accuracy-comparison.svg": "cf6c2ed38a62672fcabad4ba1a83a5a95dccd6222c3196dc27309cc60c06de52",
+    "harm-correction-events.png": "ada4e6aaead3040ff5822266459fcd3289563fafeaba8ac64cf39282d600a1d4",
+    "harm-correction-events.svg": "fca67b91b9bec835f6bfd31b84d66792c91d6c1f544cc208c3e869a7a1f965a7",
+    "h3-effect-intervals.png": "e46d64c3d9a059b62dc09a14384006a2fedf6c0f523b5c2d01ea896c3da0abec",
+    "h3-effect-intervals.svg": "b5ded50043334722aa3af632fed35c6b70b49a3a97a3d92a7f2aacffaaa41264"
+  }
+}

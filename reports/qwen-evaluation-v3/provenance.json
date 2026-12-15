@@ -1,0 +1,25 @@
+{
+  "freeze_git_commit": "6fa25bb591932102684b75c5a5cbef1d571703ec",
+  "freeze_sha256": "84dd1286abb674681836647a157f58bd71f7d28627f91c04a64853e5e9c7fdc6",
+  "plan_id": "15e3d91997e53566521f34dac9749dba9a347a2ed11aca0ea7626ba200689b02",
+  "plan_sha256": "d3f1ba3a0a00de9b0b99222f2e5bc33405c03d9010ffbc34ad984c719d793f62",
+  "responses_sha256": "3407f8c5f91252751e3dcaa6368509d7eb49bf7ffc471684c34aac54d2beb5aa",
+  "saved_attempts": 1351,
+  "unique_tasks": 1351,
+  "valid_tasks": 1351,
+  "completed_at_utc": "2026-12-15T20:32:18.804764+00:00",
+  "all_responses_reparsed_and_matched_to_plan": true,
+  "parent_inputs_and_freeze_verified": true,
+  "analysis_scope": "Per-model descriptive results; see joint report for prespecified paired-model tests",
+  "result_files_sha256": {
+    "automatic-summary.json": "4ea2391437990ea160176c7fd582a6d1e819afd25676999bb7b94d0628e5d61b",
+    "curated-summary.json": "0e407e530605ed73b263384963802d6cfbb5ba17292cfe8b6e447f098fc2737f",
+    "filter-100-summary.json": "ddec8a66f3301c0027bde1c8f2ada9fb5f9b758a938d417d93978ab65b139b17",
+    "filter-25-summary.json": "b021bc34ac58b2011cd642b13a3661723e380aa563d31fb41d5d1e88c868f8cc",
+    "filter-50-summary.json": "5be701eb0a4421145f4386eb69d765b69f366c76a9cc15f5615763223f6ee5d9",
+    "h3-versus-standard.json": "56d3e9cd63e47706b2ee0f9cc60d5423c43755730c923c66d381169fdfa95639",
+    "predictions.csv": "50ad50366bbc2003b60658a791af807402c7dbf3fde168d6f005a0acdc572b6d",
+    "usage.json": "acd9a36d59450f7ea6055927955db75fd614139a85e68d8e6fc1e3a060223178",
+    "README.md": "61797cfb7fbafcc3bd4029f2e0e8414b1cfd3eee2de7bf58067d8e9901428be3"
+  }
+}
