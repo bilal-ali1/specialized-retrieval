@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "configuration": "main evaluation prepared",
+  "configuration": "main evaluation technical batch completed",
   "default_providers": [
     "gemini",
     "groq"
@@ -15,7 +15,7 @@
   "offline_tests_passed": 40,
   "live_valid_predictions": 90,
   "live_access_status": "Both providers completed all 90 final-pilot requests with valid parsed answers; account billing tier not audited.",
-  "next_command": "python3 scripts/run_frozen_main.py --live --max-calls 8",
+  "next_command": "python3 scripts/run_frozen_main.py --live --max-calls 20",
   "historical_snapshot": {
     "date": "2026-11-24",
     "data_ready": true,
@@ -36,10 +36,11 @@
   "final_pilot_questions": 9,
   "final_pilot_manifest": "research/pilot-evidence/v1/pilot-annotations-final.csv",
   "final_pilot_manifest_commit": "b3e9216d79780b810dfd17d1a094b27756e4599a",
-  "main_evaluation_status": "Cohort policy approved in chat. Frozen protocol and plans prepared: 142 curated / 185 broader questions, 2702 unique requests; no main inference yet.",
+  "main_evaluation_status": "Frozen at 3fb3235. First 16/2702 tasks valid; 2686 unattempted. No process currently running. Accuracy not summarized from partial run.",
   "evaluation_screening_draft": "research/evaluation-screening/draft-v1/README.md",
   "handoff": "HANDOFF.md",
   "private_transfer_inventory": "research/handoff-transfer-2026-12-15.json",
   "main_evaluation_freeze": "research/main-evaluation/v1/freeze.json",
-  "main_evaluation_protocol": "docs/main-evaluation-v1.md"
+  "main_evaluation_protocol": "docs/main-evaluation-v1.md",
+  "main_evaluation_progress": "reports/main-evaluation-v1/progress.json"
 }

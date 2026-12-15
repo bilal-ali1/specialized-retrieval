@@ -146,6 +146,7 @@ python3 -m medqa_eval run --split evaluation --conditions baseline standard_rag 
 
 ## Reports and provenance
 
+- [Main evaluation progress and resume instructions](reports/main-evaluation-v1/README.md)
 - [Main evaluation freeze and execution instructions](research/main-evaluation/v1/README.md)
 - [Current handoff, data access and roadmap](HANDOFF.md)
 - [Proposed main evaluation screening and cohorts](research/evaluation-screening/draft-v1/README.md)

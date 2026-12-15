@@ -9,6 +9,8 @@ Run `git status --short --branch` before editing. The pilot-results snapshot is 
 
 **Current task:** the user approved the screening documents on December 15, 2026. The 142/185 cohorts, protocol and 2,702-request union are prepared in `research/main-evaluation/v1/` and `runs/main-evaluation-v1/`. Use `scripts/run_frozen_main.py` to verify/execute/resume the committed plan. Final cohort-aware analysis remains to implement; see `docs/main-evaluation-v1.md`. The roadmap below records the original sequence; screening adoption and input preparation are now complete.
 
+Main freeze commit: `3fb3235`. The initial technical batch completed 16 valid tasks, covering one question across both providers and all conditions/budgets; 2,686 remain. No process is currently running at this snapshot. Resume with `python3 scripts/run_frozen_main.py --live --max-calls 20`; see `reports/main-evaluation-v1/`. The older private transfer archive predates the main run: also transfer `runs/main-evaluation-v1/` to preserve these new inputs, snapshots and raw responses. Latest suite: 40 tests passing.
+
 ## Completed and frozen
 
 - Pinned datasets, BM25 retrieval, API adapters, curated-evidence review, H3 filtering and reports are implemented. Latest local suite: **37 passing tests**.

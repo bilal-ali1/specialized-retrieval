@@ -1,0 +1,41 @@
+{
+  "plan_id": "6f8ce5bed058f54f0c3f1d96c20475e9cef64e132ef96efa413fac84fc9528b2",
+  "freeze_git_commit": "3fb32352838ffe94ecd6e59c9954fc6ec9612a2a",
+  "checked_at_utc": "2026-12-15T16:46:45.308593+00:00",
+  "saved_attempts": 16,
+  "completed_unique_tasks": 16,
+  "valid_tasks": 16,
+  "remaining_unattempted": 2686,
+  "views": {
+    "curated": {
+      "planned": 1420,
+      "attempted": 10
+    },
+    "automatic": {
+      "planned": 740,
+      "attempted": 4
+    },
+    "filter-25": {
+      "planned": 370,
+      "attempted": 2
+    },
+    "filter-50": {
+      "planned": 370,
+      "attempted": 2
+    },
+    "filter-100": {
+      "planned": 370,
+      "attempted": 2
+    }
+  },
+  "responses_sha256": "03f9bfefffdc74d22209a8142236c9290621d9d0bcea2db16ea15f2e8222020a",
+  "returned_models": {
+    "gemini": [
+      "gemini-3.5-flash-lite"
+    ],
+    "groq": [
+      "openai/gpt-oss-120b"
+    ]
+  },
+  "accuracy_intentionally_not_summarized_from_partial_run": true
+}
