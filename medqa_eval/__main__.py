@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 
 from . import data, evidence, report, retrieval, runner
+from . import filter as evidence_filter
 
 
 def main():
@@ -37,6 +38,11 @@ def main():
     p.add_argument('--openai-model', default=runner.MODELS['openai'])
     p.add_argument('--gemini-model', default=runner.MODELS['gemini'])
     p.add_argument('--groq-model', default=runner.MODELS['groq'])
+    p.add_argument('--filter-model', help='Trained H3 filter JSON; required for filtered_rag')
+    p = sub.add_parser('train-filter', help='Train H3 evidence filters at label budgets and score held-out pairs')
+    p.add_argument('--labels', default='data/reviews/h3_pairs.csv')
+    p.add_argument('--budgets', nargs='+', type=int, default=[25, 50, 100])
+    p.add_argument('--out', default=None, help='Output directory (default: <data-dir>/filter)')
     p = sub.add_parser('report')
     p.add_argument('--run-dir', required=True)
     p = sub.add_parser('check-keys', help='Report credential presence only, never key values')
@@ -63,8 +69,11 @@ def main():
                         'groq_reasoning': args.groq_reasoning,
                         'max_output_tokens': args.max_output_tokens}
             models = {'openai': args.openai_model, 'gemini': args.gemini_model, 'groq': args.groq_model}
-            plan = runner.make_plan(root, args.split, args.conditions, args.providers, args.limit, settings, models)
+            plan = runner.make_plan(root, args.split, args.conditions, args.providers, args.limit, settings, models,
+                                    args.filter_model)
             result = runner.run(plan, args.out, args.live, args.max_calls, args.retry_errors, pause=args.pause)
+        elif args.command == 'train-filter':
+            result = evidence_filter.train(root, args.labels, args.budgets, args.out)
         elif args.command == 'report':
             result = report.report(args.run_dir)
         else:

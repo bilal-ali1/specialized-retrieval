@@ -133,6 +133,17 @@ python3 -m medqa_eval run --split pilot --conditions baseline standard_rag verif
 
 The dry run rejects missing curated bundles. Evidence selection must remain independent of model outcomes. Tune only on the pilot reserve; keep the 200 evaluation questions out of prompt tuning and filter training.
 
+## Low-label evidence filter (H3)
+
+Label development-set question–passage pairs in `data/reviews/h3_pairs.csv` (columns: `set` = train/test, `question_id`, `rank`, `passage_id`, `label` = 1 useful / 0 not, `reviewer`, `rationale`). Train and test pairs must come from different development questions. Then:
+
+```bash
+python3 -m medqa_eval train-filter --budgets 25 50 100
+python3 -m medqa_eval run --split evaluation --conditions baseline standard_rag filtered_rag --filter-model data/filter/model-100.json --output runs/filtered-100
+```
+
+`train-filter` fits a class-balanced logistic regression (standard library only) on nested, label-stratified 25/50/100-pair subsets and scores the held-out test pairs in `data/filter/summary.json`. Features use lexical/IDF overlap with the stem and options, TF-IDF cosine, BM25 rank and score, passage length and a case-vignette flag; they never use the gold answer, and IDF comes from development passages only. `filtered_rag` keeps 0–3 of the same frozen top-3 passages; when none pass, the prompt is identical to baseline. The plan records the filter model ID and per-passage probabilities.
+
 ## Reports and provenance
 
 - [Free-model pilot results and usage](reports/free-pilot-2026-12-14/README.md)
