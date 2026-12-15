@@ -2,12 +2,14 @@
 
 A reproducible MedQA experiment comparing model predictions under baseline, standard BM25 retrieval, verified supporting evidence, irrelevant evidence, and conflicting or clinically inapplicable evidence.
 
-The default pilot compares **Gemini 3.5 Flash-Lite** (`gemini-3.5-flash-lite`) with **GPT-OSS 120B through Groq** (`openai/gpt-oss-120b`). These models offer free-tier access subject to account eligibility and quotas; selecting them does not enforce a billing tier or guarantee zero cost on a paid account. GPT-5.2 and Gemini 3.1 Pro remain available as explicit overrides for the original comparison. The two-question baseline/RAG pilot completed with eight valid responses; see [the pilot results](reports/free-pilot-2026-12-14/README.md). This validates operation, not general performance. The existing progress reports retain their November 24, 2026 snapshot; the pilot configuration was updated on December 14, 2026.
+The current study compares **GPT-OSS 120B** (`gpt-oss-120b`) with **Qwen 3.8 27B** (`qwen-3.8-27b`), both through Cerebras paid shared inference. Adopted populations are 142 questions for curated evidence and 185 for automatic retrieval/H3. Each model has 1,351 unique tasks after reusing identical baseline/standard slots across views. See [the Qwen amendment](docs/qwen-second-model-v3.md) for model-selection timing and comparability limits.
+
+The generic CLI retains its historical Gemini Flash-Lite/Groq defaults so frozen earlier experiments remain verifiable. The versioned scripts below implement the current study. Earlier pilot results and the November progress report are historical snapshots; do not pool them into the current two-model evaluation.
 
 ## What is included
 
 - Python evaluation pipeline, REST API adapters, standardized prompts, strict parsing, resumable logs, and paired harm/correction metrics.
-- Twenty-eight offline tests, including mocked responses from all three providers, free-model defaults, quota/resume behavior, and review-packet/source-integrity checks.
+- Fifty-four offline tests, including provider adapters, quota/resume guards, source integrity, cohort screening, exact paired tests and multiplicity correction.
 - Pinned download sources and reproducible sampling: 200 evaluation questions, 490 development questions, and 10 separate pilot questions.
 - BM25 index builder for 125,847 passages from 18 MedRAG textbooks.
 - Human evidence-review workflow and definitions.
@@ -24,17 +26,34 @@ specialized-retrieval/
 |   |-- data.py                  # Pinned downloads and reproducible question splits
 |   |-- retrieval.py             # BM25 index construction and top-three retrieval
 |   |-- evidence.py              # Candidate worksheets and approved evidence import
+|   |-- filter.py                # Frozen low-label H3 logistic filters
 |   |-- providers.py             # Gemini/Groq/OpenAI requests, prompts, and parsing
 |   |-- runner.py                # Evaluation plans, execution, and resumable logs
 |   |-- report.py                # Accuracy, paired harm/correction rates, and intervals
 |   `-- common.py                # JSON, hashing, and file utilities
+|-- extensions/
+|   |-- cerebras.py              # Frozen GPT-OSS transport
+|   |-- qwen.py                  # Qwen transport with parsed reasoning
+|   `-- frozen_execution.py      # Verified, paced, resumable extension execution
 |-- tests/
-|   `-- test_pipeline.py         # Offline pipeline checks with mocked API responses
+|   `-- test_*.py                # Offline pipeline, provider, freeze and statistics checks
 |-- scripts/
 |   |-- bootstrap.py             # Reconstruct local data, index, and review worksheets
 |   |-- build_progress_report.py # Regenerate the historical PDF report
 |   |-- prepare_review_packet.py # Readable HTML/PDF packet and compact annotation CSV
-|   `-- import_review_annotations.py # Validate returned XLSX/CSV and preserve source text
+|   |-- import_review_annotations.py # Validate returned XLSX/CSV and preserve source text
+|   |-- audit_evaluation_cohort.py # Text-only eligibility and evidence availability audit
+|   |-- prepare_main_evaluation.py # Frozen parent cohorts and deduplicated plans
+|   |-- cerebras_evaluation.py   # GPT-OSS v2 preparation, verification and execution
+|   |-- qwen_evaluation.py       # Qwen v3 preparation, verification and execution
+|   |-- report_*_evaluation.py   # Complete-run, cohort-aware model reports
+|   |-- compare_models.py        # Prespecified paired tests and descriptive contrasts
+|   |-- make_study_figures.py    # Standalone PNG/SVG research figures
+|   `-- package_local_handoff.py # Private label/raw-log transfer archive
+|-- research/
+|   |-- pilot-evidence/v1/       # Final pilot CSV and freeze
+|   |-- evaluation-screening/    # Original screening proposal and exclusion audit
+|   `-- main-evaluation/         # Adopted cohorts, model amendments and freeze hashes
 |-- data/
 |   `-- manifests/               # Versioned source revisions, hashes, and frozen question IDs
 |-- docs/
@@ -43,11 +62,14 @@ specialized-retrieval/
 |   |-- porting.md               # Migration scope and local-data storage policy
 |   `-- archive/                 # Historical implementation notes and verification log
 |-- reports/
-|   `-- progress-2026-11-24/     # Progress report, graphs, captions, text, and audit data
+|   |-- progress-2026-11-24/     # Historical progress report and graphs
+|   |-- cerebras-evaluation-v2/  # Completed GPT-OSS main results
+|   `-- two-model-comparison-v3/ # Final paired-model analysis and figures after completion
 |-- .github/workflows/tests.yml  # Automated offline checks
 |-- .env.example                # Blank API-key configuration template
 |-- .gitignore                  # Excludes credentials and generated research data
 |-- .gitattributes              # Text/binary file handling
+|-- requirements-figures.txt     # Optional Matplotlib dependency; not needed for inference
 |-- STATUS.json                 # Current configuration and historical progress snapshot
 `-- README.md                   # Project overview and usage
 ```
@@ -77,6 +99,17 @@ python3 scripts/bootstrap.py
 ```
 
 Bootstrap downloads roughly 212 MB of textbook source files plus MedQA and creates the local index. Allow additional disk space for the index and generated worksheets. It makes no model API calls and requires no API keys. It checks reconstructed question IDs against the committed manifest and leaves existing split and review files in place. For a fresh rebuild, use a new checkout rather than removing reviewed work.
+
+For the current study, restore the private frozen run/label archive as described in [HANDOFF.md](HANDOFF.md), then configure `CEREBRAS_API_KEY` in local `.env`. Do not regenerate frozen inputs or send new requests just to reproduce the analysis. Verification-only commands:
+
+```bash
+python3 scripts/cerebras_evaluation.py run
+python3 scripts/qwen_evaluation.py run
+```
+
+Each script requires an explicit `--live` for inference and skips completed tasks. Cohort/plan/code hashes are checked before execution. Optional figures require `pip install -r requirements-figures.txt` in a separate report environment. Full raw responses, including Qwen's parsed reasoning, remain local.
+
+### Historical generic pilot setup
 
 If `.env` does not exist yet, copy `.env.example` to `.env`. Fill `GEMINI_API_KEY` and `GROQ_API_KEY` locally; `OPENAI_API_KEY` is optional and is not used by the default pilot:
 
@@ -108,7 +141,7 @@ A logical task may retry transient HTTP failures up to three times. Numeric `Ret
 
 Resume with identical settings and the same output directory; use a new directory after changing code, prompts, models, splits, or evidence. Do not reuse old paid-model run directories for the new pair. Requested model IDs, returned model versions when supplied, usage, settings and response statuses are recorded. Reports identify both provider and model.
 
-The main baseline/RAG evaluation plans 800 responses. The five-condition matrix plans 2,000 responses. Do not infer clinical performance from successful offline tests or retrieval coverage.
+For the original unscreened 200-question split, these generic commands plan 800 baseline/RAG or 2,000 five-condition responses. The adopted current study uses the 142/185 subsets and versioned plans instead. Do not infer clinical performance from successful offline tests or retrieval coverage.
 
 ### Optional original model comparison
 
