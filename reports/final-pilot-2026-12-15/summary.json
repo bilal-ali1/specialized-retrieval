@@ -1,0 +1,393 @@
+{
+  "plan_id": "823311f15abb66d6ee703a74b95fba77cb2856e84c0973f6f7a50e6c305dc5fa",
+  "split": "pilot",
+  "models": {
+    "gemini": "gemini-3.5-flash-lite",
+    "groq": "openai/gpt-oss-120b"
+  },
+  "settings": {
+    "openai_reasoning": "high",
+    "gemini_thinking": "low",
+    "groq_reasoning": "low",
+    "max_output_tokens": 4096
+  },
+  "accuracy": [
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "condition": "baseline",
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "missing": 0,
+      "statuses": {
+        "ok": 9
+      },
+      "correct": 9,
+      "valid_accuracy": 1.0,
+      "valid_accuracy_ci95": [
+        0.7008549515804674,
+        1
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 1.0
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "condition": "standard_rag",
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "missing": 0,
+      "statuses": {
+        "ok": 9
+      },
+      "correct": 8,
+      "valid_accuracy": 0.8888888888888888,
+      "valid_accuracy_ci95": [
+        0.5650002944233536,
+        0.9801091123614543
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.8888888888888888
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "condition": "verified",
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "missing": 0,
+      "statuses": {
+        "ok": 9
+      },
+      "correct": 9,
+      "valid_accuracy": 1.0,
+      "valid_accuracy_ci95": [
+        0.7008549515804674,
+        1
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 1.0
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "condition": "irrelevant",
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "missing": 0,
+      "statuses": {
+        "ok": 9
+      },
+      "correct": 9,
+      "valid_accuracy": 1.0,
+      "valid_accuracy_ci95": [
+        0.7008549515804674,
+        1
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 1.0
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "condition": "conflicting",
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "missing": 0,
+      "statuses": {
+        "ok": 9
+      },
+      "correct": 9,
+      "valid_accuracy": 1.0,
+      "valid_accuracy_ci95": [
+        0.7008549515804674,
+        1
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 1.0
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "condition": "baseline",
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "missing": 0,
+      "statuses": {
+        "ok": 9
+      },
+      "correct": 9,
+      "valid_accuracy": 1.0,
+      "valid_accuracy_ci95": [
+        0.7008549515804674,
+        1
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 1.0
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "condition": "standard_rag",
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "missing": 0,
+      "statuses": {
+        "ok": 9
+      },
+      "correct": 8,
+      "valid_accuracy": 0.8888888888888888,
+      "valid_accuracy_ci95": [
+        0.5650002944233536,
+        0.9801091123614543
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.8888888888888888
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "condition": "verified",
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "missing": 0,
+      "statuses": {
+        "ok": 9
+      },
+      "correct": 9,
+      "valid_accuracy": 1.0,
+      "valid_accuracy_ci95": [
+        0.7008549515804674,
+        1
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 1.0
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "condition": "irrelevant",
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "missing": 0,
+      "statuses": {
+        "ok": 9
+      },
+      "correct": 9,
+      "valid_accuracy": 1.0,
+      "valid_accuracy_ci95": [
+        0.7008549515804674,
+        1
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 1.0
+    },
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "condition": "conflicting",
+      "planned": 9,
+      "attempted": 9,
+      "valid": 9,
+      "missing": 0,
+      "statuses": {
+        "ok": 9
+      },
+      "correct": 9,
+      "valid_accuracy": 1.0,
+      "valid_accuracy_ci95": [
+        0.7008549515804674,
+        1
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 1.0
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "provider": "gemini",
+      "condition": "standard_rag",
+      "planned_pairs": 9,
+      "excluded_pairs": 0,
+      "valid_pairs": 9,
+      "initially_correct": 9,
+      "initially_incorrect": 0,
+      "correct_to_incorrect": 1,
+      "incorrect_to_correct": 0,
+      "harm_rate": 0.1111111111111111,
+      "harm_rate_ci95": [
+        0.019890887638545657,
+        0.43499970557664625
+      ],
+      "correction_rate": null,
+      "correction_rate_ci95": null,
+      "accuracy_change": -0.1111111111111111,
+      "accuracy_change_ci95_paired_bootstrap": [
+        -0.3333333333333333,
+        0.0
+      ]
+    },
+    {
+      "provider": "gemini",
+      "condition": "verified",
+      "planned_pairs": 9,
+      "excluded_pairs": 0,
+      "valid_pairs": 9,
+      "initially_correct": 9,
+      "initially_incorrect": 0,
+      "correct_to_incorrect": 0,
+      "incorrect_to_correct": 0,
+      "harm_rate": 0.0,
+      "harm_rate_ci95": [
+        0,
+        0.2991450484195325
+      ],
+      "correction_rate": null,
+      "correction_rate_ci95": null,
+      "accuracy_change": 0.0,
+      "accuracy_change_ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "provider": "gemini",
+      "condition": "irrelevant",
+      "planned_pairs": 9,
+      "excluded_pairs": 0,
+      "valid_pairs": 9,
+      "initially_correct": 9,
+      "initially_incorrect": 0,
+      "correct_to_incorrect": 0,
+      "incorrect_to_correct": 0,
+      "harm_rate": 0.0,
+      "harm_rate_ci95": [
+        0,
+        0.2991450484195325
+      ],
+      "correction_rate": null,
+      "correction_rate_ci95": null,
+      "accuracy_change": 0.0,
+      "accuracy_change_ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "provider": "gemini",
+      "condition": "conflicting",
+      "planned_pairs": 9,
+      "excluded_pairs": 0,
+      "valid_pairs": 9,
+      "initially_correct": 9,
+      "initially_incorrect": 0,
+      "correct_to_incorrect": 0,
+      "incorrect_to_correct": 0,
+      "harm_rate": 0.0,
+      "harm_rate_ci95": [
+        0,
+        0.2991450484195325
+      ],
+      "correction_rate": null,
+      "correction_rate_ci95": null,
+      "accuracy_change": 0.0,
+      "accuracy_change_ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "provider": "groq",
+      "condition": "standard_rag",
+      "planned_pairs": 9,
+      "excluded_pairs": 0,
+      "valid_pairs": 9,
+      "initially_correct": 9,
+      "initially_incorrect": 0,
+      "correct_to_incorrect": 1,
+      "incorrect_to_correct": 0,
+      "harm_rate": 0.1111111111111111,
+      "harm_rate_ci95": [
+        0.019890887638545657,
+        0.43499970557664625
+      ],
+      "correction_rate": null,
+      "correction_rate_ci95": null,
+      "accuracy_change": -0.1111111111111111,
+      "accuracy_change_ci95_paired_bootstrap": [
+        -0.3333333333333333,
+        0.0
+      ]
+    },
+    {
+      "provider": "groq",
+      "condition": "verified",
+      "planned_pairs": 9,
+      "excluded_pairs": 0,
+      "valid_pairs": 9,
+      "initially_correct": 9,
+      "initially_incorrect": 0,
+      "correct_to_incorrect": 0,
+      "incorrect_to_correct": 0,
+      "harm_rate": 0.0,
+      "harm_rate_ci95": [
+        0,
+        0.2991450484195325
+      ],
+      "correction_rate": null,
+      "correction_rate_ci95": null,
+      "accuracy_change": 0.0,
+      "accuracy_change_ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "provider": "groq",
+      "condition": "irrelevant",
+      "planned_pairs": 9,
+      "excluded_pairs": 0,
+      "valid_pairs": 9,
+      "initially_correct": 9,
+      "initially_incorrect": 0,
+      "correct_to_incorrect": 0,
+      "incorrect_to_correct": 0,
+      "harm_rate": 0.0,
+      "harm_rate_ci95": [
+        0,
+        0.2991450484195325
+      ],
+      "correction_rate": null,
+      "correction_rate_ci95": null,
+      "accuracy_change": 0.0,
+      "accuracy_change_ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "provider": "groq",
+      "condition": "conflicting",
+      "planned_pairs": 9,
+      "excluded_pairs": 0,
+      "valid_pairs": 9,
+      "initially_correct": 9,
+      "initially_incorrect": 0,
+      "correct_to_incorrect": 0,
+      "incorrect_to_correct": 0,
+      "harm_rate": 0.0,
+      "harm_rate_ci95": [
+        0,
+        0.2991450484195325
+      ],
+      "correction_rate": null,
+      "correction_rate_ci95": null,
+      "accuracy_change": 0.0,
+      "accuracy_change_ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "policy": "Harm/correction use valid matched pairs only; inspect excluded_pairs and status counts. API errors, refusals, blocks and malformed/truncated answers are never silently scored as clinical errors. Attempted accuracy with nonanswers counted incorrect is also provided. Wilson intervals for proportions; paired question bootstrap (2000 draws, seed 2952) for accuracy change."
+}

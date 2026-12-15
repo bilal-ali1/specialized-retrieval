@@ -1,0 +1,37 @@
+{
+  "manifest_git_commit": "b3e9216d79780b810dfd17d1a094b27756e4599a",
+  "preparation_git_commit": "b3e9216d79780b810dfd17d1a094b27756e4599a",
+  "manifest_sha256": "b5f17bc2a2c57511a24c9900aa7c1b8e46435d6ca34ff9ac59ce43a18f551729",
+  "freeze_record_sha256": "890a42635f29fb625d8865eda7a100155c88e5ec75b6cfc97eadf477312a1631",
+  "plan_id": "823311f15abb66d6ee703a74b95fba77cb2856e84c0973f6f7a50e6c305dc5fa",
+  "plan_sha256": "504ad8b1233e1ee0111bfb93cabb15d6aec2931ea337b5e6645360fb9cc1a3f0",
+  "source_hash": "6efe8515bc69d933b901d51f803241ae04a31f4637836b15f81612c03b231455",
+  "questions": 9,
+  "bundles": 27,
+  "planned_calls": 90,
+  "models": {
+    "gemini": "gemini-3.5-flash-lite",
+    "groq": "openai/gpt-oss-120b"
+  },
+  "inference_performed": true,
+  "inputs_sha256": {
+    "evidence/pilot.jsonl": "c8e4c1c03e01d6d813a083f6ab5af32fc1178a980168f5a1f7ffce700b538211",
+    "retrieval/pilot.jsonl": "988fb3cc6cf6311d2346f3a2cd70633646f59c757438eea50b16d54418de6b0d",
+    "splits/pilot.jsonl": "49854a74e412d9aee468472004e7530a3f5adbd46d324557afc04122264d92c4"
+  },
+  "completed_at_utc": "2026-12-15T07:34:47.397128+00:00",
+  "run_git_commit": "872894fd78e1131b93fc569f061d54bcfb869858",
+  "responses_sha256": "25c39c4e91076173fef4a2ee6fb31a781e7aa0dd829435732e6b3ce41d793128",
+  "responses": 90,
+  "valid_responses": 90,
+  "unique_tasks": 90,
+  "manifest_inputs_and_plan_unchanged": true,
+  "saved_predictions_reparsed_successfully": true,
+  "result_files_sha256": {
+    "predictions.csv": "0872b8eb4b98bc6dc40c89ecb75fc24a7d05e0643bd6dc78f64a059566a58b46",
+    "report.md": "d1692ce443f0e47552b9270f51e4594d09ab54842586f74fa796b36656bf9604",
+    "summary.json": "98ba6bff43b0f2eb7f2b22332a51b9118c5941d6c904ec91d943716f4976f91d",
+    "usage.json": "8e0aade4a4d81969a3202605c099374a0bc72b9e1c3a5215f7267e06d5ebb52d",
+    "README.md": "b91436205e6b5a171ca0ac20764c2e5810ef4a0087593a38cea9fc8159341848"
+  }
+}

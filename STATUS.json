@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "configuration": "free-model pilot",
+  "date": "2026-12-15",
+  "configuration": "completed frozen-evidence pilot",
   "default_providers": [
     "gemini",
     "groq"
@@ -12,10 +12,10 @@
   "output_token_ceiling": 4096,
   "gemini_thinking": "low",
   "groq_reasoning": "low",
-  "offline_tests_passed": 28,
-  "live_valid_predictions": 8,
-  "live_access_status": "Both free-model endpoints completed the two-question baseline/RAG pilot; account billing tier not audited.",
-  "next_command": "Review and approve pilot evidence bundles before running all five conditions.",
+  "offline_tests_passed": 33,
+  "live_valid_predictions": 90,
+  "live_access_status": "Both providers completed all 90 final-pilot requests with valid parsed answers; account billing tier not audited.",
+  "next_command": "Finalize and freeze the main evaluation population, screening exclusions, evidence provenance and H3 settings before inference.",
   "historical_snapshot": {
     "date": "2026-11-24",
     "data_ready": true,
@@ -30,6 +30,11 @@
     "curated_evidence_status": "Pending human review; no bundles approved",
     "next_command": "python3 -m medqa_eval run --split pilot --limit 2 --output runs/ready-pilot-2 --live --max-calls 8"
   },
-  "latest_pilot_report": "reports/free-pilot-2026-12-14/README.md",
-  "review_materials_status": "Local reading packet and annotation workbook prepared; all 30 decisions remain pending."
+  "latest_pilot_report": "reports/final-pilot-2026-12-15/README.md",
+  "review_materials_status": "Imported AI-selected review packets prepared. User-supplied final manifest has 27 approved bundles for nine questions; review assertions retained, including AI/human-review-pending labels.",
+  "prior_free_model_access_pilot_predictions": 8,
+  "final_pilot_questions": 9,
+  "final_pilot_manifest": "research/pilot-evidence/v1/pilot-annotations-final.csv",
+  "final_pilot_manifest_commit": "b3e9216d79780b810dfd17d1a094b27756e4599a",
+  "main_evaluation_status": "Not run; population, image/key exclusions and final protocol require a documented freeze."
 }

@@ -1,0 +1,31 @@
+{
+  "providers": {
+    "gemini": {
+      "responses": 45,
+      "requested_model": "gemini-3.5-flash-lite",
+      "returned_models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "input_tokens": 31629,
+      "output_tokens_including_reasoning": 3400,
+      "reasoning_tokens": 2950,
+      "total_tokens": 35029,
+      "median_latency_seconds": 1.739,
+      "p95_latency_seconds": 3.955
+    },
+    "groq": {
+      "responses": 45,
+      "requested_model": "openai/gpt-oss-120b",
+      "returned_models": [
+        "openai/gpt-oss-120b"
+      ],
+      "input_tokens": 37546,
+      "output_tokens_including_reasoning": 3066,
+      "reasoning_tokens": 2116,
+      "total_tokens": 40612,
+      "median_latency_seconds": 0.509,
+      "p95_latency_seconds": 0.763
+    }
+  },
+  "note": "Provider-reported tokens. Reasoning is included in output; do not add it again. Actual billing or free-tier balances were not audited."
+}

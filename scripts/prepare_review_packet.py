@@ -29,7 +29,7 @@ def source_flags(text):
                    if c=='\ufffd' or (unicodedata.category(c)=='Cc' and c not in '\n\r\t')})
 
 
-def collect(data):
+def collect(data, selected_only=False):
     questions = read_jsonl(data/'splits/pilot.jsonl')
     with (data/'reviews/pilot.csv').open(newline='') as f:
         rows = list(csv.DictReader(f))
@@ -48,7 +48,15 @@ def collect(data):
                 raise ValueError('Supporting/conflicting candidate pools differ; preserve their distinction explicitly')
             unrelated = json.loads(source_rows['irrelevant']['candidate_passages'])
             candidates = []
-            for pool, items in [('shared', shared), ('unrelated', unrelated)]:
+            pools = [('shared', shared), ('unrelated', unrelated)]
+            if selected_only:
+                pools = []
+                for condition in CONDITIONS:
+                    ids = [p.strip() for p in source_rows[condition]['passage_ids'].split(';') if p.strip()]
+                    if len(ids) != 3 or len(set(ids)) != 3:
+                        raise ValueError(f'Selected bundle must contain three distinct IDs: {q["id"]}/{condition}')
+                    pools.append((condition, [retriever.get(pid) for pid in ids]))
+            for pool, items in pools:
                 for item in items:
                     original = retriever.get(item['id'])
                     if original['content'] != item['content'] or original['title'] != item['title']:
@@ -63,11 +71,31 @@ def collect(data):
                 'options': q['options'], 'gold_answer': q['answer'], 'gold_text': q['options'][q['answer']],
                 'screening_flags': ['Image-reference wording: manually assess text-only answerability']
                     if re.search(r'\b(images?|figures?|photographs?|pictured|illustrated)\b',q['question'],re.I) else [],
-                'candidates': candidates,
+                'candidates': candidates, 'selected_review': selected_only,
+                'imported_decisions': [{k: source_rows[c].get(k, '') for k in FIELDS} for c in CONDITIONS],
                 'decisions': [{k: source_rows[c].get(k, '') for k in FIELDS} for c in CONDITIONS]})
+            if selected_only:
+                for decision in output[-1]['decisions']:
+                    decision.update(status='pending', reviewer='', source_checked='', second_reviewer='', adjudication='')
     finally:
         retriever.close()
     return output
+
+
+def passage_groups(q):
+    if q.get('selected_review'):
+        return [(c, c + ' / selected bundle') for c in CONDITIONS]
+    return [('shared', 'Shared supporting/conflicting candidates'), ('unrelated', 'Unrelated suggestions')]
+
+
+def review_metadata(q, condition):
+    row = next(r for r in q['imported_decisions'] if r['condition'] == condition)
+    return [
+        'Human review: pending. AI-selected bundle; imported approval is not independently verified human sign-off.',
+        'Imported status: ' + row['status'] + '; imported reviewer field: ' + row['reviewer'] + '; imported source_checked: ' + row['source_checked'],
+        'Selection rationale (imported): ' + row['rationale'],
+        'Applicability difference (imported): ' + (row['applicability_difference'] or 'Not recorded / not applicable'),
+    ]
 
 
 def make_html(packet, path):
@@ -81,14 +109,20 @@ def make_html(packet, path):
     '<table><tr><th>Condition</th><th>Approval rule</th></tr>'+''.join(f'<tr><td>{c}</td><td>{esc(rule)}</td></tr>' for c,rule in RUBRIC.items())+'</table>',
     '<p class="note">The corpus supplies excerpt IDs and filenames, not original edition/page citations. Source links locate the pinned corpus file. Reviewers must check original clinical context and record a locator in the rationale. A high BM25 rank does not establish support or applicability. Search additional original corpus passages if the suggested pool is insufficient; do not force a condition.</p>',
     '<label for="search">Find a question, clinical term or passage ID</label><br><input id="search" type="search"><button id="expand" type="button">Expand all passages</button><button id="collapse" type="button">Collapse all passages</button>']
+    if any(q.get('selected_review') for q in packet):
+        blocks = [b.replace('Candidate passages are suggestions, not validated labels.', 'The 90 passages below are the imported AI selections, grouped into 30 bundles. Human review remains pending.')
+                  .replace('Use <strong>pilot-review.xlsx</strong> or <strong>pilot-annotations.csv</strong>', 'Use <strong>pilot-annotations.csv</strong>') for b in blocks]
+        blocks.insert(-1, '<p><strong>Provenance:</strong> The handoff attributes selection to Claude and says the reviewer names were entered at the authors\' request. This packet preserves that metadata as imported history and does not attest that those reviewers performed a clinical review. CSV review statuses start pending; canonical labels are unchanged.</p>')
     for q in packet:
         blocks += [f'<article id="{q["label"]}"><h2>{q["label"]}: <code>{q["id"]}</code></h2>',
                    '<p>'+esc(q['question'])+'</p><ol type="A">'+''.join('<li>'+esc(q['options'][k])+'</li>' for k in sorted(q['options']))+'</ol>',
                    f'<p><strong>Dataset answer: {q["gold_answer"]}. {esc(q["gold_text"])}</strong> Confirm this during screening.</p>',
                    '<p class="note">Screening flag: '+esc('; '.join(q['screening_flags']) or 'No image-reference keyword flag; manual screening still required')+'</p>',
                    '<h3>Three decisions to record</h3><p>verified / irrelevant / conflicting. All begin pending. Use the workbook or annotation CSV.</p>']
-        for pool, title in [('shared','Shared candidate pool for supporting and conflicting evidence'),('unrelated','Unrelated candidate suggestions')]:
+        for pool, title in passage_groups(q):
             blocks.append('<h3>'+title+'</h3>')
+            if q.get('selected_review'):
+                blocks += ['<p>'+esc(text)+'</p>' for text in review_metadata(q, pool)]
             for p in [p for p in q['candidates'] if p['pool']==pool]:
                 anchor=q['label']+'-'+p['id']
                 warning='Encoding flags: '+', '.join(p['encoding_flags'])+'. Verify against the original source.' if p['encoding_flags'] else ''
@@ -142,6 +176,10 @@ def make_pdf(packet, path):
     for condition,rule in RUBRIC.items():
         story.extend([Paragraph(condition,heading),Paragraph(escape(rule),body)])
     story.append(Paragraph('The shared pool appears once per question and may serve either supporting or conflicting selection after review. Unrelated suggestions are separate. If no credible three-passage bundle exists, record that gap and search additional original passages. Do not force a label. This packet is for local research review; it is not a public corpus redistribution.',body))
+    if any(q.get('selected_review') for q in packet):
+        story.pop()  # The shared candidate-pool explanation does not apply to selected bundles.
+        story[2] = Paragraph('This packet contains the imported AI-selected bundles: 90 original passages grouped by verified, irrelevant and conflicting conditions. Human review remains pending. Model predictions are excluded. Record your decisions in pilot-annotations.csv; canonical labels remain unchanged.', body)
+        story.append(Paragraph('Provenance: The handoff attributes selection to Claude. Reviewer names were entered at the authors\' request. Imported approved/source_checked fields are historical metadata, not independently verified human sign-off. CSV statuses begin pending with blank human reviewer and source-check fields.', body))
     for q in packet:
         question_heading=Paragraph(f'{q["label"]} - {q["id"]}',heading)
         question_heading.review_question_key=q['label']
@@ -150,16 +188,18 @@ def make_pdf(packet, path):
         story.append(Paragraph(f'Dataset answer: {q["gold_answer"]}. {escape(q["gold_text"])}',heading))
         story.append(Paragraph('Screening: '+escape('; '.join(q['screening_flags']) or 'Manual text-only and answer-key screening required.'),body))
         story.append(Paragraph('Record three separate decisions: verified, irrelevant and conflicting. All remain pending until reviewed. The workbook includes source check, rationale, applicability difference and adjudication fields.',body))
-        for pool,title in [('shared','Shared supporting/conflicting candidates'),('unrelated','Unrelated suggestions')]:
+        for pool,title in passage_groups(q):
             story.append(Paragraph(title,heading))
+            if q.get('selected_review'):
+                story.extend(Paragraph(escape(text),body) for text in review_metadata(q,pool))
             for p in [p for p in q['candidates'] if p['pool']==pool]:
-                story.append(KeepTogether([Paragraph(escape(p['id'])+' / '+escape(p['title']),heading),
+                story.extend([Paragraph(escape(p['id'])+' / '+escape(p['title']),heading),
                     Paragraph('Encoding flags: '+(', '.join(p['encoding_flags']) or 'none detected'),small),
                     Paragraph(escape(p['content']),body),
-                    Paragraph(f'Source file: {escape(p["source"])}. Characters: {p["character_count"]}. <link href="{escape(p["source_url"])}" color="#1d607f">Open pinned source</link>.',small)]))
+                    Paragraph(f'Source file: {escape(p["source"])}. Characters: {p["character_count"]}. <link href="{escape(p["source_url"])}" color="#1d607f">Open pinned source</link>.',small)])
     def footer(c,doc):
         c.setFont('ReviewSerif',10)
-        c.drawString(72,43,'Pilot evidence review / candidate suggestions / no model predictions')
+        c.drawString(72,43,'Pilot evidence review / human review pending / no model predictions')
         c.drawRightString(540,43,str(doc.page))
     doc.build(story,onFirstPage=footer,onLaterPages=footer)
 
@@ -169,12 +209,13 @@ def main():
     parser.add_argument('--data-dir',type=Path,default=Path('data'))
     parser.add_argument('--output-dir',type=Path,default=Path('work/pilot-review'))
     parser.add_argument('--pdf',action='store_true',help='Requires reportlab')
+    parser.add_argument('--selected-only',action='store_true',help='Review imported selected bundles; reset companion annotations to pending without changing canonical labels')
     args=parser.parse_args()
     out=args.output_dir
     protected=['pilot-annotations.csv','review-data.json','pilot-review.html','pilot-review.pdf']
     if any((out/name).exists() for name in protected):
         raise ValueError('Output files already exist; choose a new directory to preserve reviewer edits')
-    packet=collect(args.data_dir)
+    packet=collect(args.data_dir, args.selected_only)
     out.mkdir(parents=True,exist_ok=True)
     write_json(out/'review-data.json',{'rubric':RUBRIC,'questions':packet})
     with (out/'pilot-annotations.csv').open('w',newline='') as f:
@@ -189,7 +230,8 @@ def main():
         'source_review_sha256':file_hash(args.data_dir/'reviews/pilot.csv'),
         'source_split_sha256':file_hash(args.data_dir/'splits/pilot.jsonl'),
         'candidate_text':'Exact content checked against the original indexed corpus',
-        'approval_status':'No approvals assigned by the packet generator'})
+        'selected_bundle_review': args.selected_only,
+        'approval_status':'Companion human-review statuses reset to pending; imported history preserved; canonical labels unchanged' if args.selected_only else 'No approvals assigned by the packet generator'})
     print(json.dumps({'output':str(out),'questions':len(packet),'decisions':len(packet)*3},indent=2))
 
 

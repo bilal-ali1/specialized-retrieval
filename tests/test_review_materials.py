@@ -58,6 +58,27 @@ class ReviewMaterialsTest(unittest.TestCase):
         self.rows[2]['candidate_passages']=json.dumps(modified);self.save()
         with self.assertRaisesRegex(ValueError,'differs from the frozen corpus'):packet.collect(self.root)
 
+    def test_selected_review_resolves_outside_pool_and_requires_new_human_review(self):
+        for row in self.rows:
+            row.update(passage_ids='book_0;book_1;book_2', status='approved', reviewer='Imported name',
+                       source_checked='yes', rationale='Imported AI rationale', applicability_difference='Different context',
+                       candidate_passages='[]')
+        self.save()
+        before=(self.root/'reviews/pilot.csv').read_bytes()
+        data=packet.collect(self.root, selected_only=True)
+        self.assertEqual(len(data[0]['candidates']),9)
+        self.assertEqual(data[0]['candidates'][0]['content'],self.passages[0]['content'])
+        self.assertTrue(all(r['status']=='pending' and not r['reviewer'] and not r['source_checked'] for r in data[0]['decisions']))
+        self.assertTrue(all(r['status']=='approved' and r['reviewer']=='Imported name' for r in data[0]['imported_decisions']))
+        self.assertEqual(before,(self.root/'reviews/pilot.csv').read_bytes())
+        html_path=self.root/'selected.html';packet.make_html(data,html_path)
+        text=html_path.read_text()
+        self.assertIn('Imported AI rationale',text)
+        self.assertIn('Different context',text)
+        self.assertIn('Human review: pending',text)
+        self.rows[0]['passage_ids']='book_0;book_0;book_1';self.save()
+        with self.assertRaisesRegex(ValueError,'three distinct'):packet.collect(self.root, selected_only=True)
+
     def test_import_preserves_canonical_question_and_ignores_injected_gold(self):
         rows=copy.deepcopy(self.rows)
         rows[0]['question']='Injected replacement question';rows[0]['gold_answer']='D'
