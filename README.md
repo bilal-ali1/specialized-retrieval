@@ -146,6 +146,7 @@ python3 -m medqa_eval run --split evaluation --conditions baseline standard_rag 
 
 ## Reports and provenance
 
+- [Cerebras GPT-OSS provider-versioned evaluation](research/main-evaluation/cerebras-v2/README.md)
 - [Main evaluation progress and resume instructions](reports/main-evaluation-v1/README.md)
 - [Main evaluation freeze and execution instructions](research/main-evaluation/v1/README.md)
 - [Current handoff, data access and roadmap](HANDOFF.md)

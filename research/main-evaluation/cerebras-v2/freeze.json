@@ -1,0 +1,50 @@
+{
+  "version": "cerebras-v2",
+  "created_at_utc": "2026-12-15T19:13:42.919383+00:00",
+  "parent_freeze_git_commit": "3fb32352838ffe94ecd6e59c9954fc6ec9612a2a",
+  "parent_freeze_sha256": "cb08250a952bb6ca6c6c5d4ac81266dec86230926b1b01bd6bfa01fe7c238683",
+  "parent_plan_id": "6f8ce5bed058f54f0c3f1d96c20475e9cef64e132ef96efa413fac84fc9528b2",
+  "plan_id": "93e62206ccd139c7c9906cc87e265f649693f77a6d075c51f660a9a6821cee23",
+  "plan_sha256": "07d0cf1f26ad0e966c51b7c82428b44a152e5c43f28209f30f6bab82a8edcf9f",
+  "parent_task_map_sha256": "e8b0177ebf17b750faefc76e4ab96971489222c4cdf9c1e04cfd8cda7c2dfe24",
+  "provider": "cerebras",
+  "model": "gpt-oss-120b",
+  "endpoint": "https://api.cerebras.ai/v1/chat/completions",
+  "unique_requests": 1351,
+  "primary_questions": 142,
+  "broader_questions": 185,
+  "view_requests": {
+    "curated": 710,
+    "automatic": 370,
+    "filter-25": 185,
+    "filter-50": 185,
+    "filter-100": 185
+  },
+  "code_sha256": {
+    "scripts/cerebras_evaluation.py": "10bdfad333765eb78597d47490ead847898afd5ca6b6b4bea56d23482e72a5fb",
+    "extensions/cerebras.py": "cedd8ce43403ced1036f952deeb0467113679b829afd706b0b5968cdbdcbda0d",
+    "medqa_eval/__init__.py": "27689d95b5c09024a8e527547d7fdd01425a860984ad2e3314c20c1f2ddc4105",
+    "medqa_eval/__main__.py": "0dc4369cfe668b4bb0a40c80318ad8683f7952b5e173cb95edf576c5e7d52c64",
+    "medqa_eval/common.py": "35f21814d0f2827db669919154e6fe2c3e2f4bffad0da226e8e4567f4bed0ec7",
+    "medqa_eval/data.py": "3b093a0c2ee6d2de11d195d055f6c735c5252a7e8821bc2f61e07dba9281411e",
+    "medqa_eval/evidence.py": "2b09937105c16024b514247d400809d916fc7d2b971f4fd96a8d1f829026e03a",
+    "medqa_eval/filter.py": "095a185ffc7d8466f0b8939e6ef2b10e423e61e360918a85898d7d7a219be63b",
+    "medqa_eval/providers.py": "8e2b68395a39b10b26429331e9811042357df5bd8c3c3e75ea0f20f869b8ae98",
+    "medqa_eval/report.py": "1933d722299c4bce5154e8356d665abbc7801c4708ad0654b23742e6ea54d3e0",
+    "medqa_eval/retrieval.py": "9ad2c784b53eeedfbd752301008693ac08e5445ae7c76b3b35594ac3e05b64d6",
+    "medqa_eval/runner.py": "6ff3618be974fb2c262fdfcfe84f2aa556988754d993900b049b4bc02bd2a644"
+  },
+  "sampling": "One observation for every GPT-OSS task through Cerebras; no Groq response reuse",
+  "preserved": "Exact question/passage text, options, evidence hashes, cohorts, reasoning effort, temperature and output ceiling from v1",
+  "transport_changes": "Cerebras model ID/endpoint; reasoning_format=hidden replaces Groq include_reasoning=false",
+  "operational_pacing": {
+    "minimum_start_interval_seconds": 1.0,
+    "max_in_flight": 1,
+    "http_retries": 3,
+    "stop_on_persistent_error": true
+  },
+  "approval_basis": "User selected Cerebras, requested connectivity test, and confirmed paid quota after discussing main execution",
+  "gemini": "Paused; no second-model identity or billing change inferred",
+  "analysis": "Retain main-evaluation-v1 outcome definitions and cohort views; report hosting deviation and keep Groq data separate",
+  "inference_performed_at_freeze": false
+}
