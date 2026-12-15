@@ -1,0 +1,27 @@
+{
+  "archive_filename": "research-handoff-2026-12-15.zip",
+  "sha256": "7873b84b34585dfa974e34221c17efa15c5481df9b53f300a88dc4c7c0b0cf5c",
+  "files": 17,
+  "bytes": 2319121,
+  "contents": [
+    "data/evidence/evaluation.jsonl",
+    "data/evidence/pilot.jsonl",
+    "data/filter/model-100.json",
+    "data/filter/model-25.json",
+    "data/filter/model-50.json",
+    "data/filter/summary.json",
+    "data/reviews/evaluation.csv",
+    "data/reviews/h3_pairs.csv",
+    "data/reviews/pilot.csv",
+    "runs/pilot-evidence-v1-prepared/experiment/plan.json",
+    "runs/pilot-evidence-v1-prepared/experiment/report.md",
+    "runs/pilot-evidence-v1-prepared/experiment/responses.jsonl",
+    "runs/pilot-evidence-v1-prepared/experiment/summary.json",
+    "runs/pilot-evidence-v1-prepared/inputs/evidence/pilot.jsonl",
+    "runs/pilot-evidence-v1-prepared/inputs/retrieval/pilot.jsonl",
+    "runs/pilot-evidence-v1-prepared/inputs/splits/pilot.jsonl",
+    "runs/pilot-evidence-v1-prepared/provenance.json"
+  ],
+  "storage": "Local private transfer only; not uploaded to GitHub",
+  "restore": "Run bootstrap on a new checkout, back up existing local data, then extract this archive at the repository root. Recreate the full-question HTML from the screening audit script."
+}

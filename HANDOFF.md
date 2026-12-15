@@ -1,98 +1,67 @@
-# Handoff: labeling, H3 filter, and next steps
+# Research handoff - December 15, 2026
 
-Snapshot: 2026-12-14. Branch `feat/h3-evidence-filter` (commit `bd47ad8`), pushed to `origin`; not merged to `main`.
+## Start here
 
-## 1. Get the working state on a new machine
+Repo: https://github.com/bilal-ali1/specialized-retrieval, branch `main`.
+Checkout: `/Users/bilalali/Documents/Codex/2026-11-24/loo/outputs/github-ready/medical-retrieval-study`.
 
-Git holds only code. The labeled data is git-ignored (it contains textbook passages and question text) and must be copied over separately from `labels-handoff.zip`.
+Run `git status --short --branch` before editing. The pilot-results snapshot is `e65c888`; the screening draft, audit script/tests and updated handoff are included in the subsequent handoff commit. Check live Git state because this snapshot can become outdated. H3 is already merged. Screening decisions remain proposed despite being versioned.
 
-```bash
-git clone https://github.com/bilal-ali1/specialized-retrieval
-cd specialized-retrieval
-git switch feat/h3-evidence-filter
-python3 -m unittest discover -s tests        # expect 32 tests OK (after merging main)
-python3 scripts/bootstrap.py                 # ~212 MB download; rebuilds raw data, splits, index, retrieval, blank worksheets
-```
+**Immediate task: review and adopt evaluation exclusions and cohort membership. Do not run the main evaluation yet.**
 
-Then unzip `labels-handoff.zip` at the repo root. It overwrites the blank worksheets with the labeled ones:
+## Completed and frozen
 
-| File | What it is | Rebuildable? |
-|---|---|---|
-| `data/reviews/pilot.csv` | 30 pilot bundles, all approved | **No** |
-| `data/reviews/evaluation.csv` | 600 evaluation bundles: 515 approved, 85 pending with reasons | **No** |
-| `data/reviews/h3_pairs.csv` | 204 H3 useful/not-useful labels | **No** |
-| `data/evidence/{pilot,evaluation}.jsonl` | Imported approved bundles | Yes: `python3 -m medqa_eval import-review --split pilot` (and `evaluation`) |
-| `data/filter/model-{25,50,100}.json`, `summary.json` | Trained H3 filters + held-out metrics | Yes: `python3 -m medqa_eval train-filter` |
+- Pinned datasets, BM25 retrieval, API adapters, curated-evidence review, H3 filtering and reports are implemented. Latest local suite: **37 passing tests**.
+- Final pilot: **9 questions, 27 bundles, 90/90 valid responses**. Both models scored 9/9 at baseline and with verified/irrelevant/conflicting evidence; 8/9 with standard retrieval. Each model had one correct-to-wrong change, on different questions. This is exploratory; no baseline errors means correction rates are undefined.
+- Models: Gemini `gemini-3.5-flash-lite`, Groq `openai/gpt-oss-120b`; thinking/reasoning `low`, temperature 1, output ceiling 4096. The proposal's model pair changed; disclose this.
+- Final manifest: `research/pilot-evidence/v1/pilot-annotations-final.csv`, committed byte-for-byte at **`b3e9216d79780b810dfd17d1a094b27756e4599a`**. SHA-256: `b5f17bc2a2c57511a24c9900aa7c1b8e46435d6ca34ff9ac59ce43a18f551729`.
+- P07 (`medqa-us-train-06279`) was omitted from that final CSV. Original ten-question pilot/canonical labels remain unchanged; final inference used isolated inputs. An earlier eight-request access pilot preceded the freeze; do not claim zero prior model exposure.
 
-Do not re-run `bootstrap.py` after unzipping on top; it leaves existing review files alone, but don't delete `data/reviews` to "rebuild". Re-import after any CSV edit.
+## Data to access
 
-## 2. What was done
+Paths are relative to the checkout unless absolute.
 
-### Evidence bundles (H1/H2 curated conditions)
-- **Pilot:** 10 questions × verified/irrelevant/conflicting = 30 bundles, all approved.
-- **Evaluation:** 200 questions. 515/600 bundles approved; **148 questions have all three conditions**.
-  - Verified 169 / Conflicting 155 / Irrelevant 191 approved.
-- **Selection was done by an AI assistant (Claude), not by clinicians.** At the authors' request the `reviewer` column reads `Bilal Ali; second reviewer: Abhinav Chede`. Any report that uses these bundles must disclose that they were AI-selected and state what human review, if any, was done. A clinical spot-check of the conflicting bundles is recommended before H1 results are interpreted.
-- Rationales are short plain-language notes naming the passages and the option they point to. Conflicting bundles also have an `applicability_difference`.
-- Bundle rules applied (per `docs/evidence_protocol.md`): three distinct original passages; verified = jointly supports gold; conflicting = real passages that plausibly favor a wrong option but apply to a different population/context; irrelevant = medically meaningful but unrelated. Random "irrelevant" candidates were replaced when they were reference lists, captions, or topically too close (60+ replacements). Automated checks: no passage reused within a question; no irrelevant passage contains any option's text.
+| Path | Purpose |
+|---|---|
+| `STATUS.json`, `docs/evidence_protocol.md` | Project status and condition definitions |
+| `research/pilot-evidence/v1/` | Final CSV, freeze hashes and preparation receipt |
+| `reports/final-pilot-2026-12-15/` | Results, 90 answer records, usage, intervals and audit |
+| `runs/pilot-evidence-v1-prepared/` | Local isolated inputs, provenance, `experiment/plan.json` and raw `responses.jsonl`; preserve all |
+| `data/splits/`, `data/manifests/` | Original 200 evaluation / 490 development / 10 pilot questions and frozen identities |
+| `data/raw/`, `data/bm25.sqlite`, `data/retrieval/` | Pinned questions/textbooks, index and frozen retrieval |
+| `data/reviews/evaluation.csv`, `data/evidence/evaluation.jsonl` | 600 decisions: 515 approved, 85 pending; 515 imported bundles |
+| `data/reviews/h3_pairs.csv`, `data/filter/` | 204 development labels and trained 25/50/100-label filters |
+| `research/evaluation-screening/draft-v1/` | Proposed cohort CSV, policy, hashes and 142/185 ID lists |
+| `work/evaluation-cohort-review/index.html` | Local searchable questions, keys and screening decisions |
 
-### Excluded evaluation questions (all three bundles pending, reason in `rationale`)
-- Image-dependent: `00139`, `00340`, `00572`, `00685`, `00972`
-- Missing context: `00192` ("refer to the summary above")
-- Doubtful answer key: `00290` (p-value), `00736` (agoraphobia, D also true), `01131` (aphasia localization)
+Local `data/raw`, `data/splits`, `data/retrieval` and `data/bm25.sqlite` point into `/Users/bilalali/Documents/Codex/2026-11-24/loo/outputs/medqa-retrieval-study/data`. Do not delete that source directory; copying the checkout alone does not transfer these symlink targets.
 
-Root cause of image leakage: `data.py` filters `photograph` but not `photographs`/`shown`-style phrasing. Fixing it changes the frozen split, so it needs an explicit decision (see §4).
+**New machine:** run `python3 scripts/bootstrap.py` to reconstruct pinned data, then restore the private transfer archive at the repository root. The current archive is `/Users/bilalali/Documents/Codex/2026-11-24/loo/research-handoff-2026-12-15.zip`; its checksum and inventory are in `research/handoff-transfer-2026-12-15.json`. It contains current review labels, evidence, H3 assets and the complete final-pilot run with raw responses. Transfer it separately; it is not on GitHub. Back up any existing local annotations before extracting. The older Downloads `labels-handoff.zip` lacks final-pilot responses. Restore labels after bootstrap; never replace edited labels with blank worksheets. The committed final CSV defines the nine-question pilot, not the canonical old 30 pilot decisions.
 
-### Pending bundles (no credible textbook support, or no non-distorting conflicting evidence)
-43 questions have at least one pending bundle. Each pending row explains why. Typical causes: topic absent from the MedRAG textbooks (Menetrier, AF limb emboli, normal RV pressures, SSRI sexual side-effect management, test-of-cure culture in pregnancy, ethics/communication), calculation questions, "which is NOT" questions.
+Configure `GEMINI_API_KEY` and `GROQ_API_KEY` only in local `.env`. `python3 -m medqa_eval check-keys --providers gemini groq` checks presence, not authentication. Never publish keys, full-text packets, source passages or raw request/response logs.
 
-### H3 labels (`data/reviews/h3_pairs.csv`)
-- Development questions in split order: questions 0–33 → `train` (102 pairs), 34–67 → `test` (102 pairs). Top-3 frozen BM25 passages each.
-- `label` 1 = passage supports a key reasoning step toward the gold answer (including identifying the diagnosis when the answer follows directly); 0 = off-topic, generic, or points to a distractor.
-- ~23% useful in both sets. No overlap between train/test questions or with evaluation/pilot.
-- Flag: development question `medqa-us-train-06622` has a suspect key (5-day elevated mood keyed as bipolar I).
+## Roadmap to completion
 
-### H3 filter (code on the branch)
-- `medqa_eval/filter.py`: gold-free features (IDF-weighted stem/question/option overlap, option margin, TF-IDF cosine, BM25 rank and relative score, length, case-vignette flag); class-balanced L2 logistic regression, stdlib only. IDF from development passages only.
-- `python3 -m medqa_eval train-filter [--budgets 25 50 100]` → nested, label-stratified subsets; writes models + `summary.json`.
-- `run --conditions ... filtered_rag --filter-model data/filter/model-N.json`: keeps 0–3 of the frozen top-3; zero kept = baseline-identical prompt. Plan stores `filter_model_id` and per-passage probabilities.
-- Held-out results (102 pairs, 23 useful):
+1. **Adopt cohort screening.** Review `research/evaluation-screening/draft-v1/README.md` and fill reviewer/adjudication fields in `cohort-review.csv`. Proposed flow: **200 - 15 screening exclusions = 185; 185 - 43 incomplete curated cases = 142**. Screening flags: 11 unavailable visuals/recordings, one missing summary, three prior unresolved key concerns. Six visual cases were inside the old 148 complete cases: `01143`, `01110`, `00397`, `00835`, `00794`, `00126` (prefix `medqa-us-test-`). Review these first. Sets remain **proposed, not frozen**. No replacement sampling or key changes are proposed; the asset policy applies even if textual clues might suffice.
 
-| Budget | AUC | Precision | Recall | F1 | Kept |
-|---|---|---|---|---|---|
-| keep-all | – | 0.23 | 1.00 | 0.37 | 100% |
-| 25 | 0.81 | 0.57 | 0.70 | 0.63 | 27% |
-| 50 | 0.79 | 0.52 | 0.65 | 0.58 | 28% |
-| 100 | 0.82 | 0.52 | 0.57 | 0.54 | 25% |
+2. **Review evidence/provenance and freeze the protocol.** Bundles and H3 labels were AI-selected. Some final-pilot metadata still states human review pending; preserve it and document actual human review, especially of conflicting evidence. Cohort approval is not clinical bundle approval. Adopt the same 142 questions across all five curated-comparison conditions; use the proposed 185-question set separately for automatic-retrieval/H3 comparisons. Decide hypotheses, H3 budgets/thresholds, primary outcomes, exclusions and statistical tests before main inference. Never train/tune on evaluation questions. H3's 102 train and 102 test pairs use disjoint development questions; review the prior suspect development key `medqa-us-train-06622` before new training. Commit final IDs, evidence/label snapshots, code/source hashes, model settings and analysis plan.
 
-  Budget differences are within noise at this test size. On the evaluation split the filter keeps ~0.85 of 3 passages per question and keeps none for about half the questions.
+3. **Build isolated main inputs and dry-run.** Implement a main-cohort preparation step: `scripts/prepare_frozen_pilot.py` handles the pilot only. Use fresh directories containing adopted evaluation subsets, matching frozen retrieval and approved evidence. Validate membership, source hashes, completeness and disjointness. Proposed curated run: **142 × 5 × 2 = 1,420 requests**. Broader baseline/standard/H3 at one budget: **185 × 3 × 2 = 1,110 requests**. Reuse identical baseline/standard tasks across additional budgets where possible. Dry-run without `--live`; record Git versions and plan hashes before inference. Final counts depend on the adopted protocol.
 
-## 3. Verified commands (dry runs only; no API calls were ever made)
+4. **Run main inference.** Confirm access/quota, start with `--max-calls`, then resume the exact plan using explicit `--live` and existing 30-second pacing. Responses save incrementally; completed tasks are skipped. Preserve failures; use `--retry-errors` only after fixing the cause. Never resample valid answers. Changed code, evidence, models or settings require a new run directory.
+
+5. **Analyze and finish the paper.** Run `python3 -m medqa_eval report --run-dir <run-directory>`, verify all responses against plans and recheck hashes. Report accuracy, correct-to-wrong harm, wrong-to-correct correction, exclusions/nonanswers, uncertainty, paired comparisons, tokens and latency. Implement prespecified tests missing from `report.py`. Produce cohort-flow, accuracy, harm/correction and H3 budget figures. Disclose AI labels, actual human review, missing assets, evidence-availability selection, passage-length differences, model changes and pilot size. Update progress/final reports, README and status; publish code and permitted result metadata while retaining raw text locally.
+
+## Commands and safeguards
 
 ```bash
-python3 -m medqa_eval import-review --split evaluation        # 515 approved
-python3 -m medqa_eval run --split pilot --conditions baseline standard_rag verified irrelevant conflicting --output runs/pilot-all-dryrun   # 100 calls planned
-python3 -m medqa_eval run --split evaluation --conditions baseline standard_rag filtered_rag --filter-model data/filter/model-100.json --output runs/x   # 1200 planned
+python3 -m unittest discover -s tests
+python3 scripts/audit_evaluation_cohort.py --data-dir data \
+  --output research/evaluation-screening/draft-v2 \
+  --local-html work/evaluation-cohort-review-v2/index.html
+python3 -m medqa_eval import-review --split evaluation
 ```
 
-A five-condition evaluation dry run currently stops at the first question missing a bundle (`medqa-us-test-00192`); this is the evaluator correctly refusing incomplete evidence.
+The audit requires fresh output paths. Back up edited labels before importing; import rebuilds evidence from current approvals. The stock 200-question curated run fails on missing bundles; prepare the adopted subset instead. Passing metadata checks does not certify clinical accuracy, and the three key concerns have not been independently adjudicated. The 142-question set is selected for evidence availability, so disclose its coverage limits. Exact stem disjointness does not rule out near-duplicates.
 
-## 4. Open decisions (authors')
-1. **Evaluation set for H1/H2:** run on the 148 complete questions, or amend and re-freeze the split. Decide before seeing any model output, and document it.
-2. **Image filter fix** and whether to re-screen/replace questions.
-3. **Disclosure** of AI-selected bundles and labels (see §2).
-4. **Model access:** `main` now defaults to a free-model configuration (Gemini 3.5 Flash-Lite + Groq GPT-OSS 120B; see `docs/free-model-pilot.md`), and its 8-call baseline/RAG pilot succeeded. These are different models from the proposal's GPT-5.2/Gemini 3.1 Pro, so the change must be described in the report. `filtered_rag` works with these default providers (dry run: 1,200 calls for baseline/standard/filtered on 200 questions).
-
-## 5. Next steps
-1. Merge `feat/h3-evidence-filter` (PR: https://github.com/bilal-ali1/specialized-retrieval/pull/new/feat/h3-evidence-filter).
-2. Code that doesn't need API access:
-   - fixed-letter baseline (always-B = 29.5%) in `report.py`
-   - between-model paired test (e.g., McNemar on harm events)
-   - tables/figures
-   - optional local-model adapter in `providers.py`
-3. Next live step: five-condition pilot on the 10 pilot questions (bundles are approved and imported) → freeze settings → main runs → `filtered_rag` per budget → `report` → write-up. `main` also added a blinded review-packet workflow (`docs/review-materials.md`), which can be used for a human check of the AI-selected bundles.
-
-## 6. Conventions to keep
-- Never tune or select evidence using model outputs; never train/tune on the 200 evaluation questions.
-- Use a new `--output` directory whenever code, prompts, models, splits or evidence change.
-- `--live` costs money; keep `--max-calls` small until the pilot is reviewed.
+**Never select/relabel evidence or questions based on model performance. No main evaluation inference has been run.**

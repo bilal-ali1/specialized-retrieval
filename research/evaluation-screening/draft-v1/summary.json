@@ -1,0 +1,43 @@
+{
+  "status": "proposed_not_frozen",
+  "model_predictions_used": false,
+  "source_sha256": {
+    "splits/evaluation.jsonl": "66bc9d0975a0289cec807497b26a8d1c6f3dfc509c12d56923492eb0b01ae2b5",
+    "reviews/evaluation.csv": "a3f7742c69327d213f0257d23e3c1130bcbdb4af13839f4c980f61d878848944",
+    "bm25.sqlite": "bc6d00295f3425d377bb58cd123a2eccc16b1baf03ca6ca31ec01e70f5f88adf"
+  },
+  "sampled_questions": 200,
+  "review_bundles": 600,
+  "bundle_status_counts": {
+    "approved": 515,
+    "pending": 85
+  },
+  "previous_complete_questions": 148,
+  "questions_by_approved_bundle_count": {
+    "0": 9,
+    "1": 15,
+    "2": 28,
+    "3": 148
+  },
+  "screening_reason_counts": {
+    "missing_referenced_context": 1,
+    "unresolved_prior_key_concern": 3,
+    "unavailable_visual_or_recording": 11
+  },
+  "proposed_primary_questions": 142,
+  "proposed_broader_questions": 185,
+  "newly_screened_out_complete_cases": [
+    "medqa-us-test-01143",
+    "medqa-us-test-01110",
+    "medqa-us-test-00397",
+    "medqa-us-test-00835",
+    "medqa-us-test-00794",
+    "medqa-us-test-00126"
+  ],
+  "screen_eligible_but_curated_incomplete": 43,
+  "split_ids_and_exact_stem_hashes_disjoint": true,
+  "clinical_key_audit": "Only the three pre-existing handoff concerns are quarantined; no new comprehensive clinical key validation claimed.",
+  "selection_bias": "Complete-case curated cohort is selected for evidence availability and is not an unbiased replacement for the original random sample.",
+  "replacement_sampling": "none proposed; original questions, keys and splits unchanged",
+  "human_review": "All 200 cohort decisions await review; imported approved is not a new clinical sign-off."
+}

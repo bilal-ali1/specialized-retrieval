@@ -146,6 +146,8 @@ python3 -m medqa_eval run --split evaluation --conditions baseline standard_rag 
 
 ## Reports and provenance
 
+- [Current handoff, data access and roadmap](HANDOFF.md)
+- [Proposed main evaluation screening and cohorts](research/evaluation-screening/draft-v1/README.md)
 - [Completed frozen-evidence pilot: 90 valid responses](reports/final-pilot-2026-12-15/README.md)
 - [Final pilot evidence manifest and freeze protocol](research/pilot-evidence/v1/README.md)
 - [Free-model pilot results and usage](reports/free-pilot-2026-12-14/README.md)
