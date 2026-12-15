@@ -1,0 +1,14 @@
+{
+  "prompt_tokens": 1084689,
+  "completion_tokens": 116025,
+  "total_tokens": 1200714,
+  "reasoning_tokens": 95210,
+  "cached_input_tokens": 535424,
+  "responses": 1351,
+  "median_latency_seconds": 0.301,
+  "returned_models": [
+    "gpt-oss-120b"
+  ],
+  "undiscounted_list_price_estimate_usd": 0.46665989999999996,
+  "price_basis": "Cerebras public standard list prices checked 2026-12-15; not an audit of charges/credits; no cache discount assumed"
+}

@@ -1,0 +1,25 @@
+{
+  "freeze_git_commit": "6c45239267537a537bcc1204a4c138146ab5e9c5",
+  "freeze_sha256": "16d0a8312f7074a5bc0f4c6234fed6e18b3c0e2a74c7415a9ed54b62738fdfed",
+  "plan_id": "93e62206ccd139c7c9906cc87e265f649693f77a6d075c51f660a9a6821cee23",
+  "plan_sha256": "07d0cf1f26ad0e966c51b7c82428b44a152e5c43f28209f30f6bab82a8edcf9f",
+  "responses_sha256": "6be37d515be8d9f3f7610f52f1c6cf5b217d54e959de79aae310ffe82555770f",
+  "saved_attempts": 1351,
+  "unique_tasks": 1351,
+  "valid_tasks": 1351,
+  "completed_at_utc": "2026-12-15T19:37:16.338344+00:00",
+  "all_responses_reparsed_and_matched_to_plan": true,
+  "parent_inputs_and_freeze_verified": true,
+  "analysis_scope": "Descriptive single-provider results; full two-model test families await the second model",
+  "result_files_sha256": {
+    "automatic-summary.json": "0b6bf43458a1aad144c1343cd10ea83495673618655ed4d0d8baded904da72d0",
+    "curated-summary.json": "244f76e560a5065e0427f30c191e7225c5062961921c7466fe5edab4b7ec9cdb",
+    "filter-100-summary.json": "a5516f0edef7265fa32c4652b2a829c2892096bbcff390e3a48d4f653f4cdd98",
+    "filter-25-summary.json": "9ed5858e86186a5478f3e65115317a3ef99df198fbd83cf1a9fec6a3ba193cc2",
+    "filter-50-summary.json": "3b1468fc0064bba65c91a13691e52205a7c06760abcca780c9ad63c6548e8d97",
+    "h3-versus-standard.json": "0916d34c9cad51209f70158a92fc070bd56ce77c3a5c5e7870089620d843108b",
+    "predictions.csv": "a7c842c67633de6038f0fd94b24a930f24782857bcec356c1aa879f3ddf15689",
+    "usage.json": "797e9f4f6813047edca878a22749346ffbd178208a515f8711eb6832853b3cae",
+    "README.md": "94d90db93051a023c4494319fd1aa1d0035b6cede233876eb5a98440602e10e0"
+  }
+}

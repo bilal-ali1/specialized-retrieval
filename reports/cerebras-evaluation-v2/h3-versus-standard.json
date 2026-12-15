@@ -1,0 +1,89 @@
+{
+  "filter-25": {
+    "reference_condition": "standard_rag",
+    "valid_pairs": 185,
+    "initially_correct": 160,
+    "initially_incorrect": 25,
+    "correct_to_incorrect": 4,
+    "incorrect_to_correct": 9,
+    "harm_rate": 0.025,
+    "harm_rate_ci95": [
+      0.009763992546262753,
+      0.06250989286666597
+    ],
+    "correction_rate": 0.36,
+    "correction_rate_ci95": [
+      0.2024788077445856,
+      0.5548150225183462
+    ],
+    "accuracy_change": 0.02702702702702703,
+    "accuracy_change_ci95_paired_bootstrap": [
+      -0.010810810810810811,
+      0.06486486486486487
+    ],
+    "passages_retained": {
+      "0": 84,
+      "1": 64,
+      "2": 25,
+      "3": 12
+    }
+  },
+  "filter-50": {
+    "reference_condition": "standard_rag",
+    "valid_pairs": 185,
+    "initially_correct": 160,
+    "initially_incorrect": 25,
+    "correct_to_incorrect": 3,
+    "incorrect_to_correct": 6,
+    "harm_rate": 0.01875,
+    "harm_rate_ci95": [
+      0.00639685075325962,
+      0.05367011209931291
+    ],
+    "correction_rate": 0.24,
+    "correction_rate_ci95": [
+      0.11496313693401675,
+      0.43429683355428517
+    ],
+    "accuracy_change": 0.016216216216216217,
+    "accuracy_change_ci95_paired_bootstrap": [
+      -0.016216216216216217,
+      0.04864864864864865
+    ],
+    "passages_retained": {
+      "0": 92,
+      "1": 52,
+      "2": 24,
+      "3": 17
+    }
+  },
+  "filter-100": {
+    "reference_condition": "standard_rag",
+    "valid_pairs": 185,
+    "initially_correct": 160,
+    "initially_incorrect": 25,
+    "correct_to_incorrect": 6,
+    "incorrect_to_correct": 7,
+    "harm_rate": 0.0375,
+    "harm_rate_ci95": [
+      0.017297923166500473,
+      0.07938980736714066
+    ],
+    "correction_rate": 0.28,
+    "correction_rate_ci95": [
+      0.14283853850956832,
+      0.4757660519036103
+    ],
+    "accuracy_change": 0.005405405405405406,
+    "accuracy_change_ci95_paired_bootstrap": [
+      -0.032432432432432434,
+      0.043243243243243246
+    ],
+    "passages_retained": {
+      "0": 96,
+      "1": 46,
+      "2": 21,
+      "3": 22
+    }
+  }
+}

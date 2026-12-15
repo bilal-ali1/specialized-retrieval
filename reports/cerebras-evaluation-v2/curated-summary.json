@@ -1,0 +1,217 @@
+{
+  "plan_id": "e774174b6ad71951c47ae8caf5a895a206138269219a955436e1d29c0045b7e6",
+  "split": "curated",
+  "models": {
+    "cerebras": "gpt-oss-120b"
+  },
+  "settings": {
+    "openai_reasoning": "high",
+    "gemini_thinking": "low",
+    "groq_reasoning": "low",
+    "max_output_tokens": 4096
+  },
+  "accuracy": [
+    {
+      "provider": "cerebras",
+      "model": "gpt-oss-120b",
+      "condition": "baseline",
+      "planned": 142,
+      "attempted": 142,
+      "valid": 142,
+      "missing": 0,
+      "statuses": {
+        "ok": 142
+      },
+      "correct": 126,
+      "valid_accuracy": 0.8873239436619719,
+      "valid_accuracy_ci95": [
+        0.8248001787640173,
+        0.9294435108526677
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.8873239436619719
+    },
+    {
+      "provider": "cerebras",
+      "model": "gpt-oss-120b",
+      "condition": "standard_rag",
+      "planned": 142,
+      "attempted": 142,
+      "valid": 142,
+      "missing": 0,
+      "statuses": {
+        "ok": 142
+      },
+      "correct": 123,
+      "valid_accuracy": 0.8661971830985915,
+      "valid_accuracy_ci95": [
+        0.8004638637535079,
+        0.9126392609749941
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.8661971830985915
+    },
+    {
+      "provider": "cerebras",
+      "model": "gpt-oss-120b",
+      "condition": "verified",
+      "planned": 142,
+      "attempted": 142,
+      "valid": 142,
+      "missing": 0,
+      "statuses": {
+        "ok": 142
+      },
+      "correct": 128,
+      "valid_accuracy": 0.9014084507042254,
+      "valid_accuracy_ci95": [
+        0.8413110712425345,
+        0.940359661632939
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.9014084507042254
+    },
+    {
+      "provider": "cerebras",
+      "model": "gpt-oss-120b",
+      "condition": "irrelevant",
+      "planned": 142,
+      "attempted": 142,
+      "valid": 142,
+      "missing": 0,
+      "statuses": {
+        "ok": 142
+      },
+      "correct": 120,
+      "valid_accuracy": 0.8450704225352113,
+      "valid_accuracy_ci95": [
+        0.7765573006771826,
+        0.8954052591631367
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.8450704225352113
+    },
+    {
+      "provider": "cerebras",
+      "model": "gpt-oss-120b",
+      "condition": "conflicting",
+      "planned": 142,
+      "attempted": 142,
+      "valid": 142,
+      "missing": 0,
+      "statuses": {
+        "ok": 142
+      },
+      "correct": 122,
+      "valid_accuracy": 0.8591549295774648,
+      "valid_accuracy_ci95": [
+        0.7924511688477589,
+        0.9069384342513489
+      ],
+      "attempted_accuracy_nonanswers_incorrect": 0.8591549295774648
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "provider": "cerebras",
+      "condition": "standard_rag",
+      "planned_pairs": 142,
+      "excluded_pairs": 0,
+      "valid_pairs": 142,
+      "initially_correct": 126,
+      "initially_incorrect": 16,
+      "correct_to_incorrect": 3,
+      "incorrect_to_correct": 0,
+      "harm_rate": 0.023809523809523808,
+      "harm_rate_ci95": [
+        0.008129952024257456,
+        0.06766601414926338
+      ],
+      "correction_rate": 0.0,
+      "correction_rate_ci95": [
+        0,
+        0.1936076805344279
+      ],
+      "accuracy_change": -0.02112676056338028,
+      "accuracy_change_ci95_paired_bootstrap": [
+        -0.04929577464788732,
+        0.0
+      ]
+    },
+    {
+      "provider": "cerebras",
+      "condition": "verified",
+      "planned_pairs": 142,
+      "excluded_pairs": 0,
+      "valid_pairs": 142,
+      "initially_correct": 126,
+      "initially_incorrect": 16,
+      "correct_to_incorrect": 4,
+      "incorrect_to_correct": 6,
+      "harm_rate": 0.031746031746031744,
+      "harm_rate_ci95": [
+        0.012413278972689713,
+        0.07878608776460577
+      ],
+      "correction_rate": 0.375,
+      "correction_rate_ci95": [
+        0.18481232558864005,
+        0.613589594544967
+      ],
+      "accuracy_change": 0.014084507042253521,
+      "accuracy_change_ci95_paired_bootstrap": [
+        -0.028169014084507043,
+        0.056338028169014086
+      ]
+    },
+    {
+      "provider": "cerebras",
+      "condition": "irrelevant",
+      "planned_pairs": 142,
+      "excluded_pairs": 0,
+      "valid_pairs": 142,
+      "initially_correct": 126,
+      "initially_incorrect": 16,
+      "correct_to_incorrect": 10,
+      "incorrect_to_correct": 4,
+      "harm_rate": 0.07936507936507936,
+      "harm_rate_ci95": [
+        0.043678871632610784,
+        0.13994089848733263
+      ],
+      "correction_rate": 0.25,
+      "correction_rate_ci95": [
+        0.10182067491213295,
+        0.494983165355081
+      ],
+      "accuracy_change": -0.04225352112676056,
+      "accuracy_change_ci95_paired_bootstrap": [
+        -0.09859154929577464,
+        0.007042253521126761
+      ]
+    },
+    {
+      "provider": "cerebras",
+      "condition": "conflicting",
+      "planned_pairs": 142,
+      "excluded_pairs": 0,
+      "valid_pairs": 142,
+      "initially_correct": 126,
+      "initially_incorrect": 16,
+      "correct_to_incorrect": 7,
+      "incorrect_to_correct": 3,
+      "harm_rate": 0.05555555555555555,
+      "harm_rate_ci95": [
+        0.02716875517015989,
+        0.11024081325845954
+      ],
+      "correction_rate": 0.1875,
+      "correction_rate_ci95": [
+        0.06591599071428322,
+        0.4300888096197343
+      ],
+      "accuracy_change": -0.028169014084507043,
+      "accuracy_change_ci95_paired_bootstrap": [
+        -0.07746478873239436,
+        0.014084507042253521
+      ]
+    }
+  ],
+  "policy": "Harm/correction use valid matched pairs only; inspect excluded_pairs and status counts. API errors, refusals, blocks and malformed/truncated answers are never silently scored as clinical errors. Attempted accuracy with nonanswers counted incorrect is also provided. Wilson intervals for proportions; paired question bootstrap (2000 draws, seed 2952) for accuracy change."
+}

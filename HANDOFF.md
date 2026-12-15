@@ -1,5 +1,9 @@
 # Research handoff - December 15, 2026
 
+**Latest state:** Cerebras GPT-OSS v2 completed all 1,351 unique tasks, all valid. See `reports/cerebras-evaluation-v2/README.md`; freeze commit `6c45239`, local raw files `runs/main-evaluation-cerebras-v2/`. The complete GPT-OSS side was rerun through Cerebras; prior Groq responses were not mixed in. All v1 inputs and 16 responses remain intact. No inference process is currently running. Latest suite: 47 tests passing.
+
+**Immediate next task:** resolve the exact second-model API ID and paid access. Google payment setup encountered `OR_BAOOC_15`; a model described as Gemini Flash in another dashboard was marked Dedicated, so no replacement has been assumed. Preserve the original Flash-Lite records. Freeze the second-model amendment before requests, then finish its evaluation and the full prespecified paired/multiplicity analyses. The older snapshot/roadmap below is retained as history; its "no main run"/16-task references are superseded by this update for the Cerebras side.
+
 ## Start here
 
 Repo: https://github.com/bilal-ali1/specialized-retrieval, branch `main`.

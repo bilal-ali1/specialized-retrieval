@@ -8,6 +8,8 @@ from unittest.mock import patch
 
 spec = importlib.util.spec_from_file_location('cerebras_run', Path(__file__).resolve().parents[1] / 'scripts/cerebras_evaluation.py')
 module = importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
+report_spec = importlib.util.spec_from_file_location('cerebras_report', Path(__file__).resolve().parents[1] / 'scripts/report_cerebras_evaluation.py')
+report_module = importlib.util.module_from_spec(report_spec); report_spec.loader.exec_module(report_module)
 
 
 class CerebrasEvaluationTest(unittest.TestCase):
@@ -49,6 +51,18 @@ class CerebrasEvaluationTest(unittest.TestCase):
                 self.assertEqual(result['progress']['saved_attempts'], 2)
                 module.execute(freeze, output, live=True, retry_errors=True)
                 self.assertEqual(post.call_count, 1)
+
+    def test_final_report_requires_complete_validated_task_membership(self):
+        task = module.convert_task(self.old_task()); plan = {'tasks': [task]}
+        with self.assertRaisesRegex(ValueError, 'incomplete'):
+            report_module.validate_complete(plan, [])
+        raw = {'model': 'gpt-oss-120b', 'choices': [{'finish_reason': 'stop', 'message': {'content': '{"answer":"B"}'}}]}
+        row = {k: v for k, v in task.items() if k not in ('payload', 'options')}
+        row.update(module.cerebras.extract(raw, task['options']), raw_response=raw, correct=True)
+        self.assertEqual(len(report_module.validate_complete(plan, [row])), 1)
+        altered = {**row, 'correct': False}
+        with self.assertRaisesRegex(ValueError, 'Correctness'):
+            report_module.validate_complete(plan, [altered])
 
 
 if __name__ == '__main__': unittest.main()

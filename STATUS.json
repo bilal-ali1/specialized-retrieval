@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "configuration": "main evaluation technical batch completed",
+  "configuration": "Cerebras GPT-OSS side completed; second model unresolved",
   "default_providers": [
     "gemini",
     "groq"
@@ -12,10 +12,10 @@
   "output_token_ceiling": 4096,
   "gemini_thinking": "low",
   "groq_reasoning": "low",
-  "offline_tests_passed": 40,
+  "offline_tests_passed": 47,
   "live_valid_predictions": 90,
   "live_access_status": "Both providers completed all 90 final-pilot requests with valid parsed answers; account billing tier not audited.",
-  "next_command": "python3 scripts/run_frozen_main.py --live --max-calls 20",
+  "next_command": "Resolve exact second-model ID/billing, freeze its amendment before inference, and complete the second-model evaluation.",
   "historical_snapshot": {
     "date": "2026-11-24",
     "data_ready": true,
@@ -36,11 +36,14 @@
   "final_pilot_questions": 9,
   "final_pilot_manifest": "research/pilot-evidence/v1/pilot-annotations-final.csv",
   "final_pilot_manifest_commit": "b3e9216d79780b810dfd17d1a094b27756e4599a",
-  "main_evaluation_status": "Frozen at 3fb3235. First 16/2702 tasks valid; 2686 unattempted. No process currently running. Accuracy not summarized from partial run.",
+  "main_evaluation_status": "GPT-OSS completed through Cerebras in v2. Original v1 remains at 16 valid tasks. Gemini paused pending exact model and paid API access.",
   "evaluation_screening_draft": "research/evaluation-screening/draft-v1/README.md",
   "handoff": "HANDOFF.md",
   "private_transfer_inventory": "research/handoff-transfer-2026-12-15.json",
   "main_evaluation_freeze": "research/main-evaluation/v1/freeze.json",
   "main_evaluation_protocol": "docs/main-evaluation-v1.md",
-  "main_evaluation_progress": "reports/main-evaluation-v1/progress.json"
+  "main_evaluation_progress": "reports/main-evaluation-v1/progress.json",
+  "cerebras_evaluation_status": "1351/1351 unique tasks completed and valid; frozen v2 inputs verified; no active run",
+  "cerebras_evaluation_report": "reports/cerebras-evaluation-v2/README.md",
+  "cerebras_freeze_commit": "6c45239267537a537bcc1204a4c138146ab5e9c5"
 }
