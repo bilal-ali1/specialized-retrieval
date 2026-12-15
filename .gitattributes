@@ -1,3 +1,4 @@
 * text=auto
 *.pdf binary
 *.png binary
+research/pilot-evidence/v1/pilot-annotations-final.csv -text
